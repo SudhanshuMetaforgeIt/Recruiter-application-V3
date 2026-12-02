@@ -1,0 +1,20 @@
+CREATE TABLE `legacy_v2_submissions` (
+ `source_object_id` CHAR(24) NOT NULL,
+ `source_archive_hash` CHAR(64) NOT NULL,
+ `requirement_id` BIGINT NOT NULL,
+ `recruiter_id` BIGINT NOT NULL,
+ `candidate_id` BIGINT NOT NULL,
+ `code` VARCHAR(100) NOT NULL,
+ `stage` VARCHAR(100) NOT NULL,
+ `submitted_at` DATETIME(3) NOT NULL,
+ `source_updated_at` DATETIME(3) NOT NULL,
+ `history` JSON NOT NULL,
+ `indexed_at` DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+ PRIMARY KEY (`source_object_id`),
+ INDEX `legacy_v2_submissions_requirement_id_recruiter_id_idx` (`requirement_id`, `recruiter_id`),
+ INDEX `legacy_v2_submissions_recruiter_id_stage_idx` (`recruiter_id`, `stage`),
+ INDEX `legacy_v2_submissions_candidate_id_idx` (`candidate_id`),
+ CONSTRAINT `legacy_v2_submissions_requirement_id_fkey` FOREIGN KEY (`requirement_id`) REFERENCES `requirements` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE,
+ CONSTRAINT `legacy_v2_submissions_recruiter_id_fkey` FOREIGN KEY (`recruiter_id`) REFERENCES `users` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE,
+ CONSTRAINT `legacy_v2_submissions_candidate_id_fkey` FOREIGN KEY (`candidate_id`) REFERENCES `candidate_profiles` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE
+) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;

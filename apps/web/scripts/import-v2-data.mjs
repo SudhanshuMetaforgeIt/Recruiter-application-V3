@@ -1,0 +1,187 @@
+// Restore-tested import. No schema changes; existing rows are never updated.
+// A deterministic plan and an atomic receipt prevent duplicate or partial runs.
+import assert from 'node:assert/strict';
+import { createHash, randomBytes } from 'node:crypto';
+import { createRequire } from 'node:module';
+import { spawnSync } from 'node:child_process';
+import { createReadStream, readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync, statSync, constants } from 'node:fs';
+import { homedir } from 'node:os';
+import { resolve, join, dirname, relative, isAbsolute } from 'node:path';
+import { Prisma, PrismaClient } from '@prisma/client';
+
+createRequire(import.meta.resolve('next/package.json'))('@next/env').loadEnvConfig(process.cwd());
+const mode = process.argv[2]; assert.ok(['--dry-run','--apply','--verify'].includes(mode), 'Use --dry-run, --apply, or --verify');
+const root = resolve('../..'), staging = join(homedir(), '.codex/backups/mra-v3/v2-import-source');
+const read = path => JSON.parse(readFileSync(path,'utf8'));
+const digest = value => createHash('sha256').update(value).digest('hex');
+const planBytes = readFileSync(join(staging,'import-plan.json'));
+const plan = JSON.parse(planBytes), planHash = digest(planBytes);
+assert.equal(planHash, readFileSync(join(staging,'import-plan.sha256'),'utf8'));
+assert.equal(plan.rulesSha256,digest(readFileSync(join(root,'docs/database/mra-v2-client-cleanup-rules.json'))),'Client mapping changed; regenerate the plan');
+const manifest = read(join(staging,'manifest.json'));
+assert.equal(plan.sourceSha256,manifest.archiveSha256);
+for(const [name,info] of Object.entries(manifest.collections)) assert.equal(digest(readFileSync(join(staging,name+'.json'))),info.sha256,'Source staging changed');
+const backup = read(join(root,'docs/database/v2-import-backup-verification.json'));
+assert.equal(backup.recoveredSuccessfully,true);
+assert.equal(backup.sourceUnchangedDuringVerification,true);
+assert.equal(digest(readFileSync(backup.backupPath)),backup.sha256,'Verified backup changed');
+const url = new URL(process.env.DATABASE_URL || '');
+assert.equal(url.protocol,'mysql:');assert.equal(decodeURIComponent(url.pathname.slice(1)),'mra_v3');
+assert.equal(process.env.STORAGE_DRIVER || 'local','local','Import supports local storage only');
+const uploadRoot = resolve(process.env.STORAGE_LOCAL_ROOT || './storage/uploads');
+const receiptKey = 'V2_IMPORT:' + plan.sourceSha256.slice(0,40);
+const models = new Map(Prisma.dmmf.datamodel.models.map(model=>[model.name[0].toLowerCase()+model.name.slice(1),model]));
+const modelName = table => { const found=[...models].find(([,model])=>model.dbName===table);return found?.[0]; };
+const target = new PrismaClient(); let db = target, shadowName, shadowCreated = false;
+const startedAt = new Date().toISOString();
+async function fileHash(path) { const hash=createHash('sha256');for await(const chunk of createReadStream(path))hash.update(chunk);return hash.digest('hex'); }
+function contained(base,key) {
+  const path=resolve(base,key), rel=relative(base,path);
+  assert.ok(rel && !rel.startsWith('..') && !isAbsolute(rel),'Unsafe storage path');return path;
+}
+function hydrate(modelName,row) {
+  const result={...row};
+  for(const field of models.get(modelName).fields)if(result[field.name]!==undefined && result[field.name]!==null){
+    if(field.type==='BigInt')result[field.name]=BigInt(result[field.name]);
+    if(field.type==='DateTime')result[field.name]=new Date(result[field.name]);
+  }
+  return result;
+}
+async function snapshot(client,database) {
+  assert.match(database,/^mra_v3(?:_v2_dry_[a-f0-9]{16})?$/);
+  const tables=await client.$queryRawUnsafe(`SELECT TABLE_NAME AS name FROM information_schema.TABLES WHERE TABLE_SCHEMA = '${database}' AND TABLE_TYPE = 'BASE TABLE' ORDER BY TABLE_NAME`);
+  const result={};
+  for(const table of tables){
+    assert.match(table.name,/^[a-z_]+$/);
+    const count=await client.$queryRawUnsafe(`SELECT COUNT(*) AS count FROM \`${database}\`.\`${table.name}\``);
+    const checksum=await client.$queryRawUnsafe(`CHECKSUM TABLE \`${database}\`.\`${table.name}\` EXTENDED`);
+    const value=checksum[0].Checksum??checksum[0].f1;assert.ok(value!==undefined&&value!==null);
+    result[table.name]={count:String(count[0].count),checksum:String(value)};
+  }
+  return result;
+}
+const json = value => JSON.stringify(value,(_,v)=>typeof v==='bigint'?String(v):v);
+function canonical(value) {
+  if(value instanceof Date)return value.toISOString();
+  if(value instanceof Prisma.Decimal)return value.toNumber();
+  if(typeof value==='bigint')return String(value);
+  if(Array.isArray(value))return value.map(canonical);
+  if(value&&typeof value==='object')return Object.fromEntries(Object.keys(value).sort().map(key=>[key,canonical(value[key])]));
+  return value;
+}
+async function verifyRows(client) {
+  // Verify every explicitly imported field, not only counts. Ignore default fields
+  // which were generated by MySQL/Prisma and are absent from the conversion plan.
+  for(const [modelName,rows] of Object.entries(plan.rows)) {
+    const model=models.get(modelName), hasId=model.fields.some(field=>field.name==='id');
+    const pk=hasId?['id']:model.primaryKey?.fields||model.fields.filter(field=>field.isId).map(field=>field.name);
+    assert.ok(pk.length,'No primary key metadata for '+modelName);
+    const expected=new Map(rows.map(row=>[pk.map(key=>row[key]).join(':'),row]));
+    const actual=hasId?await client[modelName].findMany({where:{id:{in:rows.map(row=>BigInt(row.id))}}}):await client[modelName].findMany();
+    let matched=0;
+    for(const row of actual){
+      const original=expected.get(pk.map(key=>row[key]).join(':'));if(!original)continue;
+      for(const [key,value] of Object.entries(original)) {
+        const field=model.fields.find(field=>field.name===key);
+        const expectedValue=field.type==='DateTime'&&value!==null?new Date(value).toISOString():field.type==='Decimal'&&value!==null?Number(value):value;
+        assert.equal(json(canonical(row[key])),json(canonical(expectedValue)),`Imported field mismatch: ${modelName}.${key}`);
+      }
+      matched++;
+    }
+    assert.equal(matched,rows.length,'Missing imported rows: '+modelName);
+    console.log('Verified '+modelName+': '+matched);
+  }
+}
+async function verifyCounts(client,database) {
+  const after=await snapshot(client,database);
+  for(const [table,before] of Object.entries(backup.rowCountsAndChecksums)) {
+    const name=modelName(table);
+    const added=(plan.rows[name]?.length||0)+(table==='audit_logs'?1:0);
+    assert.equal(Number(after[table].count),Number(before.count)+added,'Unexpected destination count: '+table);
+    if(!added)assert.equal(after[table].checksum,before.checksum,'Unrelated table changed: '+table);
+  }
+  return after;
+}
+async function verifySourceFiles(copy) {
+  let count=0;
+  for(const entry of plan.copies){
+    const source=contained(join(staging,'storage'),entry.source);
+    assert.equal(statSync(source).size,entry.bytes);assert.equal(await fileHash(source),entry.sha256,'Source file checksum mismatch');
+    if(copy){
+      const destination=contained(uploadRoot,entry.storageKey);
+      mkdirSync(dirname(destination),{recursive:true});
+      if(!existsSync(destination))copyFileSync(source,destination,constants.COPYFILE_EXCL);
+      assert.equal(statSync(destination).size,entry.bytes);assert.equal(await fileHash(destination),entry.sha256,'Destination file checksum mismatch');
+    }
+    if(++count%1000===0)console.log((copy?'Copied/verified ':'Verified source files ')+count+'/'+plan.copies.length);
+  }
+}
+async function verifyDestinationFiles() {
+  for(const entry of plan.copies){const path=contained(uploadRoot,entry.storageKey);assert.equal(statSync(path).size,entry.bytes);assert.equal(await fileHash(path),entry.sha256);}
+}
+let committed=false;
+try {
+  if(mode==='--dry-run') {
+    assert.ok(!/\bUSE\s+`?mra_v3`?\s*;/i.test(readFileSync(backup.backupPath,'utf8')));
+    shadowName='mra_v3_v2_dry_'+randomBytes(8).toString('hex');
+    await target.$executeRawUnsafe(`CREATE DATABASE \`${shadowName}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci`);
+    shadowCreated=true;
+    const restore=spawnSync('mysql.exe',[`--host=${url.hostname}`,`--port=${url.port||3306}`,`--user=${decodeURIComponent(url.username)}`,'--default-character-set=utf8mb4',`--database=${shadowName}`],{env:{...process.env,MYSQL_PWD:decodeURIComponent(url.password)},input:readFileSync(backup.backupPath),windowsHide:true,timeout:120000});
+    assert.equal(restore.status,0,'Dry-run database restore failed');
+    const shadowUrl=new URL(url);shadowUrl.pathname='/'+shadowName;
+    db=new PrismaClient({datasources:{db:{url:shadowUrl.toString()}}});
+  }
+  const database=shadowName||'mra_v3';
+  const receipts=await db.auditLog.findMany({where:{action:'V2_IMPORT_COMPLETED',correlationId:receiptKey}});
+  if(receipts.length){
+    assert.equal(receipts.length,1,'Duplicate import receipts');assert.equal(receipts[0].details.planSha256,planHash,'Existing import uses a different plan');
+    await verifyRows(db);await verifyCounts(db,database);if(mode!=='--dry-run')await verifyDestinationFiles();
+    console.log('Existing import verified; no duplicate rows written.');
+    if(mode!=='--dry-run')writeFileSync(join(root,'docs/database/mra-v2-import-reverification.json'),JSON.stringify({verifiedAt:new Date().toISOString(),planSha256:planHash,idempotent:true,rowsVerified:true,filesVerified:true},null,2)+'\n');
+  } else {
+    assert.notEqual(mode,'--verify','No completed import receipt exists');
+    assert.deepEqual(await snapshot(db,database),backup.rowCountsAndChecksums,'Target differs from verified backup; take a new backup and repeat dry run');
+    if(mode==='--apply') {
+      const dryRun=read(join(root,'docs/database/mra-v2-import-dry-run.json'));
+      assert.equal(dryRun.planSha256,planHash);assert.equal(dryRun.backupSha256,backup.sha256);assert.equal(dryRun.passed,true);
+    }
+    await verifySourceFiles(mode==='--apply');
+    await db.$transaction(async tx=>{
+      // MySQL advisory lock stays on this transaction's pinned connection.
+      const lock=await tx.$queryRaw`SELECT GET_LOCK('mra_v3_v2_import',0) AS acquired`;
+      assert.equal(Number(lock[0].acquired),1,'Another V2 import is active');
+      try {
+        const prior=await tx.auditLog.count({where:{action:'V2_IMPORT_COMPLETED',correlationId:receiptKey}});assert.equal(prior,0,'Import already completed');
+        const fk=await tx.$queryRaw`SELECT @@foreign_key_checks AS enabled`;assert.equal(Number(fk[0].enabled),1);
+        // Preserve the pre-import data. The current backup proves these business
+        // tables are empty; abort rather than overwrite a newly populated target.
+        for(const modelName of Object.keys(plan.rows)){
+          const model=models.get(modelName),table=model.dbName;
+          const before=Number(backup.rowCountsAndChecksums[table].count);
+          assert.equal(await tx[modelName].count(),before,'Concurrent data change: '+table);
+          if(before&&modelName!=='auditLog')throw new Error('Nonempty import destination: '+modelName);
+          const rows=plan.rows[modelName];
+          // Audit IDs are reserved too; collision aborts atomically. No skipDuplicates.
+          for(let offset=0;offset<rows.length;offset+=500)await tx[modelName].createMany({data:rows.slice(offset,offset+500).map(row=>hydrate(modelName,row))});
+          console.log('Inserted '+modelName+': '+rows.length);
+        }
+        await tx.auditLog.create({data:{action:'V2_IMPORT_COMPLETED',entityName:'DATABASE_MIGRATION',correlationId:receiptKey,details:{sourceArchiveSha256:plan.sourceSha256,planSha256:planHash,rulesSha256:plan.rulesSha256,backupSha256:backup.sha256,privateSourceDirectory:staging,reviewFile:join(staging,'import-plan.json'),rowCounts:Object.fromEntries(Object.entries(plan.rows).map(([model,rows])=>[model,rows.length]))}}});
+      } finally { await tx.$queryRaw`SELECT RELEASE_LOCK('mra_v3_v2_import')`; }
+    },{maxWait:30000,timeout:900000,isolationLevel:'Serializable'});
+    committed=true;
+    await verifyRows(db);const after=await verifyCounts(db,database);
+    if(mode==='--apply')await verifyDestinationFiles();
+    const report={startedAt,completedAt:new Date().toISOString(),database,mode,passed:true,sourceSha256:plan.sourceSha256,planSha256:planHash,backupSha256:backup.sha256,rowsByModel:Object.fromEntries(Object.entries(plan.rows).map(([model,rows])=>[model,rows.length])),filesVerified:plan.copies.length,rowValuesVerified:true,sourceDocumentsAccountedFor:plan.decisions.length,rowCountsAndChecksums:after,reviewPlanPath:join(staging,'import-plan.json'),uploadRoot:mode==='--apply'?uploadRoot:null};
+    writeFileSync(join(root,'docs/database',mode==='--dry-run'?'mra-v2-import-dry-run.json':'mra-v2-import-execution.json'),JSON.stringify(report,null,2)+'\n');
+    console.log(mode==='--dry-run'?'Dry run passed in isolated database.':'Import committed and verified.');
+  }
+} catch(error) {
+  // Do not print Prisma error messages containing full rows/password hashes.
+  console.error('V2 import failed: '+(error.code||error.name)+'. '+(error instanceof assert.AssertionError?error.message.split('\n')[0]:'See private failure record.'));
+  writeFileSync(join(staging,'last-failure.json'),JSON.stringify({at:new Date().toISOString(),mode,committed,code:error.code||error.name,message:error.message},null,2),{mode:0o600});
+  process.exitCode=1;
+} finally {
+  if(db!==target)await db.$disconnect();
+  if(shadowCreated)await target.$executeRawUnsafe(`DROP DATABASE \`${shadowName}\``);
+  await target.$disconnect();
+}
