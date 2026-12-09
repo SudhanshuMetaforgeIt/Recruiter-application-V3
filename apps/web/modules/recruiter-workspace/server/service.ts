@@ -11,7 +11,6 @@ export async function getRecruiterDashboard(db: PrismaClient, actor: Actor, quer
   allow(actor, ['RECRUITER', 'SUPER_ADMIN', 'ADMIN']);
   const requirements: Prisma.RequirementWhereInput = { deletedAt: null, client: { deletedAt: null }, assignments: { some: { userId: actor.id, status: 'ACTIVE' } } };
   const candidates: Prisma.CandidateWhereInput = { deletedAt: null };
-  const ownedCandidates: Prisma.CandidateWhereInput = { createdById: actor.id, deletedAt: null };
   const submissions: Prisma.SubmissionWhereInput = { recruiterId: actor.id, deletedAt: null, candidate: { deletedAt: null }, requirement: { deletedAt: null, client: { deletedAt: null } } };
   const now = new Date();
   const upcoming: Prisma.InterviewRoundWhereInput = { deletedAt: null, isActive: true, status: { in: ['SCHEDULED', 'RESCHEDULED'] }, scheduledAt: { gte: now }, submission: submissions };
@@ -22,7 +21,7 @@ export async function getRecruiterDashboard(db: PrismaClient, actor: Actor, quer
     db.interviewRound.findMany({ where: upcoming, take: 4, orderBy: { scheduledAt: 'asc' }, select: { id: true, roundType: true, scheduledAt: true, meetingLink: true, submission: { select: { candidate: { select: { firstName: true, lastName: true } }, requirement: { select: { title: true, client: { select: { name: true } } } } } } } }),
     db.auditLog.findMany({ where: { actorUserId: actor.id }, take: 5, orderBy: { createdAt: 'desc' }, select: { id: true, action: true, entityName: true, createdAt: true } }),
     db.requirement.findMany({ where: { AND: [requirements, { status: { notIn: ['CLOSED', 'ON_HOLD'] } }] }, orderBy: { createdAt: 'desc' }, take: 100, select: { id: true, title: true, requirementCode: true } }),
-    db.candidate.findMany({ where: { ...ownedCandidates, status: { notIn: ['BLACKLISTED', 'DO_NOT_CONTACT', 'INACTIVE', 'PLACED'] }, resumes: { some: { isCurrent: true } } }, orderBy: { createdAt: 'desc' }, take: 100, select: { id: true, firstName: true, lastName: true, email: true, resumes: { where: { isCurrent: true }, take: 1, select: { id: true, fileName: true } } } }),
+    db.candidate.findMany({ where: { ...candidates, status: { notIn: ['BLACKLISTED', 'DO_NOT_CONTACT', 'INACTIVE', 'PLACED'] }, resumes: { some: { isCurrent: true } } }, orderBy: { createdAt: 'desc' }, take: 100, select: { id: true, firstName: true, lastName: true, email: true, resumes: { where: { isCurrent: true }, take: 1, select: { id: true, fileName: true } } } }),
     db.notification.count({ where: { recipientUserId: actor.id, isRead: false } }),
     getLegacyWorkflow(db, actor.id),
   ]);

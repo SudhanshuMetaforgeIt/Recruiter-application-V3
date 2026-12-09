@@ -1,7 +1,7 @@
 import { refreshCandidateSearchIndex } from '../../recruiter-workspace/server/candidate-search';
 import { z } from 'zod';
 import { action } from './actions';
-import { audit, candidateScope, isManager, parseId, requirementFor, requirementScope, submissionScope } from './common';
+import { audit, candidateReadScope, candidateScope, isManager, parseId, requirementFor, requirementScope, submissionScope } from './common';
 import { dateTime, email, id, text } from './resources';
 import { ConfigError } from '../../system-config/server/catalog';
 import { createVendorService } from '../../vendors/server/service';
@@ -35,7 +35,7 @@ action('POST', '/client-portal/submissions/{id}/reject', 'Client portal', 'Rejec
 }));
 
 action('GET', '/candidates/{id}/skills', 'Candidates', 'Read the skills associated with a candidate', internal, empty, async ({ db, actor, ids }) => {
-  if (!await db.candidate.findFirst({ where: { AND: [{ id: ids.id }, candidateScope(actor)] } })) throw new ConfigError('NOT_FOUND', 404);
+  if (!await db.candidate.findFirst({ where: { AND: [{ id: ids.id }, candidateReadScope(actor)] } })) throw new ConfigError('NOT_FOUND', 404);
   return db.candidateSkill.findMany({ where: { candidateId: ids.id }, select: { skill: true } });
 });
 action('PUT', '/candidates/{id}/skills', 'Candidates', 'Replace a candidate skill list with existing skill IDs', internal, z.object({ skillIds: z.array(id).max(100) }).strict(), async ({ db, actor, ids }, input) => db.$transaction(async tx => {
@@ -57,13 +57,13 @@ action('PUT', '/requirements/{id}/skills', 'Requirements', 'Replace required and
   await tx.requirementSkill.createMany({ data: input.skills.map(item => ({ requirementId: ids.id, skillId: parseId(item.skillId), classification: item.classification })) });
   await audit(tx, actor, 'REQUIREMENT_SKILLS_UPDATED', 'REQUIREMENT', ids.id); return input;
 }));
-action('GET', '/candidates/{id}/education', 'Candidates', 'Read candidate education', internal, empty, async ({ db, actor, ids }) => { if (!await db.candidate.findFirst({ where: { AND: [{ id: ids.id }, candidateScope(actor)] } })) throw new ConfigError('NOT_FOUND', 404); return db.candidateEducation.findMany({ where: { candidateId: ids.id }, take: 100 }); });
+action('GET', '/candidates/{id}/education', 'Candidates', 'Read candidate education', internal, empty, async ({ db, actor, ids }) => { if (!await db.candidate.findFirst({ where: { AND: [{ id: ids.id }, candidateReadScope(actor)] } })) throw new ConfigError('NOT_FOUND', 404); return db.candidateEducation.findMany({ where: { candidateId: ids.id }, take: 100 }); });
 action('POST', '/candidates/{id}/education', 'Candidates', 'Add an education record', internal, z.object({ qualification: text(), institution: text().optional(), startDate: dateTime.optional(), endDate: dateTime.optional() }).strict(), async ({ db, actor, ids }, input) => db.$transaction(async tx => {
   if (!await tx.candidate.findFirst({ where: { AND: [{ id: ids.id }, candidateScope(actor)] } })) throw new ConfigError('NOT_FOUND', 404);
   if (input.startDate && input.endDate && new Date(input.startDate) > new Date(input.endDate)) throw new ConfigError('INVALID_DATE_RANGE', 400);
   const row = await tx.candidateEducation.create({ data: { ...input, candidateId: ids.id, startDate: input.startDate ? new Date(input.startDate) : undefined, endDate: input.endDate ? new Date(input.endDate) : undefined } }); await audit(tx, actor, 'EDUCATION_ADDED', 'CANDIDATE', ids.id); return row;
 }), 201);
-action('GET', '/candidates/{id}/experience', 'Candidates', 'Read candidate employment history', internal, empty, async ({ db, actor, ids }) => { if (!await db.candidate.findFirst({ where: { AND: [{ id: ids.id }, candidateScope(actor)] } })) throw new ConfigError('NOT_FOUND', 404); return db.candidateWorkExperience.findMany({ where: { candidateId: ids.id }, take: 100 }); });
+action('GET', '/candidates/{id}/experience', 'Candidates', 'Read candidate employment history', internal, empty, async ({ db, actor, ids }) => { if (!await db.candidate.findFirst({ where: { AND: [{ id: ids.id }, candidateReadScope(actor)] } })) throw new ConfigError('NOT_FOUND', 404); return db.candidateWorkExperience.findMany({ where: { candidateId: ids.id }, take: 100 }); });
 action('POST', '/candidates/{id}/experience', 'Candidates', 'Add candidate employment history', internal, z.object({ employer: text(), designation: text(200).optional(), startDate: dateTime.optional(), endDate: dateTime.optional(), description: text(5000).optional() }).strict(), async ({ db, actor, ids }, input) => db.$transaction(async tx => {
   if (!await tx.candidate.findFirst({ where: { AND: [{ id: ids.id }, candidateScope(actor)] } })) throw new ConfigError('NOT_FOUND', 404);
   if (input.startDate && input.endDate && new Date(input.startDate) > new Date(input.endDate)) throw new ConfigError('INVALID_DATE_RANGE', 400);

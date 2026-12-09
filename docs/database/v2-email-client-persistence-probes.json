@@ -1,0 +1,36 @@
+{
+  "commit": "53d04ff46345f6e012616f7e86e19de8109f7fe9",
+  "scope": "Actual ensureMailClient helper with an in-memory model; no controller/auth/mailbox/full-pipeline replay",
+  "networkCalls": 0,
+  "databaseWrites": 0,
+  "cases": [
+    {
+      "inputClientName": "noreply@maestrolabs.com",
+      "existingNames": [],
+      "createdNewClient": true,
+      "createdName": "noreply@maestrolabs.com"
+    },
+    {
+      "inputClientName": "Synthetic sender display name",
+      "existingNames": [],
+      "createdNewClient": true,
+      "createdName": "Synthetic sender display name"
+    },
+    {
+      "inputClientName": "ITC",
+      "existingNames": [
+        "ITC Infotech"
+      ],
+      "createdNewClient": true,
+      "createdName": "ITC"
+    },
+    {
+      "inputClientName": "itc infotech",
+      "existingNames": [
+        "ITC Infotech"
+      ],
+      "createdNewClient": false,
+      "createdName": null
+    }
+  ]
+}

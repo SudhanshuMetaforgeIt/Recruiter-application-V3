@@ -1,0 +1,25 @@
+{
+  "submissions": {
+    "total": 1180,
+    "withImportedRequirement": 827,
+    "withHeldRequirement": 353
+  },
+  "interviews": {
+    "total": 51,
+    "withValidSourceSubmissionId": 51,
+    "withCurrentlyImportedRequirement": 42,
+    "sourceLegacyRecruiterPresent": 5
+  },
+  "feedback": {
+    "total": 9,
+    "validSourceInterviewId": 9,
+    "originalAuthorPresent": 0,
+    "rejectedWithMissingComments": 2
+  },
+  "approvals": {
+    "total": 51,
+    "candidateNamesCount": 54,
+    "hasSubmissionIds": 0,
+    "hasReviewerId": 51
+  }
+}

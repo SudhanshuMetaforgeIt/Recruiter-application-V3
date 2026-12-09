@@ -1,0 +1,8 @@
+{
+  "observedAt": "2026-11-23T05:36:09.357Z",
+  "realNextServer": true,
+  "checks": 21,
+  "allSixUnauthorizedRolesDeniedForUiAndApi": true,
+  "superAdminPageAndApiSucceeded": true,
+  "targetDatabaseIsDisposable": true
+}

@@ -1,0 +1,152 @@
+erDiagram
+    direction LR
+    candidate["candidate_profiles"] {
+        bigint id PK "NOT NULL"
+        varchar_50_ candidate_code UK "NOT NULL"
+        varchar_255_ email UK "NOT NULL"
+        bigint created_by_id FK "NOT NULL"
+        bigint updated_by_id FK "NULL"
+        enum status "NOT NULL"
+    }
+    candidateResume["candidate_resume_versions"] {
+        bigint id PK "NOT NULL"
+        bigint candidate_id FK "NOT NULL"
+        varchar_500_ storage_key UK "NOT NULL"
+        bigint uploaded_by_id FK "NOT NULL"
+        int version "NOT NULL"
+    }
+    requirement["requirements"] {
+        bigint id PK "NOT NULL"
+        varchar_30_ requirement_code UK "NOT NULL"
+        bigint client_id FK "NOT NULL"
+        bigint client_contact_id FK "NULL"
+        bigint created_by_id FK "NOT NULL"
+        bigint lead_id FK "NULL"
+        enum status "NOT NULL"
+    }
+    submission["submissions"] {
+        bigint id PK "NOT NULL"
+        bigint requirement_id FK "NOT NULL"
+        bigint candidate_id FK "NOT NULL"
+        bigint recruiter_id FK "NOT NULL"
+        bigint resume_id FK "NOT NULL"
+        bigint lead_reviewed_by_id FK "NULL"
+        bigint submitted_to_client_by_id FK "NULL"
+        bigint assignment_id FK "NULL"
+        bigint vendor_candidate_source_id FK "NULL"
+        enum status "NOT NULL"
+    }
+    interviewRound["interview_rounds"] {
+        bigint id PK "NOT NULL"
+        bigint submission_id FK "NOT NULL"
+        bigint cancelled_by_id FK "NULL"
+        bigint replaced_round_id FK "NULL"
+        bigint scheduled_by_id FK "NOT NULL"
+        enum status "NOT NULL"
+        tinyint_1_ is_active "NOT NULL"
+    }
+    offer["offers"] {
+        bigint id PK "NOT NULL"
+        bigint submission_id FK "NOT NULL"
+        varchar_50_ offer_code UK "NULL"
+        bigint replaced_offer_id FK "NULL"
+        bigint created_by_id FK "NOT NULL"
+        bigint updated_by_id FK "NULL"
+        int version "NOT NULL"
+        enum status "NOT NULL"
+    }
+    communication["communication_logs"] {
+        bigint id PK "NOT NULL"
+        bigint user_id FK "NULL"
+        bigint candidate_id FK "NULL"
+        bigint requirement_id FK "NULL"
+        bigint submission_id FK "NULL"
+        bigint client_id FK "NULL"
+        bigint offer_id FK "NULL"
+        char_64_ graph_message_dedup_key UK "NULL"
+        enum status "NOT NULL"
+    }
+    notification["notifications"] {
+        bigint id PK "NOT NULL"
+        bigint recipient_user_id FK "NOT NULL"
+    }
+    notificationDelivery["notification_deliveries"] {
+        bigint id PK "NOT NULL"
+        bigint notification_id FK "NOT NULL"
+        enum status "NOT NULL"
+    }
+    vendor["vendors"] {
+        bigint id PK "NOT NULL"
+        varchar_50_ vendor_code UK "NOT NULL"
+        enum account_status "NOT NULL"
+    }
+    vendorRequirementShare["vendor_requirement_shares"] {
+        bigint id PK "NOT NULL"
+        bigint vendor_id FK "NOT NULL"
+        bigint requirement_id FK "NOT NULL"
+        bigint shared_by FK "NOT NULL"
+        bigint withdrawn_by FK "NULL"
+        enum share_status "NOT NULL"
+    }
+    vendorResponseRecord["vendor_response_records"] {
+        bigint id PK "NOT NULL"
+        bigint vendor_id FK "NULL"
+        bigint vendor_requirement_share_id FK "NULL"
+        bigint communication_log_id FK, UK "NOT NULL"
+        bigint matched_requirement_id FK "NULL"
+        enum processing_status "NOT NULL"
+    }
+    vendorCandidateSource["vendor_candidate_sources"] {
+        bigint id PK "NOT NULL"
+        bigint vendor_response_record_id FK "NOT NULL"
+        bigint candidate_id FK "NULL"
+        bigint resume_version_id FK "NULL"
+        bigint reviewed_by FK "NULL"
+        enum review_status "NOT NULL"
+    }
+    systemConfigCategory["system_config_categories"] {
+        bigint id PK "NOT NULL"
+        varchar_100_ category_key UK "NOT NULL"
+        tinyint_1_ is_active "NOT NULL"
+    }
+    systemConfiguration["system_configurations"] {
+        bigint id PK "NOT NULL"
+        bigint category_id FK "NOT NULL"
+        varchar_150_ config_key UK "NOT NULL"
+        bigint updated_by FK "NULL"
+        tinyint_1_ is_active "NOT NULL"
+        int version "NOT NULL"
+    }
+    systemFeatureToggle["system_feature_toggles"] {
+        bigint id PK "NOT NULL"
+        bigint category_id FK "NOT NULL"
+        varchar_150_ feature_key UK "NOT NULL"
+        bigint updated_by FK "NULL"
+        tinyint_1_ is_enabled "NOT NULL"
+        int version "NOT NULL"
+    }
+    candidate ||..o{ candidateResume : "candidate_id"
+    candidate |o..o{ communication : "candidate_id"
+    offer |o..o{ communication : "offer_id"
+    requirement |o..o{ communication : "requirement_id"
+    submission |o..o{ communication : "submission_id"
+    interviewRound |o..o{ interviewRound : "replaced_round_id"
+    submission ||..o{ interviewRound : "submission_id"
+    notification ||..o{ notificationDelivery : "notification_id"
+    offer |o..o{ offer : "replaced_offer_id"
+    submission ||..o{ offer : "submission_id"
+    candidate ||..o{ submission : "candidate_id"
+    requirement ||..o{ submission : "requirement_id"
+    candidateResume ||..o{ submission : "resume_id + candidate_id"
+    vendorCandidateSource |o..o{ submission : "vendor_candidate_source_id + candidate_id"
+    systemConfigCategory ||..o{ systemConfiguration : "category_id"
+    systemConfigCategory ||..o{ systemFeatureToggle : "category_id"
+    candidate |o..o{ vendorCandidateSource : "candidate_id"
+    candidateResume |o..o{ vendorCandidateSource : "resume_version_id + candidate_id"
+    vendorResponseRecord ||..o{ vendorCandidateSource : "vendor_response_record_id"
+    requirement ||..o{ vendorRequirementShare : "requirement_id"
+    vendor ||..o{ vendorRequirementShare : "vendor_id"
+    communication ||..o| vendorResponseRecord : "communication_log_id"
+    requirement |o..o{ vendorResponseRecord : "matched_requirement_id"
+    vendor |o..o{ vendorResponseRecord : "vendor_id"
+    vendorRequirementShare |o..o{ vendorResponseRecord : "vendor_requirement_share_id"

@@ -1,0 +1,119 @@
+{
+  "observedAt": "2026-11-19T12:14:06.646Z",
+  "server": [
+    {
+      "version": "8.4.11",
+      "databaseName": "mra_v3",
+      "collationName": "utf8mb4_0900_ai_ci"
+    }
+  ],
+  "migrations": [
+    {
+      "name": "20261119123000_initial_v3",
+      "checksum": "5803e8e8626181edec9b5c1df7e3d6a5221d16eb844c296cab73aeac51a50b12",
+      "finishedAt": "2026-11-19T12:14:03.175Z",
+      "rolledBackAt": null
+    }
+  ],
+  "applicationTableCount": 51,
+  "totalTableCount": 52,
+  "foreignKeyCount": 105,
+  "checks": [
+    {
+      "tableName": "notification_delivery_attempts",
+      "name": "ck_attempt_number",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "name": "ck_delivery_attempts",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "interview_feedback",
+      "name": "ck_fail_notes",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "offers",
+      "name": "ck_joined_date",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "submissions",
+      "name": "ck_lead_rejection",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "offers",
+      "name": "ck_offer_dates",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "offers",
+      "name": "ck_offer_decline",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "submissions",
+      "name": "ck_resubmission_count",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "name": "ck_resume_version",
+      "enforced": "YES"
+    },
+    {
+      "tableName": "performance_targets",
+      "name": "ck_target_scope",
+      "enforced": "YES"
+    }
+  ],
+  "functionalUniqueIndexes": [
+    {
+      "tableName": "requirement_assignments",
+      "name": "uq_requirement_active_assignment",
+      "expression": "(case when (`status` = _utf8mb4\\'ACTIVE\\') then 1 else NULL end)"
+    },
+    {
+      "tableName": "interview_feedback",
+      "name": "uq_round_current_feedback",
+      "expression": "(case when `is_current` then 1 else NULL end)"
+    },
+    {
+      "tableName": "interview_rounds",
+      "name": "uq_submission_active_interview",
+      "expression": "(case when `is_active` then 1 else NULL end)"
+    },
+    {
+      "tableName": "offers",
+      "name": "uq_submission_current_offer",
+      "expression": "(case when `is_current` then 1 else NULL end)"
+    },
+    {
+      "tableName": "user_roles",
+      "name": "uq_user_active_role",
+      "expression": "(case when (`ended_at` is null) then 1 else NULL end)"
+    },
+    {
+      "tableName": "team_members",
+      "name": "uq_user_active_team",
+      "expression": "(case when (`ended_at` is null) then 1 else NULL end)"
+    }
+  ],
+  "fullTextIndexes": [
+    {
+      "tableName": "candidate_search_index",
+      "name": "candidate_search_index_search_text_idx"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "name": "candidate_resume_versions_extracted_text_idx"
+    }
+  ],
+  "candidateEmailCollation": "utf8mb4_0900_ai_ci",
+  "modeledSchemaDrift": false,
+  "businessRowCount": 0,
+  "status": "up to date"
+}

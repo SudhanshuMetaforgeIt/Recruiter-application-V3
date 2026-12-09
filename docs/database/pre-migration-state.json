@@ -1,0 +1,14 @@
+{
+  "observedAt": "2026-11-19T12:13:34.725Z",
+  "server": [
+    {
+      "version": "8.4.11",
+      "databaseName": "mra_v3",
+      "collationName": "utf8mb4_0900_ai_ci"
+    }
+  ],
+  "tables": [],
+  "migrationName": "20261119123000_initial_v3",
+  "checksum": "5803e8e8626181edec9b5c1df7e3d6a5221d16eb844c296cab73aeac51a50b12",
+  "userAuthorized": true
+}

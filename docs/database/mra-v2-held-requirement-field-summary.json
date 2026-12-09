@@ -1,0 +1,29 @@
+{
+  "heldRequirements": 810,
+  "allFieldProblems": {
+    "work_mode: Missing or unsupported work mode": 611,
+    "location: Exceeds 200 characters": 5,
+    "client_id: Linked to an excluded client entry": 208,
+    "currency: Unsupported or ambiguous currency/unit": 2,
+    "min_salary: Outside decimal(12,2) range": 3,
+    "max_salary: Outside decimal(12,2) range": 3,
+    "title: Exceeds 255 characters": 1
+  },
+  "countsMayOverlap": true,
+  "firstRejectionCounts": {
+    "MISSING_OR_AMBIGUOUS_WORK_MODE": 595,
+    "STRING_TOO_LONG: location": 5,
+    "UNRESOLVED_CLIENTS": 208,
+    "STRING_TOO_LONG: title": 1,
+    "DECIMAL_OVERFLOW: minSalary": 1
+  },
+  "unmappedOptionalFields": [
+    "client_contact_id",
+    "department",
+    "job_description_storage_key",
+    "qualification",
+    "target_closure_date",
+    "closed_at"
+  ],
+  "missingOriginalCreator": "created_by_id uses the inactive migration actor; the source has no creator field"
+}

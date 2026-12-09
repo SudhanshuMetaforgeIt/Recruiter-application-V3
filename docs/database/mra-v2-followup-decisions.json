@@ -1,0 +1,47 @@
+{
+  "batch": "V2 follow-up decisions",
+  "originalImportPlanUnchanged": true,
+  "candidateOverrides": [
+    {
+      "sourceId": "6ae85538f251fcbab9287bc4",
+      "currentCompany": "Unknown"
+    },
+    {
+      "sourceId": "6ae85538f251fcbab9287dfa",
+      "currentCompany": "Unknown",
+      "currentCtc": null
+    },
+    {
+      "sourceId": "6ae85538f251fcbab9287feb",
+      "currentCompany": "Unknown",
+      "currentCtc": null
+    },
+    {
+      "sourceId": "6ae85538f251fcbab9287ff8",
+      "currentCompany": "Unknown",
+      "currentCtc": null
+    }
+  ],
+  "skipRemaining": {
+    "candidate_documents": 4,
+    "notifications": 3298,
+    "email_ingestion_events": 600
+  },
+  "existingImportedNotificationsAndSources": "Retain existing rows; no deletion authorized",
+  "submissions": {
+    "resumeMapping": "None requested",
+    "state": "Pending schema decision; current resumeId is required"
+  },
+  "submission_histories": "Import only after parent submission and its status mapping are resolved",
+  "requirements": "Full field audit prepared; no guessed corrections approved",
+  "interviewsAndApprovals": "Investigate parent references and historical actor/identity evidence before importing",
+  "candidateRecoveryState": "Completed and independently reverified; four candidates imported without resumes",
+  "remainingReviewCounts": {
+    "requirements": 810,
+    "requirement_assignments": 340,
+    "submissions": 1180,
+    "submission_histories": 371,
+    "interviews_feedback_approvals": 111
+  },
+  "remainingReviewTotal": 2812
+}

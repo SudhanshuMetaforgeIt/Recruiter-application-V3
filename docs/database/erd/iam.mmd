@@ -1,0 +1,87 @@
+erDiagram
+    direction LR
+    permission["permissions"] {
+        bigint id PK "NOT NULL"
+        varchar_100_ name UK "NOT NULL"
+        varchar_100_ code UK "NOT NULL"
+        varchar_50_ module "NOT NULL"
+        varchar_255_ description "NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+    }
+    rolePermission["role_permissions"] {
+        bigint role_id PK, FK "NOT NULL"
+        bigint permission_id PK, FK "NOT NULL"
+        datetime_3_ assigned_at "NOT NULL"
+    }
+    role["roles"] {
+        bigint id PK "NOT NULL"
+        varchar_50_ name UK "NOT NULL"
+        varchar_50_ code UK "NOT NULL"
+        varchar_255_ description "NULL"
+        tinyint_1_ is_system "NOT NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+    }
+    userTeam["team_members"] {
+        bigint user_id FK "NOT NULL"
+        bigint team_id FK "NOT NULL"
+        tinyint_1_ is_primary "NOT NULL"
+        datetime_3_ joined_at "NOT NULL"
+        bigint id PK "NOT NULL"
+        datetime_3_ ended_at "NULL"
+    }
+    team["teams"] {
+        bigint id PK "NOT NULL"
+        varchar_100_ name UK "NOT NULL"
+        varchar_50_ code UK "NULL"
+        text description "NULL"
+        bigint lead_id FK "NULL"
+        tinyint_1_ is_active "NOT NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+        datetime_3_ deleted_at "NULL"
+    }
+    userRole["user_roles"] {
+        bigint user_id FK "NOT NULL"
+        bigint role_id FK "NOT NULL"
+        datetime_3_ assigned_at "NOT NULL"
+        bigint assigned_by_id FK "NULL"
+        bigint id PK "NOT NULL"
+        datetime_3_ ended_at "NULL"
+    }
+    session["user_sessions"] {
+        bigint id PK "NOT NULL"
+        bigint user_id FK "NOT NULL"
+        varchar_255_ token_hash UK "NOT NULL"
+        varchar_45_ ip_address "NULL"
+        text user_agent "NULL"
+        tinyint_1_ is_valid "NOT NULL"
+        datetime_3_ expires_at "NOT NULL"
+        datetime_3_ last_activity_at "NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+    }
+    user["users"] {
+        bigint id PK "NOT NULL"
+        varchar_255_ email UK "NOT NULL"
+        varchar_255_ password_hash "NOT NULL"
+        varchar_100_ first_name "NOT NULL"
+        varchar_100_ last_name "NOT NULL"
+        varchar_50_ phone "NULL"
+        tinyint_1_ is_active "NOT NULL"
+        tinyint_1_ is_super_admin "NOT NULL"
+        datetime_3_ last_login_at "NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+        datetime_3_ deleted_at "NULL"
+    }
+    permission ||--o{ rolePermission : "permission_id"
+    role ||--o{ rolePermission : "role_id"
+    team ||..o{ userTeam : "team_id"
+    user ||..o{ userTeam : "user_id"
+    user |o..o{ team : "lead_id"
+    user |o..o{ userRole : "assigned_by_id"
+    role ||..o{ userRole : "role_id"
+    user ||..o{ userRole : "user_id"
+    user ||..o{ session : "user_id"

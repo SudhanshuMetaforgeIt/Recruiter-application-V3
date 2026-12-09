@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "purpose": "User-provided client consolidation rules for the V2-to-V3 migration; no database writes",
+  "matching": "Trim and case-fold exact source clientName; do not infer association from email domains",
+  "excludedSourceNames": [
+    "noreply@maestrolabs.com",
+    "em@em1.cloudflare.com",
+    "hyma@technipros.com",
+    "hiring@bigforecruit.com",
+    "ryan@mahaugha.com",
+    "techjobs@9cv9.com",
+    "A",
+    "AutoMail Test Client",
+    "codersbrain",
+    "Default Client",
+    "Other",
+    "me@hemanttyagi.in",
+    "parimiusharani7209@gmail.com",
+    "Sterling Toll Pvt"
+  ],
+  "policies": {
+    "unmatched": "PENDING_REVIEW",
+    "deletedSources": "Preserve original deletion timestamp in provenance; do not reactivate deleted contacts",
+    "excludedReferences": "Report dependent records for review; never cascade-delete their requirements or history",
+    "placeholderContacts": "Do not treat default.client@metaforgeit.com as a verified business contact",
+    "missingContactEmails": "Do not fabricate contact emails or merge people solely by first name",
+    "contactCreation": "Canonical client association is approved; actual contact creation still requires validated contact fields"
+  },
+  "clients": [
+    {
+      "name": "ITC Infotech",
+      "sourceNames": [
+        "ITC",
+        "ITC Infotech",
+        "Divya",
+        "divya Bhavani",
+        "ARCTIC",
+        "Rajeshwari",
+        "shobana",
+        "sakshi",
+        "tejasree",
+        "Divya.Grover@itcinfotech.com",
+        "Arctic.Naha@itcinfotech.com",
+        "Bhavya.Duggirala@itcinfotech.com",
+        "Chakravarthy.Tejasree@itcinfotech.com",
+        "Jhinuk.Moitra@itcinfotech.com",
+        "KARTHEEK.G@itcinfotech.com",
+        "Laila.Rodrigues@itcinfotech.com",
+        "Likhita.Bhattu@itcinfotech.com",
+        "Mamatha.R@itcinfotech.com",
+        "Manikandan.G@itcinfotech.com",
+        "Manisha.Mittal@itcinfotech.com",
+        "Mohamad.Nadeem@itcinfotech.com",
+        "Neeraj.S2@itcinfotech.com",
+        "Prakash.R@itcinfotech.com",
+        "Prashanth.Selvaraj@itcinfotech.com",
+        "Preetha.M@itcinfotech.com",
+        "Priyanka.Kumari3@itcinfotech.com",
+        "Rajeshwari.Negi@itcinfotech.com",
+        "Recruitment.Team@itcinfotech.com",
+        "Rinku.Nagpal@itcinfotech.com",
+        "Sananda.Mukherjee@itcinfotech.com",
+        "Shilpa.Shreelaja@itcinfotech.com",
+        "Shobana.P@itcinfotech.com",
+        "Shruti.Patel@itcinfotech.com",
+        "Spoorthi.H@itcinfotech.com",
+        "Sudan.Bhovi@itcinfotech.com",
+        "Tejasree.Chakravarthy@itcinfotech.com",
+        "Vivekananda.KV@itcinfotech.com"
+      ]
+    },
+    {
+      "name": "LTTS",
+      "sourceNames": [
+        "LTTS",
+        "Chavda Prabha",
+        "Nikitha",
+        "kallol",
+        "Kallol Chakraborty",
+        "Kallol Chakraborty <Kallol.Chakraborty@Ltts.com>",
+        "Kallol.Chakraborty@Ltts.com",
+        "Ashwini.Kudi@Ltts.com",
+        "Bowya.Bowya_ext@Ltts.com",
+        "Caroline.Anisha_ext@Ltts.com",
+        "Deepashree.Bc_ext@Ltts.com",
+        "Kiran.N_ext@Ltts.com",
+        "Pampa.Sengarai_ext@Ltts.com",
+        "Pranati",
+        "Pranati Paul",
+        "Pranati.Paul_ext@Ltts.com",
+        "Rithika.G_ext@Ltts.com",
+        "Sai.Keerthi_ext@Ltts.com",
+        "Trayeetanu Ganguly",
+        "Trayeetanu.Ganguly@Ltts.com",
+        "Vinayakumarp.Patil_ext@Ltts.com",
+        "postmaster@LnttsGroup.onmicrosoft.com",
+        "Janani",
+        "janani.m@idexcel.com"
+      ],
+      "notes": "User confirmed IDexcel and its listed contacts belong to LTTS."
+    },
+    {
+      "name": "KPMG",
+      "sourceNames": [
+        "KPMG",
+        "Poonam Pal",
+        "Saurav",
+        "harshadabhosle@kpmg.com",
+        "molishamehra@kpmg.com",
+        "puneetsharma5@kpmg.com",
+        "vinutaks@kpmg.com",
+        "kavitha",
+        "Molisha"
+      ]
+    },
+    {
+      "name": "Deloitte",
+      "sourceNames": [
+        "Deloitte",
+        "lankesh",
+        "Lankesh Ramappa",
+        "Vijaya",
+        "Simha Tr, Vijaya",
+        "Simha Tr, Vijaya <vsimhatr@deloitte.com>",
+        "vsimhatr@deloitte.com",
+        "vaishnavi.g@idexcel.com",
+        "Vaishnavi Gosai"
+      ]
+    },
+    {
+      "name": "Accenture",
+      "notes": "User confirmed iExcel/Iexcel and its listed contacts belong to Accenture.",
+      "sourceNames": [
+        "Accenture",
+        "Anusha",
+        "Anusha K",
+        "anusha.k@iexcel.co.in",
+        "neeharika.s@iexcel.co.in",
+        "Iexcel",
+        "hiring@iexcel.co.in"
+      ]
+    },
+    {
+      "name": "MetaForge (Internal)",
+      "sourceNames": [
+        "Metaforge (Internal)",
+        "harish",
+        "Charlie",
+        "charlie@metaforgeit.com",
+        "Rachana Golkonda",
+        "rachana.g@metaforgeit.com",
+        "Raghu K",
+        "rahima.s@metaforgeit.com",
+        "pavani.J@metaforgeit.com",
+        "MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@metaforgeit.com"
+      ]
+    },
+    {
+      "name": "Levitate Consulting",
+      "sourceNames": [
+        "levitateconsulting",
+        "rajmohan@levitateconsulting.tech"
+      ]
+    },
+    {
+      "name": "Eximietas Design",
+      "sourceNames": [
+        "Vineeth",
+        "vineeth.v@eximietas.design"
+      ]
+    },
+    {
+      "name": "El-Shaddai Technologies",
+      "notes": "Third Party",
+      "sourceNames": [
+        "John"
+      ]
+    }
+  ],
+  "exclusionReasons": {
+    "hyma@technipros.com": "User confirmed LinkedIn response, not a client",
+    "hiring@bigforecruit.com": "User confirmed LinkedIn response, not a client",
+    "ryan@mahaugha.com": "User confirmed LinkedIn response, not a client",
+    "techjobs@9cv9.com": "User confirmed LinkedIn response, not a client",
+    "A": "User requested removal",
+    "AutoMail Test Client": "Test client; user requested removal",
+    "codersbrain": "LinkedIn response, not a client",
+    "Default Client": "Placeholder; user requested removal",
+    "Other": "Placeholder; user requested removal",
+    "me@hemanttyagi.in": "Candidate response, not a client",
+    "parimiusharani7209@gmail.com": "Candidate response, not a client",
+    "Sterling Toll Pvt": "LinkedIn response, not a client"
+  }
+}

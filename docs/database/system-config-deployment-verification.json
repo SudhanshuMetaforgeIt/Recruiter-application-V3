@@ -1,0 +1,28 @@
+{
+  "appliedAt": "2026-11-23T05:31:01.370Z",
+  "verifiedAt": "2026-11-23T05:31:06.762Z",
+  "database": "mra_v3",
+  "migration": {
+    "name": "20261123090000_system_config_v1",
+    "checksum": "9909d98518ccd9e53ae6487ee7c92a4b873431abce3a107d317b4aa83ef4e7e0",
+    "finishedAt": "2026-11-23T05:31:01.370Z",
+    "rolledBackAt": null
+  },
+  "initialTableCount": 59,
+  "finalTableCount": 62,
+  "newTables": [
+    "system_config_categories",
+    "system_configurations",
+    "system_feature_toggles"
+  ],
+  "backupPath": "C:\\Users\\Sudhanshu Yadav\\.codex\\backups\\mra-v3\\before_system_config_2026-11-23T05-25-14-831Z_28fa2f06.sql",
+  "backupVerified": true,
+  "legacyColumnHashesPreserved": true,
+  "originalMigrationsUnchanged": true,
+  "auditFindings": [],
+  "modeledSchemaDrift": false,
+  "foreignKeys": 126,
+  "checkConstraints": 19,
+  "functionalUniqueIndexes": 8,
+  "databaseReset": false
+}

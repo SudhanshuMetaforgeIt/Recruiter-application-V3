@@ -11,6 +11,8 @@ from .processing import extract, match
 from .worker import celery, process, email_sync
 from .mail import configured as mail_configured
 from .modules.resume_parser.schemas import ResumeResult
+from .modules.candidate_matching.schemas import CandidateBatch
+from .modules.candidate_matching.service import match_candidates
 
 app = FastAPI(title='MetaForge V3 AI service', version='1.0.0', description='Internal service. Use the V3 web API for user sessions and record authorization. Local extraction is deterministic; Gemini is opt-in.')
 key_header = APIKeyHeader(name='X-API-Key', auto_error=False)
@@ -44,6 +46,9 @@ def resume(data: TextInput): return parse('resume', data)
 
 @app.post('/api/v1/match', tags=['Matching'], dependencies=[Depends(authorize)])
 def matching(data: MatchInput): return match(data)
+
+@app.post('/api/v1/match/candidates', tags=['Matching'], dependencies=[Depends(authorize)])
+def candidate_matching(data: CandidateBatch): return match_candidates(data)
 
 @app.post('/api/v1/documents/extract', tags=['Extraction'], dependencies=[Depends(authorize)])
 async def document(file: UploadFile = File(...)):

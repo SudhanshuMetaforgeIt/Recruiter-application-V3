@@ -1,0 +1,21 @@
+{
+  "completedAt": "2026-11-23T12:13:04.478Z",
+  "passed": true,
+  "decisionsSha256": "8794bc1d6fc2e66157096dba6a4ea3949f91196643d4ffa8e1c26080e16fe108",
+  "backupSha256": "ef7fd79bfa88bdbf9b9ee901d924bb8c422b9bbec89f2ce3e4042bc9bc4e77eb",
+  "created": {
+    "candidate": 4,
+    "candidateSearchIndex": 4,
+    "candidateEducation": 2,
+    "skill": 14,
+    "candidateSkill": 55
+  },
+  "resumesImported": 0,
+  "company": "Unknown",
+  "invalidCurrentCtc": null,
+  "totalCandidates": 22094,
+  "totalResumes": 5345,
+  "existingNotificationsUnchanged": true,
+  "existingEmailSourcesUnchanged": true,
+  "secondaryIssues": 0
+}

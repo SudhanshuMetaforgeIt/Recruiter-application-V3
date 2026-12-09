@@ -1,0 +1,86 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+
+# Environment files
+.env
+.env*.local
+!.env.example
+
+# Next.js / Build outputs
+.next/
+out/
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.pem
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.system_config_test_*/
+
+# Local storage uploads
+storage/uploads/
+
+# Local V2 production backups (contain personal data and authentication material)
+/mongo data backup MRA_V2/
+/mongo data backup MRA_V2-20261123T093839Z-1-002/
+/mongo data backup MRA_V2-20261123T093839Z-1-002.zip
+
+.auth_test_*/
+
+.dashboard_test_*/
+
+.requirement_states_test_*/
+.api_test_*/
+.venv/
+__pycache__/
+*.egg-info/
+apps/web/public/swagger/
+
+# Local mail ingestion heartbeat
+apps/web/data/
+
+apps/web/.lead_dashboard_check/
+
+# Private candidate and JD documents (never commit uploaded files)
+**/storage/uploads/
+**/uploads/
+**/resumes/
+*.[pP][dD][fF]
+*.[dD][oO][cC]
+*.[dD][oO][cC][xX]
+*.[rR][tT][fF]
+*.[oO][dD][tT]
+
+# Environment secrets; templates remain versioned
+.env.*
+!.env.example
+!.env.*.example
+
+# Runtime logs and local data stores
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.bson
+*.dump
+
+# Generated local verification output
+**/.lead_dashboard_check/
+**/.client_email_check/

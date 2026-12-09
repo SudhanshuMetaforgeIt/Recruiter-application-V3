@@ -40,6 +40,9 @@ export function requirementScope(actor: Actor): Prisma.RequirementWhereInput {
   return { deletedAt: null, OR: [{ createdById: actor.id }, { leadId: actor.id }, { assignments: { some: { userId: actor.id, status: 'ACTIVE' } } }, ...(isLead(actor) ? [{ assignments: { some: { status: 'ACTIVE' as const, recruiter: { isActive:true, deletedAt:null, userTeams: { some: { endedAt:null, team: { leadId:actor.id, isActive:true, deletedAt:null } } } } } } }] : [])] };
 }
 export function candidateReadScope(actor: Actor): Prisma.CandidateWhereInput {
+  // The talent directory is shared: creator ownership must never limit an
+  // internal recruiter's ability to discover, inspect or source a candidate.
+  // Use candidateScope separately for profile mutations.
   if (actor.roles.some(role => ['SUPER_ADMIN', 'ADMIN', 'TEAM_LEAD', 'LEAD', 'RECRUITER'].includes(role))) return { deletedAt: null };
   return candidateScope(actor);
 }

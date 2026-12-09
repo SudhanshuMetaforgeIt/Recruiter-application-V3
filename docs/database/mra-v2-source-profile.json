@@ -1,0 +1,1949 @@
+{
+  "archive": "mongo data backup MRA_V2/backups/full_backup_20261123_145602.tar.gz",
+  "collections": [
+    {
+      "collection": "daily_attendance_reports",
+      "documents": 10,
+      "fields": {
+        "_id": 10,
+        "reportDate": 10,
+        "__v": 10,
+        "allClear": 10,
+        "createdAt": 10,
+        "errorMessage": 10,
+        "loggedInCount": 10,
+        "missingCount": 10,
+        "notes": 10,
+        "recipient": 10,
+        "recruiterSnapshots": 10,
+        "sender": 10,
+        "sentAt": 10,
+        "status": 10,
+        "subject": 10,
+        "totalRecruiters": 10,
+        "updatedAt": 10
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 10
+        },
+        "reportDate": {
+          "str": 10
+        },
+        "__v": {
+          "int": 10
+        },
+        "allClear": {
+          "bool": 10
+        },
+        "createdAt": {
+          "datetime": 10
+        },
+        "errorMessage": {
+          "NoneType": 9,
+          "str": 1
+        },
+        "loggedInCount": {
+          "int": 10
+        },
+        "missingCount": {
+          "int": 10
+        },
+        "notes": {
+          "str": 9,
+          "NoneType": 1
+        },
+        "recipient": {
+          "str": 10
+        },
+        "recruiterSnapshots": {
+          "list": 10
+        },
+        "sender": {
+          "str": 10
+        },
+        "sentAt": {
+          "datetime": 10
+        },
+        "status": {
+          "str": 10
+        },
+        "subject": {
+          "str": 10
+        },
+        "totalRecruiters": {
+          "int": 10
+        },
+        "updatedAt": {
+          "datetime": 10
+        }
+      }
+    },
+    {
+      "collection": "user_audit_logs",
+      "documents": 179,
+      "fields": {
+        "_id": 179,
+        "userId": 179,
+        "date": 179,
+        "__v": 179,
+        "createdAt": 179,
+        "firstLoginTime": 179,
+        "ipAddress": 179,
+        "lastActiveAt": 179,
+        "latestLogoutTime": 179,
+        "loginCount": 179,
+        "orgId": 179,
+        "role": 179,
+        "status": 179,
+        "updatedAt": 179,
+        "userAgent": 179,
+        "userEmail": 179,
+        "userName": 179,
+        "userObjectId": 179
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 179
+        },
+        "userId": {
+          "str": 179
+        },
+        "date": {
+          "str": 179
+        },
+        "__v": {
+          "int": 179
+        },
+        "createdAt": {
+          "datetime": 179
+        },
+        "firstLoginTime": {
+          "datetime": 179
+        },
+        "ipAddress": {
+          "str": 179
+        },
+        "lastActiveAt": {
+          "datetime": 179
+        },
+        "latestLogoutTime": {
+          "datetime": 84,
+          "NoneType": 95
+        },
+        "loginCount": {
+          "int": 179
+        },
+        "orgId": {
+          "ObjectId": 179
+        },
+        "role": {
+          "str": 179
+        },
+        "status": {
+          "str": 179
+        },
+        "updatedAt": {
+          "datetime": 179
+        },
+        "userAgent": {
+          "str": 179
+        },
+        "userEmail": {
+          "str": 179
+        },
+        "userName": {
+          "str": 179
+        },
+        "userObjectId": {
+          "ObjectId": 179
+        }
+      }
+    },
+    {
+      "collection": "submissions",
+      "documents": 1180,
+      "fields": {
+        "_id": 1180,
+        "orgId": 1180,
+        "submissionId": 1180,
+        "candidateId": 1180,
+        "requirementId": 1180,
+        "clientId": 1180,
+        "recruiterId": 1180,
+        "leadId": 1180,
+        "stage": 1180,
+        "leadApprovalStatus": 1180,
+        "matchScore": 1180,
+        "submittedAt": 1180,
+        "leadApprovedAt": 1180,
+        "clientForwardedAt": 1180,
+        "rejectionReason": 1180,
+        "deletedAt": 1180,
+        "legacyPostgresId": 1180,
+        "legacy": 1180,
+        "schemaVersion": 1180,
+        "createdAt": 1180,
+        "updatedAt": 1180,
+        "__v": 152
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 1180
+        },
+        "orgId": {
+          "ObjectId": 1180
+        },
+        "submissionId": {
+          "str": 1180
+        },
+        "candidateId": {
+          "ObjectId": 1180
+        },
+        "requirementId": {
+          "ObjectId": 1180
+        },
+        "clientId": {
+          "ObjectId": 1180
+        },
+        "recruiterId": {
+          "ObjectId": 1180
+        },
+        "leadId": {
+          "NoneType": 1117,
+          "ObjectId": 63
+        },
+        "stage": {
+          "str": 1180
+        },
+        "leadApprovalStatus": {
+          "str": 1180
+        },
+        "matchScore": {
+          "int": 1180
+        },
+        "submittedAt": {
+          "datetime": 1180
+        },
+        "leadApprovedAt": {
+          "NoneType": 1121,
+          "datetime": 59
+        },
+        "clientForwardedAt": {
+          "NoneType": 376,
+          "datetime": 804
+        },
+        "rejectionReason": {
+          "str": 1027,
+          "NoneType": 153
+        },
+        "deletedAt": {
+          "NoneType": 1180
+        },
+        "legacyPostgresId": {
+          "str": 1028,
+          "NoneType": 152
+        },
+        "legacy": {
+          "dict": 1028,
+          "NoneType": 152
+        },
+        "schemaVersion": {
+          "int": 1180
+        },
+        "createdAt": {
+          "datetime": 1180
+        },
+        "updatedAt": {
+          "datetime": 1180
+        },
+        "__v": {
+          "int": 152
+        }
+      }
+    },
+    {
+      "collection": "ai_parsing_jobs",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    },
+    {
+      "collection": "requirement_assignments",
+      "documents": 1032,
+      "fields": {
+        "_id": 1032,
+        "orgId": 1032,
+        "requirementId": 1032,
+        "recruiterId": 1032,
+        "assignedBy": 1032,
+        "assignedOn": 1032,
+        "status": 1032,
+        "notes": 1032,
+        "legacyPostgresId": 1032,
+        "legacy": 1032,
+        "deletedAt": 1032,
+        "schemaVersion": 1032,
+        "createdAt": 1032,
+        "updatedAt": 1032
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 1032
+        },
+        "orgId": {
+          "ObjectId": 1032
+        },
+        "requirementId": {
+          "ObjectId": 1032
+        },
+        "recruiterId": {
+          "ObjectId": 1032
+        },
+        "assignedBy": {
+          "ObjectId": 1032
+        },
+        "assignedOn": {
+          "datetime": 1032
+        },
+        "status": {
+          "str": 1032
+        },
+        "notes": {
+          "NoneType": 1032
+        },
+        "legacyPostgresId": {
+          "str": 1032
+        },
+        "legacy": {
+          "NoneType": 1032
+        },
+        "deletedAt": {
+          "NoneType": 1032
+        },
+        "schemaVersion": {
+          "int": 1032
+        },
+        "createdAt": {
+          "datetime": 1032
+        },
+        "updatedAt": {
+          "datetime": 1032
+        }
+      }
+    },
+    {
+      "collection": "clients",
+      "documents": 112,
+      "fields": {
+        "_id": 112,
+        "orgId": 112,
+        "clientId": 112,
+        "clientName": 112,
+        "domain": 112,
+        "tier": 112,
+        "status": 112,
+        "slaDays": 112,
+        "pocContacts": 112,
+        "accountLeadId": 112,
+        "deliveryGapScore": 112,
+        "agreementsUrl": 112,
+        "deletedAt": 112,
+        "legacyPostgresId": 112,
+        "legacy": 112,
+        "schemaVersion": 112,
+        "createdAt": 112,
+        "updatedAt": 112,
+        "__v": 6
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 112
+        },
+        "orgId": {
+          "ObjectId": 112
+        },
+        "clientId": {
+          "str": 112
+        },
+        "clientName": {
+          "str": 112
+        },
+        "domain": {
+          "str": 112
+        },
+        "tier": {
+          "str": 112
+        },
+        "status": {
+          "str": 112
+        },
+        "slaDays": {
+          "int": 112
+        },
+        "pocContacts": {
+          "list": 112
+        },
+        "accountLeadId": {
+          "NoneType": 112
+        },
+        "deliveryGapScore": {
+          "int": 112
+        },
+        "agreementsUrl": {
+          "NoneType": 112
+        },
+        "deletedAt": {
+          "NoneType": 70,
+          "datetime": 42
+        },
+        "legacyPostgresId": {
+          "str": 110,
+          "NoneType": 2
+        },
+        "legacy": {
+          "dict": 110,
+          "NoneType": 2
+        },
+        "schemaVersion": {
+          "int": 112
+        },
+        "createdAt": {
+          "datetime": 112
+        },
+        "updatedAt": {
+          "datetime": 112
+        },
+        "__v": {
+          "int": 6
+        }
+      }
+    },
+    {
+      "collection": "interviews",
+      "documents": 51,
+      "fields": {
+        "_id": 51,
+        "orgId": 51,
+        "interviewId": 51,
+        "submissionId": 51,
+        "candidateId": 51,
+        "requirementId": 51,
+        "round": 51,
+        "dateTime": 51,
+        "durationMinutes": 51,
+        "mode": 51,
+        "meetingUrl": 51,
+        "interviewerName": 51,
+        "interviewerEmail": 51,
+        "status": 51,
+        "notes": 51,
+        "candidateEmail": 46,
+        "candidatePhone": 46,
+        "reminderSent": 46,
+        "emailSent": 46,
+        "whatsappSent": 46,
+        "whatsappUrl": 46,
+        "deletedAt": 51,
+        "legacyPostgresId": 51,
+        "legacy": 51,
+        "schemaVersion": 51,
+        "createdAt": 51,
+        "updatedAt": 51,
+        "__v": 6
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 51
+        },
+        "orgId": {
+          "ObjectId": 51
+        },
+        "interviewId": {
+          "str": 51
+        },
+        "submissionId": {
+          "ObjectId": 51
+        },
+        "candidateId": {
+          "ObjectId": 51
+        },
+        "requirementId": {
+          "ObjectId": 51
+        },
+        "round": {
+          "str": 51
+        },
+        "dateTime": {
+          "datetime": 51
+        },
+        "durationMinutes": {
+          "int": 51
+        },
+        "mode": {
+          "str": 51
+        },
+        "meetingUrl": {
+          "NoneType": 46,
+          "str": 5
+        },
+        "interviewerName": {
+          "str": 51
+        },
+        "interviewerEmail": {
+          "str": 51
+        },
+        "status": {
+          "str": 51
+        },
+        "notes": {
+          "NoneType": 31,
+          "str": 20
+        },
+        "candidateEmail": {
+          "NoneType": 40,
+          "str": 6
+        },
+        "candidatePhone": {
+          "NoneType": 40,
+          "str": 6
+        },
+        "reminderSent": {
+          "bool": 46
+        },
+        "emailSent": {
+          "bool": 46
+        },
+        "whatsappSent": {
+          "bool": 46
+        },
+        "whatsappUrl": {
+          "NoneType": 45,
+          "str": 1
+        },
+        "deletedAt": {
+          "NoneType": 51
+        },
+        "legacyPostgresId": {
+          "str": 45,
+          "NoneType": 6
+        },
+        "legacy": {
+          "dict": 45,
+          "NoneType": 6
+        },
+        "schemaVersion": {
+          "int": 51
+        },
+        "createdAt": {
+          "datetime": 51
+        },
+        "updatedAt": {
+          "datetime": 51
+        },
+        "__v": {
+          "int": 6
+        }
+      }
+    },
+    {
+      "collection": "offers",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    },
+    {
+      "collection": "organizations",
+      "documents": 1,
+      "fields": {
+        "_id": 1,
+        "name": 1,
+        "slug": 1,
+        "tier": 1,
+        "active": 1,
+        "schemaVersion": 1,
+        "createdAt": 1,
+        "updatedAt": 1
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 1
+        },
+        "name": {
+          "str": 1
+        },
+        "slug": {
+          "str": 1
+        },
+        "tier": {
+          "str": 1
+        },
+        "active": {
+          "bool": 1
+        },
+        "schemaVersion": {
+          "int": 1
+        },
+        "createdAt": {
+          "datetime": 1
+        },
+        "updatedAt": {
+          "datetime": 1
+        }
+      }
+    },
+    {
+      "collection": "teams",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    },
+    {
+      "collection": "candidate_documents",
+      "documents": 5349,
+      "fields": {
+        "_id": 5349,
+        "orgId": 5349,
+        "candidateId": 5349,
+        "documentType": 5349,
+        "fileMetadataId": 5349,
+        "isPrimaryResume": 5349,
+        "deletedAt": 5349,
+        "schemaVersion": 5349,
+        "createdAt": 5349,
+        "updatedAt": 5349,
+        "__v": 1148
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 5349
+        },
+        "orgId": {
+          "ObjectId": 5349
+        },
+        "candidateId": {
+          "ObjectId": 5349
+        },
+        "documentType": {
+          "str": 5349
+        },
+        "fileMetadataId": {
+          "ObjectId": 5349
+        },
+        "isPrimaryResume": {
+          "bool": 5349
+        },
+        "deletedAt": {
+          "NoneType": 5349
+        },
+        "schemaVersion": {
+          "int": 5349
+        },
+        "createdAt": {
+          "datetime": 5349
+        },
+        "updatedAt": {
+          "datetime": 5349
+        },
+        "__v": {
+          "int": 1148
+        }
+      }
+    },
+    {
+      "collection": "ai_match_scores",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    },
+    {
+      "collection": "email_ingestion_events",
+      "documents": 1285,
+      "fields": {
+        "_id": 1285,
+        "orgId": 1285,
+        "idempotencyKey": 1285,
+        "graphMessageId": 1285,
+        "internetMessageId": 1285,
+        "source": 1285,
+        "status": 1285,
+        "errorMessage": 1285,
+        "requirementId": 1285,
+        "requirementCode": 1285,
+        "payload": 1285,
+        "legacyPostgresId": 1285,
+        "deletedAt": 1285,
+        "schemaVersion": 1285,
+        "createdAt": 1285,
+        "updatedAt": 1285
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 1285
+        },
+        "orgId": {
+          "ObjectId": 1285
+        },
+        "idempotencyKey": {
+          "str": 1285
+        },
+        "graphMessageId": {
+          "str": 1285
+        },
+        "internetMessageId": {
+          "NoneType": 303,
+          "str": 982
+        },
+        "source": {
+          "str": 1285
+        },
+        "status": {
+          "str": 1285
+        },
+        "errorMessage": {
+          "NoneType": 1285
+        },
+        "requirementId": {
+          "ObjectId": 1285
+        },
+        "requirementCode": {
+          "str": 1285
+        },
+        "payload": {
+          "dict": 1285
+        },
+        "legacyPostgresId": {
+          "str": 1285
+        },
+        "deletedAt": {
+          "NoneType": 1285
+        },
+        "schemaVersion": {
+          "int": 1285
+        },
+        "createdAt": {
+          "datetime": 1285
+        },
+        "updatedAt": {
+          "datetime": 1285
+        }
+      }
+    },
+    {
+      "collection": "candidate_blacklist",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    },
+    {
+      "collection": "counters",
+      "documents": 1,
+      "fields": {
+        "_id": 1,
+        "orgId": 1,
+        "seq": 1
+      },
+      "types": {
+        "_id": {
+          "str": 1
+        },
+        "orgId": {
+          "ObjectId": 1
+        },
+        "seq": {
+          "int": 1
+        }
+      }
+    },
+    {
+      "collection": "activity_logs",
+      "documents": 143,
+      "fields": {
+        "_id": 143,
+        "orgId": 143,
+        "userId": 143,
+        "userName": 143,
+        "userEmail": 143,
+        "userRole": 143,
+        "action": 143,
+        "category": 143,
+        "targetEntity": 143,
+        "targetId": 143,
+        "clientName": 143,
+        "ipAddress": 143,
+        "status": 143,
+        "details": 143,
+        "schemaVersion": 143,
+        "createdAt": 143,
+        "updatedAt": 143,
+        "__v": 143
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 143
+        },
+        "orgId": {
+          "ObjectId": 143
+        },
+        "userId": {
+          "ObjectId": 143
+        },
+        "userName": {
+          "str": 143
+        },
+        "userEmail": {
+          "str": 143
+        },
+        "userRole": {
+          "str": 143
+        },
+        "action": {
+          "str": 143
+        },
+        "category": {
+          "str": 143
+        },
+        "targetEntity": {
+          "str": 143
+        },
+        "targetId": {
+          "NoneType": 32,
+          "str": 111
+        },
+        "clientName": {
+          "NoneType": 135,
+          "str": 8
+        },
+        "ipAddress": {
+          "str": 143
+        },
+        "status": {
+          "str": 143
+        },
+        "details": {
+          "dict": 143
+        },
+        "schemaVersion": {
+          "int": 143
+        },
+        "createdAt": {
+          "datetime": 143
+        },
+        "updatedAt": {
+          "datetime": 143
+        },
+        "__v": {
+          "int": 143
+        }
+      }
+    },
+    {
+      "collection": "submission_histories",
+      "documents": 371,
+      "fields": {
+        "_id": 371,
+        "orgId": 371,
+        "submissionId": 371,
+        "previousStage": 371,
+        "newStage": 371,
+        "performedBy": 371,
+        "notes": 371,
+        "legacyPostgresId": 371,
+        "legacy": 371,
+        "schemaVersion": 371,
+        "createdAt": 371,
+        "updatedAt": 371,
+        "__v": 233
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 371
+        },
+        "orgId": {
+          "ObjectId": 371
+        },
+        "submissionId": {
+          "ObjectId": 371
+        },
+        "previousStage": {
+          "str": 371
+        },
+        "newStage": {
+          "str": 371
+        },
+        "performedBy": {
+          "ObjectId": 371
+        },
+        "notes": {
+          "NoneType": 136,
+          "str": 235
+        },
+        "legacyPostgresId": {
+          "str": 138,
+          "NoneType": 233
+        },
+        "legacy": {
+          "dict": 138,
+          "NoneType": 233
+        },
+        "schemaVersion": {
+          "int": 371
+        },
+        "createdAt": {
+          "datetime": 371
+        },
+        "updatedAt": {
+          "datetime": 371
+        },
+        "__v": {
+          "int": 233
+        }
+      }
+    },
+    {
+      "collection": "job_locks",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    },
+    {
+      "collection": "email_templates",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    },
+    {
+      "collection": "requirements",
+      "documents": 1950,
+      "fields": {
+        "_id": 1950,
+        "orgId": 1950,
+        "reqCode": 1950,
+        "title": 1950,
+        "clientId": 1950,
+        "clientName": 1950,
+        "priority": 1950,
+        "status": 1950,
+        "assignmentStatus": 1950,
+        "openings": 1950,
+        "submissionsCount": 1950,
+        "interviewsCount": 1950,
+        "placedCount": 1950,
+        "budgetRange": 1950,
+        "budgetText": 1950,
+        "assignedLeadId": 1950,
+        "assignedRecruiterIds": 1950,
+        "skillsRequired": 1950,
+        "mandatorySkills": 1950,
+        "experienceRange": 1950,
+        "location": 1950,
+        "emailArrivedTime": 1950,
+        "clientEmail": 1950,
+        "toEmails": 1950,
+        "ccEmails": 1950,
+        "sourceMessageId": 1950,
+        "sourceClientJdId": 1950,
+        "sourceSubject": 1950,
+        "idempotencyKey": 1950,
+        "deletedAt": 1950,
+        "legacyPostgresId": 1950,
+        "legacy": 1950,
+        "schemaVersion": 1950,
+        "createdAt": 1950,
+        "updatedAt": 1950,
+        "__v": 175,
+        "firstDetectedAt": 175,
+        "references": 175,
+        "revokeRequested": 175,
+        "lastSeenAt": 167,
+        "lastUpdatedAt": 169,
+        "conversationId": 153,
+        "inReplyTo": 153,
+        "revokeReason": 152,
+        "sourceEmailBody": 152,
+        "sourceEmailHtml": 152,
+        "sourceFromName": 152,
+        "description": 152,
+        "rolesAndResponsibilities": 152,
+        "employmentType": 152,
+        "workMode": 152,
+        "noticePeriod": 152,
+        "experienceLevel": 152,
+        "sourceEmailReceivedAt": 152,
+        "experience": 60
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 1950
+        },
+        "orgId": {
+          "ObjectId": 1950
+        },
+        "reqCode": {
+          "str": 1950
+        },
+        "title": {
+          "str": 1950
+        },
+        "clientId": {
+          "ObjectId": 1950
+        },
+        "clientName": {
+          "str": 1950
+        },
+        "priority": {
+          "str": 1950
+        },
+        "status": {
+          "str": 1950
+        },
+        "assignmentStatus": {
+          "str": 1950
+        },
+        "openings": {
+          "int": 1950
+        },
+        "submissionsCount": {
+          "int": 1950
+        },
+        "interviewsCount": {
+          "int": 1950
+        },
+        "placedCount": {
+          "int": 1950
+        },
+        "budgetRange": {
+          "dict": 1950
+        },
+        "budgetText": {
+          "str": 1466,
+          "NoneType": 484
+        },
+        "assignedLeadId": {
+          "NoneType": 1931,
+          "ObjectId": 19
+        },
+        "assignedRecruiterIds": {
+          "list": 1950
+        },
+        "skillsRequired": {
+          "list": 1950
+        },
+        "mandatorySkills": {
+          "list": 1950
+        },
+        "experienceRange": {
+          "dict": 1950
+        },
+        "location": {
+          "str": 1950
+        },
+        "emailArrivedTime": {
+          "datetime": 1950
+        },
+        "clientEmail": {
+          "str": 1950
+        },
+        "toEmails": {
+          "list": 1950
+        },
+        "ccEmails": {
+          "list": 1950
+        },
+        "sourceMessageId": {
+          "NoneType": 468,
+          "str": 1482
+        },
+        "sourceClientJdId": {
+          "str": 111,
+          "NoneType": 1839
+        },
+        "sourceSubject": {
+          "NoneType": 469,
+          "str": 1481
+        },
+        "idempotencyKey": {
+          "NoneType": 833,
+          "str": 1117
+        },
+        "deletedAt": {
+          "NoneType": 1949,
+          "datetime": 1
+        },
+        "legacyPostgresId": {
+          "str": 1798,
+          "NoneType": 152
+        },
+        "legacy": {
+          "dict": 1798,
+          "NoneType": 152
+        },
+        "schemaVersion": {
+          "int": 1950
+        },
+        "createdAt": {
+          "datetime": 1950
+        },
+        "updatedAt": {
+          "datetime": 1950
+        },
+        "__v": {
+          "int": 175
+        },
+        "firstDetectedAt": {
+          "datetime": 175
+        },
+        "references": {
+          "list": 175
+        },
+        "revokeRequested": {
+          "bool": 175
+        },
+        "lastSeenAt": {
+          "datetime": 167
+        },
+        "lastUpdatedAt": {
+          "datetime": 68,
+          "NoneType": 101
+        },
+        "conversationId": {
+          "str": 25,
+          "NoneType": 128
+        },
+        "inReplyTo": {
+          "str": 142,
+          "NoneType": 11
+        },
+        "revokeReason": {
+          "NoneType": 149,
+          "str": 3
+        },
+        "sourceEmailBody": {
+          "str": 140,
+          "NoneType": 12
+        },
+        "sourceEmailHtml": {
+          "str": 140,
+          "NoneType": 12
+        },
+        "sourceFromName": {
+          "NoneType": 151,
+          "str": 1
+        },
+        "description": {
+          "str": 151,
+          "NoneType": 1
+        },
+        "rolesAndResponsibilities": {
+          "NoneType": 141,
+          "str": 11
+        },
+        "employmentType": {
+          "NoneType": 142,
+          "str": 10
+        },
+        "workMode": {
+          "str": 80,
+          "NoneType": 72
+        },
+        "noticePeriod": {
+          "NoneType": 114,
+          "str": 38
+        },
+        "experienceLevel": {
+          "NoneType": 143,
+          "str": 9
+        },
+        "sourceEmailReceivedAt": {
+          "datetime": 152
+        },
+        "experience": {
+          "str": 9,
+          "NoneType": 51
+        }
+      }
+    },
+    {
+      "collection": "notifications",
+      "documents": 7298,
+      "fields": {
+        "_id": 7298,
+        "orgId": 7298,
+        "userId": 7298,
+        "type": 7298,
+        "title": 7298,
+        "message": 7298,
+        "entityId": 7298,
+        "entityType": 7298,
+        "readAt": 7298,
+        "schemaVersion": 7298,
+        "__v": 7298,
+        "createdAt": 7298,
+        "updatedAt": 7298
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 7298
+        },
+        "orgId": {
+          "ObjectId": 7298
+        },
+        "userId": {
+          "ObjectId": 7298
+        },
+        "type": {
+          "str": 7298
+        },
+        "title": {
+          "str": 7298
+        },
+        "message": {
+          "str": 7298
+        },
+        "entityId": {
+          "ObjectId": 7298
+        },
+        "entityType": {
+          "str": 7298
+        },
+        "readAt": {
+          "NoneType": 4776,
+          "datetime": 2522
+        },
+        "schemaVersion": {
+          "int": 7298
+        },
+        "__v": {
+          "int": 7298
+        },
+        "createdAt": {
+          "datetime": 7298
+        },
+        "updatedAt": {
+          "datetime": 7298
+        }
+      }
+    },
+    {
+      "collection": "recruiter_analytics",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    },
+    {
+      "collection": "candidates",
+      "documents": 22094,
+      "fields": {
+        "_id": 22094,
+        "orgId": 22094,
+        "candidateId": 22094,
+        "name": 22094,
+        "email": 22094,
+        "phone": 22094,
+        "linkedInUrl": 22094,
+        "currentCompany": 22094,
+        "qualification": 22094,
+        "totalExperienceYears": 22094,
+        "relevantExperienceYears": 22094,
+        "currentCtc": 22094,
+        "expectedCtc": 22094,
+        "noticePeriodDays": 22094,
+        "currentLocation": 22094,
+        "preferredLocation": 22094,
+        "offerInHand": 22094,
+        "interviewAvailability": 22094,
+        "reasonForChange": 22094,
+        "notes": 22094,
+        "skills": 22094,
+        "resumeFileId": 22094,
+        "resumeFileName": 22094,
+        "sourcedByRecruiterId": 22094,
+        "status": 22094,
+        "deletedAt": 22094,
+        "legacyPostgresId": 22094,
+        "legacy": 22094,
+        "schemaVersion": 22094,
+        "createdAt": 22094,
+        "updatedAt": 22094,
+        "__v": 1148
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 22094
+        },
+        "orgId": {
+          "ObjectId": 22094
+        },
+        "candidateId": {
+          "str": 22094
+        },
+        "name": {
+          "str": 22094
+        },
+        "email": {
+          "str": 22094
+        },
+        "phone": {
+          "str": 22094
+        },
+        "linkedInUrl": {
+          "str": 1636,
+          "NoneType": 20458
+        },
+        "currentCompany": {
+          "str": 2062,
+          "NoneType": 20032
+        },
+        "qualification": {
+          "str": 4927,
+          "NoneType": 17167
+        },
+        "totalExperienceYears": {
+          "int": 21870,
+          "float": 224
+        },
+        "relevantExperienceYears": {
+          "int": 22002,
+          "float": 92
+        },
+        "currentCtc": {
+          "int": 20917,
+          "float": 1177
+        },
+        "expectedCtc": {
+          "int": 21846,
+          "float": 248
+        },
+        "noticePeriodDays": {
+          "int": 22094
+        },
+        "currentLocation": {
+          "str": 17896,
+          "NoneType": 4198
+        },
+        "preferredLocation": {
+          "str": 3942,
+          "NoneType": 18152
+        },
+        "offerInHand": {
+          "str": 22094
+        },
+        "interviewAvailability": {
+          "str": 120,
+          "NoneType": 21974
+        },
+        "reasonForChange": {
+          "str": 531,
+          "NoneType": 21563
+        },
+        "notes": {
+          "str": 20063,
+          "NoneType": 2031
+        },
+        "skills": {
+          "list": 22094
+        },
+        "resumeFileId": {
+          "ObjectId": 5338,
+          "NoneType": 16756
+        },
+        "resumeFileName": {
+          "str": 5605,
+          "NoneType": 16489
+        },
+        "sourcedByRecruiterId": {
+          "ObjectId": 22094
+        },
+        "status": {
+          "str": 22094
+        },
+        "deletedAt": {
+          "NoneType": 22094
+        },
+        "legacyPostgresId": {
+          "str": 20949,
+          "NoneType": 1145
+        },
+        "legacy": {
+          "dict": 20949,
+          "NoneType": 1145
+        },
+        "schemaVersion": {
+          "int": 22094
+        },
+        "createdAt": {
+          "datetime": 22094
+        },
+        "updatedAt": {
+          "datetime": 22094
+        },
+        "__v": {
+          "int": 1148
+        }
+      },
+      "quality": {
+        "blankEmails": 0,
+        "duplicateNonblankEmailGroups": 0,
+        "duplicateCandidateCodeGroups": 0,
+        "statuses": {
+          "New": 20948,
+          "Submitted": 1,
+          "Parsed": 1145
+        }
+      }
+    },
+    {
+      "collection": "interview_feedbacks",
+      "documents": 9,
+      "fields": {
+        "_id": 9,
+        "orgId": 9,
+        "interviewId": 9,
+        "overallScore": 9,
+        "recommendation": 9,
+        "comments": 9,
+        "legacyPostgresId": 9,
+        "legacy": 9,
+        "schemaVersion": 9,
+        "createdAt": 9,
+        "updatedAt": 9
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 9
+        },
+        "orgId": {
+          "ObjectId": 9
+        },
+        "interviewId": {
+          "ObjectId": 9
+        },
+        "overallScore": {
+          "int": 9
+        },
+        "recommendation": {
+          "str": 9
+        },
+        "comments": {
+          "NoneType": 9
+        },
+        "legacyPostgresId": {
+          "str": 9
+        },
+        "legacy": {
+          "NoneType": 9
+        },
+        "schemaVersion": {
+          "int": 9
+        },
+        "createdAt": {
+          "datetime": 9
+        },
+        "updatedAt": {
+          "datetime": 9
+        }
+      }
+    },
+    {
+      "collection": "file_metadata",
+      "documents": 5879,
+      "fields": {
+        "_id": 5879,
+        "orgId": 5879,
+        "fileId": 5879,
+        "originalName": 5879,
+        "mimeType": 5879,
+        "sizeBytes": 5879,
+        "storageProvider": 5879,
+        "bucketName": 5879,
+        "storageKey": 5879,
+        "checksumSha256": 5879,
+        "scanStatus": 5879,
+        "uploadedBy": 5879,
+        "deletedAt": 5879,
+        "legacyPostgresId": 5879,
+        "legacy": 5879,
+        "schemaVersion": 5879,
+        "createdAt": 5879,
+        "updatedAt": 5879,
+        "__v": 1679
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 5879
+        },
+        "orgId": {
+          "ObjectId": 5879
+        },
+        "fileId": {
+          "str": 5879
+        },
+        "originalName": {
+          "str": 5879
+        },
+        "mimeType": {
+          "str": 5879
+        },
+        "sizeBytes": {
+          "int": 5879
+        },
+        "storageProvider": {
+          "str": 5879
+        },
+        "bucketName": {
+          "str": 5879
+        },
+        "storageKey": {
+          "str": 5879
+        },
+        "checksumSha256": {
+          "str": 5879
+        },
+        "scanStatus": {
+          "str": 5879
+        },
+        "uploadedBy": {
+          "ObjectId": 5879
+        },
+        "deletedAt": {
+          "NoneType": 5879
+        },
+        "legacyPostgresId": {
+          "str": 4200,
+          "NoneType": 1679
+        },
+        "legacy": {
+          "dict": 4200,
+          "NoneType": 1679
+        },
+        "schemaVersion": {
+          "int": 5879
+        },
+        "createdAt": {
+          "datetime": 5879
+        },
+        "updatedAt": {
+          "datetime": 5879
+        },
+        "__v": {
+          "int": 1679
+        }
+      }
+    },
+    {
+      "collection": "client_submit_approvals",
+      "documents": 51,
+      "fields": {
+        "_id": 51,
+        "orgId": 51,
+        "requirementId": 51,
+        "reqCode": 51,
+        "reqTitle": 51,
+        "clientName": 51,
+        "recruiterId": 51,
+        "recruiterName": 51,
+        "recruiterEmail": 51,
+        "candidateNames": 51,
+        "status": 51,
+        "reviewedById": 51,
+        "reviewedByName": 51,
+        "reviewedAt": 51,
+        "requestedAt": 51,
+        "deletedAt": 51,
+        "createdAt": 51,
+        "updatedAt": 51,
+        "__v": 51
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 51
+        },
+        "orgId": {
+          "ObjectId": 51
+        },
+        "requirementId": {
+          "ObjectId": 51
+        },
+        "reqCode": {
+          "str": 51
+        },
+        "reqTitle": {
+          "str": 51
+        },
+        "clientName": {
+          "str": 51
+        },
+        "recruiterId": {
+          "ObjectId": 51
+        },
+        "recruiterName": {
+          "str": 51
+        },
+        "recruiterEmail": {
+          "str": 51
+        },
+        "candidateNames": {
+          "list": 51
+        },
+        "status": {
+          "str": 51
+        },
+        "reviewedById": {
+          "ObjectId": 51
+        },
+        "reviewedByName": {
+          "str": 51
+        },
+        "reviewedAt": {
+          "datetime": 51
+        },
+        "requestedAt": {
+          "datetime": 51
+        },
+        "deletedAt": {
+          "NoneType": 51
+        },
+        "createdAt": {
+          "datetime": 51
+        },
+        "updatedAt": {
+          "datetime": 51
+        },
+        "__v": {
+          "int": 51
+        }
+      }
+    },
+    {
+      "collection": "recruiter_login_histories",
+      "documents": 362,
+      "fields": {
+        "_id": 362,
+        "orgId": 362,
+        "userId": 362,
+        "userObjectId": 362,
+        "name": 362,
+        "email": 362,
+        "role": 362,
+        "sessionId": 362,
+        "loginTime": 362,
+        "logoutTime": 362,
+        "lastActiveAt": 362,
+        "sessionStatus": 362,
+        "durationMinutes": 362,
+        "ipAddress": 362,
+        "userAgent": 362,
+        "loginDate": 362,
+        "logoutType": 362,
+        "deletedAt": 362,
+        "createdAt": 362,
+        "updatedAt": 362,
+        "__v": 362
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 362
+        },
+        "orgId": {
+          "ObjectId": 362
+        },
+        "userId": {
+          "str": 362
+        },
+        "userObjectId": {
+          "ObjectId": 362
+        },
+        "name": {
+          "str": 362
+        },
+        "email": {
+          "str": 362
+        },
+        "role": {
+          "str": 362
+        },
+        "sessionId": {
+          "str": 362
+        },
+        "loginTime": {
+          "datetime": 362
+        },
+        "logoutTime": {
+          "NoneType": 200,
+          "datetime": 162
+        },
+        "lastActiveAt": {
+          "datetime": 362
+        },
+        "sessionStatus": {
+          "str": 362
+        },
+        "durationMinutes": {
+          "int": 362
+        },
+        "ipAddress": {
+          "str": 362
+        },
+        "userAgent": {
+          "str": 362
+        },
+        "loginDate": {
+          "str": 362
+        },
+        "logoutType": {
+          "str": 351,
+          "NoneType": 11
+        },
+        "deletedAt": {
+          "NoneType": 362
+        },
+        "createdAt": {
+          "datetime": 362
+        },
+        "updatedAt": {
+          "datetime": 362
+        },
+        "__v": {
+          "int": 362
+        }
+      }
+    },
+    {
+      "collection": "roles_permissions",
+      "documents": 7,
+      "fields": {
+        "_id": 7,
+        "orgId": 7,
+        "roleCode": 7,
+        "createdAt": 7,
+        "permissions": 7,
+        "roleName": 7,
+        "schemaVersion": 7,
+        "updatedAt": 7,
+        "__v": 1
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 7
+        },
+        "orgId": {
+          "ObjectId": 7
+        },
+        "roleCode": {
+          "str": 7
+        },
+        "createdAt": {
+          "datetime": 7
+        },
+        "permissions": {
+          "list": 7
+        },
+        "roleName": {
+          "str": 7
+        },
+        "schemaVersion": {
+          "int": 7
+        },
+        "updatedAt": {
+          "datetime": 7
+        },
+        "__v": {
+          "int": 1
+        }
+      }
+    },
+    {
+      "collection": "users",
+      "documents": 34,
+      "fields": {
+        "_id": 34,
+        "orgId": 34,
+        "userId": 34,
+        "name": 34,
+        "email": 34,
+        "passwordHash": 34,
+        "role": 34,
+        "teamId": 34,
+        "clientId": 34,
+        "avatarUrl": 34,
+        "phone": 34,
+        "active": 34,
+        "capabilities": 31,
+        "lastLoginAt": 34,
+        "deletedAt": 34,
+        "schemaVersion": 34,
+        "createdAt": 34,
+        "updatedAt": 34,
+        "loginOtpAttempts": 27,
+        "loginOtpHash": 4,
+        "loginOtpExpires": 4,
+        "loginOtpLastSentAt": 4,
+        "__v": 4,
+        "legacyPostgresId": 27,
+        "legacy": 27
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 34
+        },
+        "orgId": {
+          "ObjectId": 34
+        },
+        "userId": {
+          "str": 34
+        },
+        "name": {
+          "str": 34
+        },
+        "email": {
+          "str": 34
+        },
+        "passwordHash": {
+          "str": 34
+        },
+        "role": {
+          "str": 34
+        },
+        "teamId": {
+          "NoneType": 34
+        },
+        "clientId": {
+          "NoneType": 34
+        },
+        "avatarUrl": {
+          "NoneType": 34
+        },
+        "phone": {
+          "NoneType": 33,
+          "str": 1
+        },
+        "active": {
+          "bool": 34
+        },
+        "capabilities": {
+          "dict": 31
+        },
+        "lastLoginAt": {
+          "datetime": 32,
+          "NoneType": 2
+        },
+        "deletedAt": {
+          "NoneType": 34
+        },
+        "schemaVersion": {
+          "int": 34
+        },
+        "createdAt": {
+          "datetime": 34
+        },
+        "updatedAt": {
+          "datetime": 34
+        },
+        "loginOtpAttempts": {
+          "int": 27
+        },
+        "loginOtpHash": {
+          "NoneType": 4
+        },
+        "loginOtpExpires": {
+          "NoneType": 4
+        },
+        "loginOtpLastSentAt": {
+          "NoneType": 4
+        },
+        "__v": {
+          "int": 4
+        },
+        "legacyPostgresId": {
+          "str": 24,
+          "NoneType": 3
+        },
+        "legacy": {
+          "dict": 24,
+          "NoneType": 3
+        }
+      }
+    },
+    {
+      "collection": "requirement_histories",
+      "documents": 5337,
+      "fields": {
+        "_id": 5337,
+        "orgId": 5337,
+        "requirementId": 5337,
+        "action": 5337,
+        "previousValue": 5251,
+        "newValue": 5337,
+        "performedBy": 5337,
+        "reason": 5337,
+        "legacyPostgresId": 5337,
+        "legacy": 5337,
+        "schemaVersion": 5337,
+        "createdAt": 5337,
+        "updatedAt": 5337,
+        "__v": 430
+      },
+      "types": {
+        "_id": {
+          "ObjectId": 5337
+        },
+        "orgId": {
+          "ObjectId": 5337
+        },
+        "requirementId": {
+          "ObjectId": 5337
+        },
+        "action": {
+          "str": 5337
+        },
+        "previousValue": {
+          "NoneType": 4907,
+          "dict": 344
+        },
+        "newValue": {
+          "dict": 5325,
+          "NoneType": 12
+        },
+        "performedBy": {
+          "ObjectId": 5337
+        },
+        "reason": {
+          "str": 5337
+        },
+        "legacyPostgresId": {
+          "str": 4907,
+          "NoneType": 430
+        },
+        "legacy": {
+          "dict": 4907,
+          "NoneType": 430
+        },
+        "schemaVersion": {
+          "int": 5337
+        },
+        "createdAt": {
+          "datetime": 5337
+        },
+        "updatedAt": {
+          "datetime": 5337
+        },
+        "__v": {
+          "int": 430
+        }
+      }
+    },
+    {
+      "collection": "saved_searches",
+      "documents": 0,
+      "fields": {},
+      "types": {}
+    }
+  ],
+  "storageArchives": [
+    {
+      "path": "full_backup_20261123_145602/storage/backend_storage.tar",
+      "bytes": 1393971200
+    }
+  ],
+  "totalDocuments": 52735
+}

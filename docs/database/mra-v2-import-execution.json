@@ -1,0 +1,286 @@
+{
+  "startedAt": "2026-11-23T11:24:01.009Z",
+  "completedAt": "2026-11-23T11:26:36.784Z",
+  "database": "mra_v3",
+  "mode": "--apply",
+  "passed": true,
+  "sourceSha256": "fe828e6123aa041eb0689e55e85a7a00461c5a9faf2f7ca9c11c58ab7c7f4fdd",
+  "planSha256": "d976de6040b26c7f608d32c9d0d1d127e3f3d5d71ac9e44d021cb0d861c9bdc0",
+  "backupSha256": "82f98b6234e3a586752dd7f516fd052a9e8a822cf3fa5201fc47a50f9eba6f9b",
+  "rowsByModel": {
+    "user": 35,
+    "role": 7,
+    "userRole": 34,
+    "permission": 26,
+    "rolePermission": 111,
+    "client": 9,
+    "clientContact": 103,
+    "candidate": 22090,
+    "skill": 52622,
+    "candidateSkill": 343426,
+    "candidateEducation": 4915,
+    "candidateSearchIndex": 22090,
+    "candidateResume": 5345,
+    "requirement": 1140,
+    "requirementSkill": 15341,
+    "requirementAssignment": 692,
+    "auditLog": 6031,
+    "notification": 4000,
+    "requirementSource": 685
+  },
+  "filesVerified": 5345,
+  "rowValuesVerified": true,
+  "sourceDocumentsAccountedFor": 52735,
+  "rowCountsAndChecksums": {
+    "_prisma_migrations": {
+      "count": "3",
+      "checksum": "3764561609"
+    },
+    "activity_logs": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "audit_logs": {
+      "count": "6078",
+      "checksum": "3132071268"
+    },
+    "candidate_ai_extractions": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "candidate_education": {
+      "count": "4915",
+      "checksum": "237054910"
+    },
+    "candidate_profiles": {
+      "count": "22090",
+      "checksum": "3296649369"
+    },
+    "candidate_resume_versions": {
+      "count": "5345",
+      "checksum": "2346907387"
+    },
+    "candidate_search_index": {
+      "count": "22090",
+      "checksum": "3891019258"
+    },
+    "candidate_skills": {
+      "count": "343426",
+      "checksum": "3407486214"
+    },
+    "candidate_work_experience": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "client_contacts": {
+      "count": "103",
+      "checksum": "1277071446"
+    },
+    "clients": {
+      "count": "9",
+      "checksum": "414489476"
+    },
+    "communication_attachments": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "communication_attempts": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "communication_logs": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "communication_recipients": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "document_assets": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "interview_feedback": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "interview_rounds": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "interview_schedule_history": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "notification_deliveries": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "notification_delivery_attempts": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "notifications": {
+      "count": "4000",
+      "checksum": "202404505"
+    },
+    "offer_documents": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "offer_status_history": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "offers": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "performance_target_history": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "performance_targets": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "permissions": {
+      "count": "26",
+      "checksum": "360248557"
+    },
+    "report_generation_jobs": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "requirement_ai_extractions": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "requirement_assignments": {
+      "count": "692",
+      "checksum": "997738856"
+    },
+    "requirement_documents": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "requirement_skills": {
+      "count": "15341",
+      "checksum": "2917125991"
+    },
+    "requirement_sources": {
+      "count": "685",
+      "checksum": "2593326336"
+    },
+    "requirement_status_history": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "requirements": {
+      "count": "1140",
+      "checksum": "1225556073"
+    },
+    "role_permissions": {
+      "count": "111",
+      "checksum": "3095154516"
+    },
+    "roles": {
+      "count": "7",
+      "checksum": "4102748898"
+    },
+    "skills": {
+      "count": "52622",
+      "checksum": "2784235704"
+    },
+    "submission_ai_matches": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "submission_profile_snapshots": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "submission_status_history": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "submissions": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "system_config_categories": {
+      "count": "8",
+      "checksum": "4079823029"
+    },
+    "system_configurations": {
+      "count": "37",
+      "checksum": "1049760641"
+    },
+    "system_error_logs": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "system_feature_toggles": {
+      "count": "1",
+      "checksum": "4277914177"
+    },
+    "team_members": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "teams": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "transaction_logs": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "user_roles": {
+      "count": "34",
+      "checksum": "1387014488"
+    },
+    "user_sessions": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "users": {
+      "count": "35",
+      "checksum": "431439482"
+    },
+    "vendor_ai_extractions": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "vendor_candidate_sources": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "vendor_contacts": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "vendor_requirement_shares": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "vendor_response_records": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "vendor_users": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "vendors": {
+      "count": "0",
+      "checksum": "0"
+    },
+    "workflow_executions": {
+      "count": "0",
+      "checksum": "0"
+    }
+  },
+  "reviewPlanPath": "C:\\Users\\Sudhanshu Yadav\\.codex\\backups\\mra-v3\\v2-import-source\\import-plan.json",
+  "uploadRoot": "C:\\Users\\Sudhanshu Yadav\\Desktop\\mra-v3\\apps\\web\\storage\\uploads"
+}

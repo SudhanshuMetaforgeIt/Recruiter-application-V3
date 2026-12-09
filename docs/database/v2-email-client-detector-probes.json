@@ -1,0 +1,126 @@
+{
+  "repository": "SudhanshuMetaforgeIt/Recruiter-Application-V2",
+  "commit": "53d04ff46345f6e012616f7e86e19de8109f7fe9",
+  "scope": "Deterministic detector/access helpers only; not full-pipeline accuracy or production replay",
+  "networkCalls": 0,
+  "databaseWrites": 0,
+  "results": [
+    {
+      "case": "domain_default",
+      "sender": "recruiter@itcinfotech.com",
+      "subject": "Java developer requirement",
+      "body": "Skills: Java. Experience: 5 years.",
+      "senderAllowed": true,
+      "detectedClient": "ITC Infotech",
+      "detectedKey": "itc_infotech"
+    },
+    {
+      "case": "canonical_alias_split",
+      "sender": "recruiter@itcinfotech.com",
+      "subject": "ITC Infotech Java developer requirement",
+      "body": "Skills: Java.",
+      "senderAllowed": true,
+      "detectedClient": "ITC",
+      "detectedKey": "itc"
+    },
+    {
+      "case": "incidental_customer_mention",
+      "sender": "recruiter@itcinfotech.com",
+      "subject": "Java developer requirement",
+      "body": "Prior experience with Deloitte projects is desirable. Skills: Java.",
+      "senderAllowed": true,
+      "detectedClient": "Deloitte",
+      "detectedKey": "deloitte"
+    },
+    {
+      "case": "spec_order_not_mention_order",
+      "sender": "recruiter@iexcel.co.in",
+      "subject": "Java requirement",
+      "body": "Accenture and KPMG project experience is desirable.",
+      "senderAllowed": true,
+      "detectedClient": "KPMG",
+      "detectedKey": "kpmg"
+    },
+    {
+      "case": "janani_no_marker",
+      "sender": "janani.m@idexcel.com",
+      "subject": "Java developer requirement",
+      "body": "Experience: 5 years. Location: Chennai. Skills: Java.",
+      "senderAllowed": true,
+      "detectedClient": "unresolved",
+      "detectedKey": "idexcel_unresolved"
+    },
+    {
+      "case": "idexcel_explicit_ltts_without_dp_marker",
+      "sender": "janani.m@idexcel.com",
+      "subject": "LTTS Java requirement",
+      "body": "Client: LTTS. Experience: 5 years.",
+      "senderAllowed": true,
+      "detectedClient": "unresolved",
+      "detectedKey": "idexcel_unresolved"
+    },
+    {
+      "case": "idexcel_d_marker",
+      "sender": "recruiter@idexcel.com",
+      "subject": "D-Client Java requirement",
+      "body": "Experience: 5 years.",
+      "senderAllowed": true,
+      "detectedClient": "Deloitte",
+      "detectedKey": "deloitte"
+    },
+    {
+      "case": "idexcel_p_marker",
+      "sender": "recruiter@idexcel.com",
+      "subject": "P-Client Java requirement",
+      "body": "Experience: 5 years.",
+      "senderAllowed": true,
+      "detectedClient": "PwC",
+      "detectedKey": "pwc"
+    },
+    {
+      "case": "eximietas_actual_contact_domain",
+      "sender": "vineeth.v@eximietas.design",
+      "subject": "Java developer requirement",
+      "body": "Skills: Java. Experience: 5 years.",
+      "senderAllowed": false,
+      "detectedClient": "Other",
+      "detectedKey": "other"
+    },
+    {
+      "case": "eximietas_configured_domain",
+      "sender": "recruiter@eximietas.com",
+      "subject": "Java developer requirement",
+      "body": "Skills: Java. Experience: 5 years.",
+      "senderAllowed": true,
+      "detectedClient": "PwC",
+      "detectedKey": "pwc"
+    },
+    {
+      "case": "levitate_actual_contact_domain",
+      "sender": "rajmohan@levitateconsulting.tech",
+      "subject": "Java developer requirement",
+      "body": "Skills: Java. Experience: 5 years.",
+      "senderAllowed": false,
+      "detectedClient": "Other",
+      "detectedKey": "other"
+    },
+    {
+      "case": "known_noise_sender",
+      "sender": "noreply@maestrolabs.com",
+      "subject": "Java job update",
+      "body": "Skills: Java. Experience: 5 years.",
+      "senderAllowed": false,
+      "detectedClient": "Other",
+      "detectedKey": "other"
+    },
+    {
+      "case": "trusted_subdomain_with_customer_mention",
+      "sender": "recruiter@mail.ltts.com",
+      "subject": "Java developer requirement",
+      "body": "Previous experience with Deloitte projects is desirable.",
+      "senderAllowed": true,
+      "detectedClient": "Deloitte",
+      "detectedKey": "deloitte"
+    }
+  ]
+}

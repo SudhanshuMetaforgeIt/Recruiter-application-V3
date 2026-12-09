@@ -1,0 +1,221 @@
+{
+  "database": "mra_v3",
+  "verifiedAt": "2026-11-19T13:05:50.148Z",
+  "backupPath": "C:\\Users\\Sudhanshu Yadav\\.codex\\backups\\mra-v3\\before_vendor_2026-11-19T13-05-43-351Z_6b0421cd.sql",
+  "sha256": "1bfb5824a1aa4f563b38e96d75af69101063f336ce0bb8c10fc9342c81dbd9d6",
+  "bytes": 93614,
+  "tableCount": 52,
+  "recoveredSuccessfully": true,
+  "sourceUnchangedDuringVerification": true,
+  "rowCountsAndChecksums": {
+    "_prisma_migrations": {
+      "count": "1",
+      "checksum": "undefined"
+    },
+    "activity_logs": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "audit_logs": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "candidate_ai_extractions": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "candidate_education": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "candidate_profiles": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "candidate_resume_versions": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "candidate_search_index": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "candidate_skills": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "candidate_work_experience": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "client_contacts": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "clients": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "communication_attachments": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "communication_attempts": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "communication_logs": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "communication_recipients": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "document_assets": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "interview_feedback": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "interview_rounds": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "interview_schedule_history": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "notification_deliveries": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "notification_delivery_attempts": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "notifications": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "offer_documents": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "offer_status_history": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "offers": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "performance_target_history": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "performance_targets": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "permissions": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "report_generation_jobs": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "requirement_ai_extractions": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "requirement_assignments": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "requirement_documents": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "requirement_skills": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "requirement_sources": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "requirement_status_history": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "requirements": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "role_permissions": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "roles": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "skills": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "submission_ai_matches": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "submission_profile_snapshots": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "submission_status_history": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "submissions": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "system_error_logs": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "team_members": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "teams": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "transaction_logs": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "user_roles": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "user_sessions": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "users": {
+      "count": "0",
+      "checksum": "undefined"
+    },
+    "workflow_executions": {
+      "count": "0",
+      "checksum": "undefined"
+    }
+  },
+  "restoreDatabaseRemoved": true
+}

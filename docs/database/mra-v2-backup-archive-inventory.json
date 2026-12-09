@@ -1,0 +1,274 @@
+[
+  {
+    "path": "full_backup_20261123_145602/storage/backend_storage.tar",
+    "bytes": 1393971200
+  },
+  {
+    "path": "full_backup_20261123_145602/meta/stamp.txt",
+    "bytes": 22
+  },
+  {
+    "path": "full_backup_20261123_145602/meta/MANIFEST.txt",
+    "bytes": 419
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/admin/system.version.metadata.json.gz",
+    "bytes": 159
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/admin/system.version.bson.gz",
+    "bytes": 78
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/daily_attendance_reports.bson.gz",
+    "bytes": 3786
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/recruiter_login_histories.metadata.json.gz",
+    "bytes": 366
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/user_audit_logs.bson.gz",
+    "bytes": 8534
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/submission_histories.metadata.json.gz",
+    "bytes": 284
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/ai_parsing_jobs.metadata.json.gz",
+    "bytes": 241
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/submissions.bson.gz",
+    "bytes": 52437
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/notifications.metadata.json.gz",
+    "bytes": 271
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/ai_parsing_jobs.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/requirement_assignments.bson.gz",
+    "bytes": 22942
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/recruiter_analytics.metadata.json.gz",
+    "bytes": 215
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/candidate_documents.metadata.json.gz",
+    "bytes": 226
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/clients.bson.gz",
+    "bytes": 6965
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/users.metadata.json.gz",
+    "bytes": 325
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/interviews.bson.gz",
+    "bytes": 5046
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/offers.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/organizations.bson.gz",
+    "bytes": 149
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/teams.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/ai_match_scores.metadata.json.gz",
+    "bytes": 218
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/candidate_documents.bson.gz",
+    "bytes": 93834
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/client_submit_approvals.metadata.json.gz",
+    "bytes": 274
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/file_metadata.metadata.json.gz",
+    "bytes": 263
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/ai_match_scores.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/saved_searches.metadata.json.gz",
+    "bytes": 243
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/job_locks.metadata.json.gz",
+    "bytes": 154
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/email_ingestion_events.bson.gz",
+    "bytes": 9954196
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/activity_logs.metadata.json.gz",
+    "bytes": 284
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/teams.metadata.json.gz",
+    "bytes": 229
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/candidate_blacklist.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/email_ingestion_events.metadata.json.gz",
+    "bytes": 336
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/counters.bson.gz",
+    "bytes": 104
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/activity_logs.bson.gz",
+    "bytes": 7498
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/interviews.metadata.json.gz",
+    "bytes": 336
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/offers.metadata.json.gz",
+    "bytes": 246
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/submission_histories.bson.gz",
+    "bytes": 10976
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/interview_feedbacks.metadata.json.gz",
+    "bytes": 291
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/job_locks.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/email_templates.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/submissions.metadata.json.gz",
+    "bytes": 417
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/requirements.bson.gz",
+    "bytes": 2331462
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/notifications.bson.gz",
+    "bytes": 135524
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/requirement_assignments.metadata.json.gz",
+    "bytes": 317
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/recruiter_analytics.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/candidates.bson.gz",
+    "bytes": 4949336
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/clients.metadata.json.gz",
+    "bytes": 300
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/interview_feedbacks.bson.gz",
+    "bytes": 532
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/file_metadata.bson.gz",
+    "bytes": 750990
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/client_submit_approvals.bson.gz",
+    "bytes": 4325
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/email_templates.metadata.json.gz",
+    "bytes": 224
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/recruiter_login_histories.bson.gz",
+    "bytes": 26259
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/requirements.metadata.json.gz",
+    "bytes": 537
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/user_audit_logs.metadata.json.gz",
+    "bytes": 264
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/candidate_blacklist.metadata.json.gz",
+    "bytes": 248
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/counters.metadata.json.gz",
+    "bytes": 154
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/roles_permissions.metadata.json.gz",
+    "bytes": 211
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/roles_permissions.bson.gz",
+    "bytes": 765
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/users.bson.gz",
+    "bytes": 4295
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/organizations.metadata.json.gz",
+    "bytes": 202
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/daily_attendance_reports.metadata.json.gz",
+    "bytes": 234
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/requirement_histories.bson.gz",
+    "bytes": 2920839
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/requirement_histories.metadata.json.gz",
+    "bytes": 287
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/candidates.metadata.json.gz",
+    "bytes": 431
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/metaforge_recruiter_v2/saved_searches.bson.gz",
+    "bytes": 23
+  },
+  {
+    "path": "full_backup_20261123_145602/mongodb/prelude.json.gz",
+    "bytes": 67
+  }
+]

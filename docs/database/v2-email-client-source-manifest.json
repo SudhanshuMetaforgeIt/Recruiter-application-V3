@@ -1,0 +1,57 @@
+{
+  "repository": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2",
+  "commit": "53d04ff46345f6e012616f7e86e19de8109f7fe9",
+  "scope": "Read-only source audit; original repository and databases unchanged",
+  "files": [
+    {
+      "path": "backend/src/modules/requirements/requirements.service.ts",
+      "blobSha": "4dc52be4779d354d389bb424bccd7444eab2a44b",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/backend/src/modules/requirements/requirements.service.ts"
+    },
+    {
+      "path": "backend/src/modules/requirements/requirements-ingest.controller.ts",
+      "blobSha": "35900dfba779bfef676cba9a19c8ce1a8160babb",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/backend/src/modules/requirements/requirements-ingest.controller.ts"
+    },
+    {
+      "path": "backend/src/modules/requirements/mail-extraction-scheduler.service.ts",
+      "blobSha": "ef0acb5ab1ad4016ad257a5238d3f351c9398c74",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/backend/src/modules/requirements/mail-extraction-scheduler.service.ts"
+    },
+    {
+      "path": "scripts/v1-to-v2-etl/etl.js",
+      "blobSha": "9206942fcff266cb3576a405f7e500efa1026dc7",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/scripts/v1-to-v2-etl/etl.js"
+    },
+    {
+      "path": "mail_extraction_fastapi/Mail extraction/devloper/devloper/src/email_extraction/client_detector.py",
+      "blobSha": "c09637c27a2877e6fc577821a2d638e5eab71e22",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/mail_extraction_fastapi/Mail%20extraction/devloper/devloper/src/email_extraction/client_detector.py"
+    },
+    {
+      "path": "mail_extraction_fastapi/Mail extraction/devloper/devloper/src/email_extraction/config/pipeline_rules.json",
+      "blobSha": "2484de28787e3cf0e65b0af1eed97699a17d25d6",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/mail_extraction_fastapi/Mail%20extraction/devloper/devloper/src/email_extraction/config/pipeline_rules.json"
+    },
+    {
+      "path": "mail_extraction_fastapi/Mail extraction/devloper/devloper/src/email_extraction/email_filter.py",
+      "blobSha": "3e13e0c532d6cab95557a21df565055cf4b166ea",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/mail_extraction_fastapi/Mail%20extraction/devloper/devloper/src/email_extraction/email_filter.py"
+    },
+    {
+      "path": "mail_extraction_fastapi/Mail extraction/devloper/devloper/src/email_extraction/field_mapper.py",
+      "blobSha": "060668eb6ca31f6f7d7c1df6cf516033432a62d4",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/mail_extraction_fastapi/Mail%20extraction/devloper/devloper/src/email_extraction/field_mapper.py"
+    },
+    {
+      "path": "mail_extraction_fastapi/Mail extraction/devloper/devloper/main.py",
+      "blobSha": "b5c6ade5e5d5439c5575b13f3d6895c9d5307342",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/mail_extraction_fastapi/Mail%20extraction/devloper/devloper/main.py"
+    },
+    {
+      "path": "mail_extraction_fastapi/Mail extraction/devloper/devloper/scripts/sync_to_backend.py",
+      "blobSha": "0ea084bf409c1b8e4fe1653705e702178675ed5f",
+      "url": "https://github.com/SudhanshuMetaforgeIt/Recruiter-Application-V2/blob/53d04ff46345f6e012616f7e86e19de8109f7fe9/mail_extraction_fastapi/Mail%20extraction/devloper/devloper/scripts/sync_to_backend.py"
+    }
+  ]
+}

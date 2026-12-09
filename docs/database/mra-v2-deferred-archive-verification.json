@@ -1,0 +1,19 @@
+{
+  "database": "mra_v3",
+  "archiveTable": "legacy_v2_deferred_records",
+  "verifiedAt": "2026-11-24T08:53:03.521Z",
+  "total": 2812,
+  "insertedThisRun": 2812,
+  "countsByCollection": {
+    "submissions": 1180,
+    "requirement_assignments": 340,
+    "interviews": 51,
+    "submission_histories": 371,
+    "requirements": 810,
+    "interview_feedbacks": 9,
+    "client_submit_approvals": 51
+  },
+  "originalBsonVerified": true,
+  "operationalTablesUnchanged": 62,
+  "sourceArchiveHash": "fe828e6123aa041eb0689e55e85a7a00461c5a9faf2f7ca9c11c58ab7c7f4fdd"
+}

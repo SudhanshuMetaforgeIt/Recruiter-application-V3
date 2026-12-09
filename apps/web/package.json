@@ -42,19 +42,26 @@
     "candidate-entry:test": "node scripts/test-candidate-entry.mjs",
     "email:worker": "node --env-file=.env scripts/email-worker.mjs",
     "email:check": "node --env-file=.env scripts/email-worker.mjs --check",
-    "email:send-worker": "node --env-file=.env scripts/client-email-worker.mjs"
+    "email:send-worker": "node --env-file=.env scripts/client-email-worker.mjs",
+    "db:v2:etl": "node scripts/v2-etl.mjs",
+    "db:v2:etl:test": "node scripts/test-v2-etl.mjs",
+    "submission-candidates:test": "node scripts/test-submission-candidate-search.mjs",
+    "notifications:test": "node scripts/test-notification-inbox.mjs",
+    "reports:test": "node scripts/test-reports.mjs"
   },
   "dependencies": {
     "@node-rs/argon2": "^2.2.2",
     "@prisma/client": "^6.19.3",
     "bcryptjs": "^3.0.3",
     "bullmq": "^5.81.6",
+    "exceljs": "^4.4.0",
     "gsap": "^3.15.1",
     "ioredis": "^6.1.0",
     "lucide-react": "^1.78.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
+    "recharts": "^3.11.3",
     "swagger-ui-dist": "^5.36.0",
     "zod": "^4.6.7"
   },

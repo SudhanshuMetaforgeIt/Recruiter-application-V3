@@ -32,6 +32,17 @@ class ApiTests(unittest.TestCase):
         result = self.client.post('/api/v1/match', json={'requiredSkills': ['Python', 'React'], 'candidateSkills': ['python'], 'minimumExperience': 4, 'candidateExperience': 2}, headers=self.headers)
         self.assertEqual(result.json()['score'], 50)
         self.assertEqual(self.client.post('/api/v1/match', json={'requiredSkills': [], 'candidateSkills': []}, headers=self.headers).status_code, 422)
+    def test_candidate_batch_matching(self):
+        payload = {'requiredSkills': ['C++', 'Python'], 'preferredSkills': [], 'minimumExperience': 3,
+                   'candidates': [{'id': '1', 'skills': ['cpp', 'python'], 'experience': 4}]}
+        self.assertEqual(self.client.post('/api/v1/match/candidates', json=payload).status_code, 401)
+        response = self.client.post('/api/v1/match/candidates', json=payload, headers=self.headers)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json()['candidates'][0]['score'], 100)
+        payload['candidates'][0]['experience'] = None
+        self.assertFalse(self.client.post('/api/v1/match/candidates', json=payload, headers=self.headers).json()['candidates'][0]['experienceKnown'])
+        payload['candidates'] = []
+        self.assertEqual(self.client.post('/api/v1/match/candidates', json=payload, headers=self.headers).status_code, 422)
     def test_upload(self):
         result = self.client.post('/api/v1/documents/extract', files={'file': ('resume.txt', b'Alex Fixture\nPython', 'text/plain')}, headers=self.headers)
         self.assertEqual(result.status_code, 200)

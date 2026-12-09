@@ -1,0 +1,119 @@
+{
+  "sourceDocuments": 52735,
+  "canonicalClients": 9,
+  "rowsByModel": {
+    "user": 35,
+    "role": 7,
+    "userRole": 34,
+    "permission": 26,
+    "rolePermission": 111,
+    "client": 9,
+    "clientContact": 103,
+    "candidate": 22090,
+    "skill": 52622,
+    "candidateSkill": 343426,
+    "candidateEducation": 4915,
+    "candidateSearchIndex": 22090,
+    "candidateResume": 5345,
+    "requirement": 1140,
+    "requirementSkill": 15341,
+    "requirementAssignment": 692,
+    "auditLog": 6031,
+    "notification": 4000,
+    "requirementSource": 685
+  },
+  "outcomes": {
+    "roles_permissions": {
+      "IMPORTED": 7
+    },
+    "users": {
+      "IMPORTED": 34
+    },
+    "clients": {
+      "EXCLUDED_CLIENT": 14,
+      "IMPORTED": 98
+    },
+    "candidates": {
+      "IMPORTED": 22090,
+      "REVIEW": 4
+    },
+    "candidate_documents": {
+      "IMPORTED": 5345,
+      "REVIEW": 4
+    },
+    "requirements": {
+      "IMPORTED": 1140,
+      "REVIEW": 810
+    },
+    "requirement_assignments": {
+      "IMPORTED": 692,
+      "REVIEW": 340
+    },
+    "submissions": {
+      "REVIEW": 1180
+    },
+    "submission_histories": {
+      "REVIEW": 371
+    },
+    "interviews": {
+      "REVIEW": 51
+    },
+    "interview_feedbacks": {
+      "REVIEW": 9
+    },
+    "client_submit_approvals": {
+      "REVIEW": 51
+    },
+    "requirement_histories": {
+      "IMPORTED_AUDIT_REFERENCE": 5337
+    },
+    "activity_logs": {
+      "IMPORTED_AUDIT_REFERENCE": 143
+    },
+    "user_audit_logs": {
+      "IMPORTED_AUDIT_REFERENCE": 179
+    },
+    "recruiter_login_histories": {
+      "IMPORTED_AUDIT_REFERENCE": 362
+    },
+    "daily_attendance_reports": {
+      "IMPORTED_AUDIT_REFERENCE": 10
+    },
+    "notifications": {
+      "REVIEW": 3298,
+      "IMPORTED": 4000
+    },
+    "email_ingestion_events": {
+      "IMPORTED_SOURCE_REFERENCE": 685,
+      "REVIEW": 600
+    },
+    "file_metadata": {
+      "PRESERVED_VERIFIED_STORAGE": 5879
+    },
+    "organizations": {
+      "PRESERVED_SOURCE_METADATA": 1
+    },
+    "counters": {
+      "PRESERVED_SOURCE_METADATA": 1
+    }
+  },
+  "reviewReasons": {
+    "STRING_TOO_LONG": 7,
+    "DECIMAL_OVERFLOW": 4,
+    "UNRESOLVED_CANDIDATES": 4,
+    "MISSING_OR_AMBIGUOUS_WORK_MODE": 595,
+    "UNRESOLVED_CLIENTS": 208,
+    "UNRESOLVED_REQUIREMENTS": 4126,
+    "DUPLICATE_ACTIVE_ASSIGNMENT": 2,
+    "MISSING_EXACT_HISTORICAL_RESUME": 1180,
+    "SUBMISSION_HISTORY_REQUIRES_REVIEW": 482,
+    "UNRESOLVED_SUBMISSIONS": 104,
+    "UNRESOLVED_INTERVIEWS": 6
+  },
+  "secondaryReviewIssues": 89,
+  "verifiedFileMetadata": 5879,
+  "filesToCopy": 5345,
+  "sourceSha256": "fe828e6123aa041eb0689e55e85a7a00461c5a9faf2f7ca9c11c58ab7c7f4fdd",
+  "rulesSha256": "e4de17c8c43e9d13df4b8f8fc8de8f23c150fb7650c9116a7cb51c27083c2152",
+  "planSha256": "d976de6040b26c7f608d32c9d0d1d127e3f3d5d71ac9e44d021cb0d861c9bdc0"
+}

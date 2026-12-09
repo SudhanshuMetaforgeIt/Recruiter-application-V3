@@ -1,0 +1,32 @@
+{
+  "appliedAt": "2026-11-19T13:16:41.455Z",
+  "verifiedAt": "2026-11-19T13:19:25.458Z",
+  "database": "mra_v3",
+  "migration": {
+    "name": "20261119140000_vendor_management_v1",
+    "checksum": "8eef78c9d41bc4cef7decf5148ce9084408bb05fc4af92ae7d8a8c818c21d0db",
+    "finishedAt": "2026-11-19T13:16:41.455Z",
+    "rolledBackAt": null
+  },
+  "initialTableCount": 52,
+  "finalTableCount": 59,
+  "newTables": [
+    "vendors",
+    "vendor_users",
+    "vendor_contacts",
+    "vendor_requirement_shares",
+    "vendor_response_records",
+    "vendor_candidate_sources",
+    "vendor_ai_extractions"
+  ],
+  "backupPath": "C:\\Users\\Sudhanshu Yadav\\.codex\\backups\\mra-v3\\before_vendor_2026-11-19T13-05-43-351Z_6b0421cd.sql",
+  "backupVerified": true,
+  "legacyColumnHashesPreserved": true,
+  "originalMigrationsUnchanged": true,
+  "auditFindings": [],
+  "modeledSchemaDrift": false,
+  "foreignKeys": 122,
+  "checkConstraints": 15,
+  "functionalUniqueIndexes": 8,
+  "databaseReset": false
+}

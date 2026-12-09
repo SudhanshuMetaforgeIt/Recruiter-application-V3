@@ -1,0 +1,30 @@
+erDiagram
+    direction LR
+    documentAsset["document_assets"] {
+        bigint id PK "NOT NULL"
+        varchar_255_ original_file_name "NOT NULL"
+        varchar_500_ storage_key UK "NOT NULL"
+        varchar_100_ mime_type "NOT NULL"
+        bigint file_size_bytes "NOT NULL"
+        varchar_128_ file_hash "NULL"
+        varchar_100_ entity_type "NOT NULL"
+        bigint entity_id "NOT NULL"
+        bigint uploaded_by_id FK "NOT NULL"
+        datetime_3_ uploaded_at "NOT NULL"
+        datetime_3_ deleted_at "NULL"
+    }
+    user["users"] {
+        bigint id PK "NOT NULL"
+        varchar_255_ email UK "NOT NULL"
+        varchar_255_ password_hash "NOT NULL"
+        varchar_100_ first_name "NOT NULL"
+        varchar_100_ last_name "NOT NULL"
+        varchar_50_ phone "NULL"
+        tinyint_1_ is_active "NOT NULL"
+        tinyint_1_ is_super_admin "NOT NULL"
+        datetime_3_ last_login_at "NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+        datetime_3_ deleted_at "NULL"
+    }
+    user ||..o{ documentAsset : "uploaded_by_id"

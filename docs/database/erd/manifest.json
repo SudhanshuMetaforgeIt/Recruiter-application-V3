@@ -1,0 +1,2324 @@
+{
+  "generatedAt": "2026-11-23T06:15:17.587Z",
+  "sourceAuditAt": "2026-11-23T06:08:03.560Z",
+  "source": "Prisma 6.19.3 metadata and independently verified MySQL schema",
+  "database": "mra_v3",
+  "tables": 62,
+  "columns": 666,
+  "foreignKeys": 126,
+  "applicationModels": 61,
+  "includesPrismaMigrationMetadata": true,
+  "graphviz": "16.1.0",
+  "legend": {
+    "PK": "primary key (possibly composite)",
+    "FK": "column participates in a physical foreign key",
+    "UK": "single-column unconditional unique key",
+    "questionMark": "nullable column",
+    "solid": "identifying relation: parent FK fields form part of child PK",
+    "dashed": "non-identifying relation",
+    "zeroToOne": "nullable parent or at-most-one child",
+    "zeroToMany": "parent may have no children; no minimum child count is invented"
+  },
+  "edges": [
+    {
+      "id": "activity_logs_user_id_fkey",
+      "child": "activity_logs",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "audit_logs_actor_user_id_fkey",
+      "child": "audit_logs",
+      "parent": "users",
+      "from": [
+        "actor_user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_ai_extractions_ai_execution_id_fkey",
+      "child": "candidate_ai_extractions",
+      "parent": "workflow_executions",
+      "from": [
+        "ai_execution_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_ai_extractions_candidate_id_fkey",
+      "child": "candidate_ai_extractions",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_ai_extractions_resume_id_fkey",
+      "child": "candidate_ai_extractions",
+      "parent": "candidate_resume_versions",
+      "from": [
+        "resume_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_ai_extractions_reviewed_by_id_fkey",
+      "child": "candidate_ai_extractions",
+      "parent": "users",
+      "from": [
+        "reviewed_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_education_candidate_id_fkey",
+      "child": "candidate_education",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_profiles_created_by_id_fkey",
+      "child": "candidate_profiles",
+      "parent": "users",
+      "from": [
+        "created_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_profiles_updated_by_id_fkey",
+      "child": "candidate_profiles",
+      "parent": "users",
+      "from": [
+        "updated_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_resume_versions_candidate_id_fkey",
+      "child": "candidate_resume_versions",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_resume_versions_uploaded_by_id_fkey",
+      "child": "candidate_resume_versions",
+      "parent": "users",
+      "from": [
+        "uploaded_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_search_index_candidate_id_fkey",
+      "child": "candidate_search_index",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": true,
+      "identifying": true,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_skills_candidate_id_fkey",
+      "child": "candidate_skills",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": true,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_skills_skill_id_fkey",
+      "child": "candidate_skills",
+      "parent": "skills",
+      "from": [
+        "skill_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": true,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "candidate_work_experience_candidate_id_fkey",
+      "child": "candidate_work_experience",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "client_contacts_client_id_fkey",
+      "child": "client_contacts",
+      "parent": "clients",
+      "from": [
+        "client_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "clients_created_by_id_fkey",
+      "child": "clients",
+      "parent": "users",
+      "from": [
+        "created_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_attachments_communication_id_fkey",
+      "child": "communication_attachments",
+      "parent": "communication_logs",
+      "from": [
+        "communication_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_attachments_uploaded_by_id_fkey",
+      "child": "communication_attachments",
+      "parent": "users",
+      "from": [
+        "uploaded_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_attempts_communication_id_fkey",
+      "child": "communication_attempts",
+      "parent": "communication_logs",
+      "from": [
+        "communication_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_logs_candidate_id_fkey",
+      "child": "communication_logs",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_logs_client_id_fkey",
+      "child": "communication_logs",
+      "parent": "clients",
+      "from": [
+        "client_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_logs_offer_id_fkey",
+      "child": "communication_logs",
+      "parent": "offers",
+      "from": [
+        "offer_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_logs_requirement_id_fkey",
+      "child": "communication_logs",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_logs_submission_id_fkey",
+      "child": "communication_logs",
+      "parent": "submissions",
+      "from": [
+        "submission_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_logs_user_id_fkey",
+      "child": "communication_logs",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "communication_recipients_communication_id_fkey",
+      "child": "communication_recipients",
+      "parent": "communication_logs",
+      "from": [
+        "communication_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "document_assets_uploaded_by_id_fkey",
+      "child": "document_assets",
+      "parent": "users",
+      "from": [
+        "uploaded_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "interview_feedback_recorded_by_id_fkey",
+      "child": "interview_feedback",
+      "parent": "users",
+      "from": [
+        "recorded_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "interview_feedback_round_id_fkey",
+      "child": "interview_feedback",
+      "parent": "interview_rounds",
+      "from": [
+        "round_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "interview_rounds_cancelled_by_id_fkey",
+      "child": "interview_rounds",
+      "parent": "users",
+      "from": [
+        "cancelled_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "interview_rounds_replaced_round_id_fkey",
+      "child": "interview_rounds",
+      "parent": "interview_rounds",
+      "from": [
+        "replaced_round_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "interview_rounds_scheduled_by_id_fkey",
+      "child": "interview_rounds",
+      "parent": "users",
+      "from": [
+        "scheduled_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "interview_rounds_submission_id_fkey",
+      "child": "interview_rounds",
+      "parent": "submissions",
+      "from": [
+        "submission_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "interview_schedule_history_changed_by_id_fkey",
+      "child": "interview_schedule_history",
+      "parent": "users",
+      "from": [
+        "changed_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "interview_schedule_history_round_id_fkey",
+      "child": "interview_schedule_history",
+      "parent": "interview_rounds",
+      "from": [
+        "round_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "notification_deliveries_notification_id_fkey",
+      "child": "notification_deliveries",
+      "parent": "notifications",
+      "from": [
+        "notification_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "notification_delivery_attempts_delivery_id_fkey",
+      "child": "notification_delivery_attempts",
+      "parent": "notification_deliveries",
+      "from": [
+        "delivery_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "notifications_recipient_user_id_fkey",
+      "child": "notifications",
+      "parent": "users",
+      "from": [
+        "recipient_user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "offer_documents_offer_id_fkey",
+      "child": "offer_documents",
+      "parent": "offers",
+      "from": [
+        "offer_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "offer_documents_uploaded_by_id_fkey",
+      "child": "offer_documents",
+      "parent": "users",
+      "from": [
+        "uploaded_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "offer_status_history_offer_id_fkey",
+      "child": "offer_status_history",
+      "parent": "offers",
+      "from": [
+        "offer_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "offer_status_history_recorded_by_id_fkey",
+      "child": "offer_status_history",
+      "parent": "users",
+      "from": [
+        "recorded_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "offers_created_by_id_fkey",
+      "child": "offers",
+      "parent": "users",
+      "from": [
+        "created_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "offers_replaced_offer_id_fkey",
+      "child": "offers",
+      "parent": "offers",
+      "from": [
+        "replaced_offer_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "offers_submission_id_fkey",
+      "child": "offers",
+      "parent": "submissions",
+      "from": [
+        "submission_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "offers_updated_by_id_fkey",
+      "child": "offers",
+      "parent": "users",
+      "from": [
+        "updated_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "performance_target_history_modified_by_id_fkey",
+      "child": "performance_target_history",
+      "parent": "users",
+      "from": [
+        "modified_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "performance_target_history_target_id_fkey",
+      "child": "performance_target_history",
+      "parent": "performance_targets",
+      "from": [
+        "target_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "performance_targets_assigned_by_id_fkey",
+      "child": "performance_targets",
+      "parent": "users",
+      "from": [
+        "assigned_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "performance_targets_client_id_fkey",
+      "child": "performance_targets",
+      "parent": "clients",
+      "from": [
+        "client_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "RESTRICT"
+    },
+    {
+      "id": "performance_targets_team_id_fkey",
+      "child": "performance_targets",
+      "parent": "teams",
+      "from": [
+        "team_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "RESTRICT"
+    },
+    {
+      "id": "performance_targets_user_id_fkey",
+      "child": "performance_targets",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "RESTRICT"
+    },
+    {
+      "id": "report_generation_jobs_requested_by_id_fkey",
+      "child": "report_generation_jobs",
+      "parent": "users",
+      "from": [
+        "requested_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_ai_extractions_ai_execution_id_fkey",
+      "child": "requirement_ai_extractions",
+      "parent": "workflow_executions",
+      "from": [
+        "ai_execution_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_ai_extractions_applied_by_id_fkey",
+      "child": "requirement_ai_extractions",
+      "parent": "users",
+      "from": [
+        "applied_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_ai_extractions_document_id_fkey",
+      "child": "requirement_ai_extractions",
+      "parent": "requirement_documents",
+      "from": [
+        "document_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_ai_extractions_requirement_id_fkey",
+      "child": "requirement_ai_extractions",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_ai_extractions_source_id_fkey",
+      "child": "requirement_ai_extractions",
+      "parent": "requirement_sources",
+      "from": [
+        "source_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_assignments_assigned_by_id_fkey",
+      "child": "requirement_assignments",
+      "parent": "users",
+      "from": [
+        "assigned_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_assignments_requirement_id_fkey",
+      "child": "requirement_assignments",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_assignments_unassigned_by_id_fkey",
+      "child": "requirement_assignments",
+      "parent": "users",
+      "from": [
+        "unassigned_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_assignments_user_id_fkey",
+      "child": "requirement_assignments",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_documents_requirement_id_fkey",
+      "child": "requirement_documents",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_documents_uploaded_by_id_fkey",
+      "child": "requirement_documents",
+      "parent": "users",
+      "from": [
+        "uploaded_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_skills_requirement_id_fkey",
+      "child": "requirement_skills",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": true,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_skills_skill_id_fkey",
+      "child": "requirement_skills",
+      "parent": "skills",
+      "from": [
+        "skill_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": true,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_sources_requirement_id_fkey",
+      "child": "requirement_sources",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_status_history_changed_by_id_fkey",
+      "child": "requirement_status_history",
+      "parent": "users",
+      "from": [
+        "changed_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirement_status_history_requirement_id_fkey",
+      "child": "requirement_status_history",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirements_client_contact_id_fkey",
+      "child": "requirements",
+      "parent": "client_contacts",
+      "from": [
+        "client_contact_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirements_client_id_fkey",
+      "child": "requirements",
+      "parent": "clients",
+      "from": [
+        "client_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirements_created_by_id_fkey",
+      "child": "requirements",
+      "parent": "users",
+      "from": [
+        "created_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "requirements_lead_id_fkey",
+      "child": "requirements",
+      "parent": "users",
+      "from": [
+        "lead_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "role_permissions_permission_id_fkey",
+      "child": "role_permissions",
+      "parent": "permissions",
+      "from": [
+        "permission_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": true,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "role_permissions_role_id_fkey",
+      "child": "role_permissions",
+      "parent": "roles",
+      "from": [
+        "role_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": true,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_ai_matches_ai_execution_id_fkey",
+      "child": "submission_ai_matches",
+      "parent": "workflow_executions",
+      "from": [
+        "ai_execution_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_ai_matches_candidate_id_fkey",
+      "child": "submission_ai_matches",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_ai_matches_requirement_id_fkey",
+      "child": "submission_ai_matches",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_ai_matches_resume_id_candidate_id_fkey",
+      "child": "submission_ai_matches",
+      "parent": "candidate_resume_versions",
+      "from": [
+        "resume_id",
+        "candidate_id"
+      ],
+      "to": [
+        "id",
+        "candidate_id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_ai_matches_submission_id_fkey",
+      "child": "submission_ai_matches",
+      "parent": "submissions",
+      "from": [
+        "submission_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_profile_snapshots_resume_id_fkey",
+      "child": "submission_profile_snapshots",
+      "parent": "candidate_resume_versions",
+      "from": [
+        "resume_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_profile_snapshots_sent_by_id_fkey",
+      "child": "submission_profile_snapshots",
+      "parent": "users",
+      "from": [
+        "sent_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_profile_snapshots_sent_to_client_id_fkey",
+      "child": "submission_profile_snapshots",
+      "parent": "clients",
+      "from": [
+        "sent_to_client_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_profile_snapshots_submission_id_fkey",
+      "child": "submission_profile_snapshots",
+      "parent": "submissions",
+      "from": [
+        "submission_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_status_history_changed_by_id_fkey",
+      "child": "submission_status_history",
+      "parent": "users",
+      "from": [
+        "changed_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submission_status_history_submission_id_fkey",
+      "child": "submission_status_history",
+      "parent": "submissions",
+      "from": [
+        "submission_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submissions_assignment_id_fkey",
+      "child": "submissions",
+      "parent": "requirement_assignments",
+      "from": [
+        "assignment_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submissions_candidate_id_fkey",
+      "child": "submissions",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submissions_lead_reviewed_by_id_fkey",
+      "child": "submissions",
+      "parent": "users",
+      "from": [
+        "lead_reviewed_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submissions_recruiter_id_fkey",
+      "child": "submissions",
+      "parent": "users",
+      "from": [
+        "recruiter_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submissions_requirement_id_fkey",
+      "child": "submissions",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submissions_resume_id_candidate_id_fkey",
+      "child": "submissions",
+      "parent": "candidate_resume_versions",
+      "from": [
+        "resume_id",
+        "candidate_id"
+      ],
+      "to": [
+        "id",
+        "candidate_id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submissions_submitted_to_client_by_id_fkey",
+      "child": "submissions",
+      "parent": "users",
+      "from": [
+        "submitted_to_client_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "submissions_vendor_candidate_source_id_candidate_id_fkey",
+      "child": "submissions",
+      "parent": "vendor_candidate_sources",
+      "from": [
+        "vendor_candidate_source_id",
+        "candidate_id"
+      ],
+      "to": [
+        "id",
+        "candidate_id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "RESTRICT"
+    },
+    {
+      "id": "system_configurations_category_id_fkey",
+      "child": "system_configurations",
+      "parent": "system_config_categories",
+      "from": [
+        "category_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "system_configurations_updated_by_fkey",
+      "child": "system_configurations",
+      "parent": "users",
+      "from": [
+        "updated_by"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "system_error_logs_resolved_by_id_fkey",
+      "child": "system_error_logs",
+      "parent": "users",
+      "from": [
+        "resolved_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "system_error_logs_user_id_fkey",
+      "child": "system_error_logs",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "system_feature_toggles_category_id_fkey",
+      "child": "system_feature_toggles",
+      "parent": "system_config_categories",
+      "from": [
+        "category_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "system_feature_toggles_updated_by_fkey",
+      "child": "system_feature_toggles",
+      "parent": "users",
+      "from": [
+        "updated_by"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "team_members_team_id_fkey",
+      "child": "team_members",
+      "parent": "teams",
+      "from": [
+        "team_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "team_members_user_id_fkey",
+      "child": "team_members",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "teams_lead_id_fkey",
+      "child": "teams",
+      "parent": "users",
+      "from": [
+        "lead_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "transaction_logs_actor_user_id_fkey",
+      "child": "transaction_logs",
+      "parent": "users",
+      "from": [
+        "actor_user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "user_roles_assigned_by_id_fkey",
+      "child": "user_roles",
+      "parent": "users",
+      "from": [
+        "assigned_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "user_roles_role_id_fkey",
+      "child": "user_roles",
+      "parent": "roles",
+      "from": [
+        "role_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "user_roles_user_id_fkey",
+      "child": "user_roles",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "user_sessions_user_id_fkey",
+      "child": "user_sessions",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_ai_extractions_vendor_response_record_id_fkey",
+      "child": "vendor_ai_extractions",
+      "parent": "vendor_response_records",
+      "from": [
+        "vendor_response_record_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_candidate_sources_candidate_id_fkey",
+      "child": "vendor_candidate_sources",
+      "parent": "candidate_profiles",
+      "from": [
+        "candidate_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "RESTRICT"
+    },
+    {
+      "id": "vendor_candidate_sources_resume_version_id_candidate_id_fkey",
+      "child": "vendor_candidate_sources",
+      "parent": "candidate_resume_versions",
+      "from": [
+        "resume_version_id",
+        "candidate_id"
+      ],
+      "to": [
+        "id",
+        "candidate_id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "RESTRICT"
+    },
+    {
+      "id": "vendor_candidate_sources_reviewed_by_fkey",
+      "child": "vendor_candidate_sources",
+      "parent": "users",
+      "from": [
+        "reviewed_by"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_candidate_sources_vendor_response_record_id_fkey",
+      "child": "vendor_candidate_sources",
+      "parent": "vendor_response_records",
+      "from": [
+        "vendor_response_record_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_contacts_vendor_id_fkey",
+      "child": "vendor_contacts",
+      "parent": "vendors",
+      "from": [
+        "vendor_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_requirement_shares_requirement_id_fkey",
+      "child": "vendor_requirement_shares",
+      "parent": "requirements",
+      "from": [
+        "requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_requirement_shares_shared_by_fkey",
+      "child": "vendor_requirement_shares",
+      "parent": "users",
+      "from": [
+        "shared_by"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_requirement_shares_vendor_id_fkey",
+      "child": "vendor_requirement_shares",
+      "parent": "vendors",
+      "from": [
+        "vendor_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_requirement_shares_withdrawn_by_fkey",
+      "child": "vendor_requirement_shares",
+      "parent": "users",
+      "from": [
+        "withdrawn_by"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_response_records_communication_log_id_fkey",
+      "child": "vendor_response_records",
+      "parent": "communication_logs",
+      "from": [
+        "communication_log_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": true,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_response_records_matched_requirement_id_fkey",
+      "child": "vendor_response_records",
+      "parent": "requirements",
+      "from": [
+        "matched_requirement_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_response_records_vendor_id_fkey",
+      "child": "vendor_response_records",
+      "parent": "vendors",
+      "from": [
+        "vendor_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_response_records_vendor_requirement_share_id_fkey",
+      "child": "vendor_response_records",
+      "parent": "vendor_requirement_shares",
+      "from": [
+        "vendor_requirement_share_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_users_user_id_fkey",
+      "child": "vendor_users",
+      "parent": "users",
+      "from": [
+        "user_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": true,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "vendor_users_vendor_id_fkey",
+      "child": "vendor_users",
+      "parent": "vendors",
+      "from": [
+        "vendor_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": true,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    },
+    {
+      "id": "workflow_executions_triggered_by_id_fkey",
+      "child": "workflow_executions",
+      "parent": "users",
+      "from": [
+        "triggered_by_id"
+      ],
+      "to": [
+        "id"
+      ],
+      "required": false,
+      "unique": false,
+      "identifying": false,
+      "deleteRule": "RESTRICT",
+      "updateRule": "CASCADE"
+    }
+  ],
+  "diagrams": [
+    {
+      "key": "overview",
+      "title": "MRAP V3 · Core relationship overview (selected entities)",
+      "tableCount": 16,
+      "edgeCount": 25,
+      "fullFields": false,
+      "owned": [
+        "candidate_profiles",
+        "candidate_resume_versions",
+        "requirements",
+        "submissions",
+        "interview_rounds",
+        "offers",
+        "communication_logs",
+        "notifications",
+        "notification_deliveries",
+        "vendors",
+        "vendor_requirement_shares",
+        "vendor_response_records",
+        "vendor_candidate_sources",
+        "system_config_categories",
+        "system_configurations",
+        "system_feature_toggles"
+      ]
+    },
+    {
+      "key": "full-schema",
+      "title": "MRAP V3 · Complete physical ERD · 62 tables / 126 foreign keys",
+      "tableCount": 62,
+      "edgeCount": 126,
+      "fullFields": true,
+      "owned": [
+        "_prisma_migrations",
+        "activity_logs",
+        "audit_logs",
+        "candidate_ai_extractions",
+        "candidate_education",
+        "candidate_profiles",
+        "candidate_resume_versions",
+        "candidate_search_index",
+        "candidate_skills",
+        "candidate_work_experience",
+        "client_contacts",
+        "clients",
+        "communication_attachments",
+        "communication_attempts",
+        "communication_logs",
+        "communication_recipients",
+        "document_assets",
+        "interview_feedback",
+        "interview_rounds",
+        "interview_schedule_history",
+        "notification_deliveries",
+        "notification_delivery_attempts",
+        "notifications",
+        "offer_documents",
+        "offer_status_history",
+        "offers",
+        "performance_target_history",
+        "performance_targets",
+        "permissions",
+        "report_generation_jobs",
+        "requirement_ai_extractions",
+        "requirement_assignments",
+        "requirement_documents",
+        "requirement_skills",
+        "requirement_sources",
+        "requirement_status_history",
+        "requirements",
+        "role_permissions",
+        "roles",
+        "skills",
+        "submission_ai_matches",
+        "submission_profile_snapshots",
+        "submission_status_history",
+        "submissions",
+        "system_config_categories",
+        "system_configurations",
+        "system_error_logs",
+        "system_feature_toggles",
+        "team_members",
+        "teams",
+        "transaction_logs",
+        "user_roles",
+        "user_sessions",
+        "users",
+        "vendor_ai_extractions",
+        "vendor_candidate_sources",
+        "vendor_contacts",
+        "vendor_requirement_shares",
+        "vendor_response_records",
+        "vendor_users",
+        "vendors",
+        "workflow_executions"
+      ]
+    },
+    {
+      "key": "logging",
+      "title": "MRAP V3 · Logging · full fields and direct FK parents",
+      "tableCount": 5,
+      "edgeCount": 4,
+      "fullFields": true,
+      "owned": [
+        "activity_logs",
+        "audit_logs",
+        "transaction_logs",
+        "workflow_executions"
+      ]
+    },
+    {
+      "key": "candidate",
+      "title": "MRAP V3 · Candidate · full fields and direct FK parents",
+      "tableCount": 10,
+      "edgeCount": 14,
+      "fullFields": true,
+      "owned": [
+        "candidate_ai_extractions",
+        "candidate_education",
+        "candidate_profiles",
+        "candidate_resume_versions",
+        "candidate_search_index",
+        "candidate_skills",
+        "candidate_work_experience",
+        "skills"
+      ]
+    },
+    {
+      "key": "requirement",
+      "title": "MRAP V3 · Requirement · full fields and direct FK parents",
+      "tableCount": 12,
+      "edgeCount": 23,
+      "fullFields": true,
+      "owned": [
+        "client_contacts",
+        "clients",
+        "requirement_ai_extractions",
+        "requirement_assignments",
+        "requirement_documents",
+        "requirement_skills",
+        "requirement_sources",
+        "requirement_status_history",
+        "requirements"
+      ]
+    },
+    {
+      "key": "communication",
+      "title": "MRAP V3 · Communication · full fields and direct FK parents",
+      "tableCount": 10,
+      "edgeCount": 25,
+      "fullFields": true,
+      "owned": [
+        "communication_attachments",
+        "communication_attempts",
+        "communication_logs",
+        "communication_recipients"
+      ]
+    },
+    {
+      "key": "shared",
+      "title": "MRAP V3 · Shared · full fields and direct FK parents",
+      "tableCount": 2,
+      "edgeCount": 1,
+      "fullFields": true,
+      "owned": [
+        "document_assets"
+      ]
+    },
+    {
+      "key": "interview",
+      "title": "MRAP V3 · Interview · full fields and direct FK parents",
+      "tableCount": 5,
+      "edgeCount": 11,
+      "fullFields": true,
+      "owned": [
+        "interview_feedback",
+        "interview_rounds",
+        "interview_schedule_history"
+      ]
+    },
+    {
+      "key": "notifications",
+      "title": "MRAP V3 · Notifications · full fields and direct FK parents",
+      "tableCount": 4,
+      "edgeCount": 3,
+      "fullFields": true,
+      "owned": [
+        "notification_deliveries",
+        "notification_delivery_attempts",
+        "notifications"
+      ]
+    },
+    {
+      "key": "offer",
+      "title": "MRAP V3 · Offer · full fields and direct FK parents",
+      "tableCount": 5,
+      "edgeCount": 11,
+      "fullFields": true,
+      "owned": [
+        "offer_documents",
+        "offer_status_history",
+        "offers"
+      ]
+    },
+    {
+      "key": "reports",
+      "title": "MRAP V3 · Reports · full fields and direct FK parents",
+      "tableCount": 6,
+      "edgeCount": 9,
+      "fullFields": true,
+      "owned": [
+        "performance_target_history",
+        "performance_targets",
+        "report_generation_jobs"
+      ]
+    },
+    {
+      "key": "iam",
+      "title": "MRAP V3 · IAM · full fields and direct FK parents",
+      "tableCount": 8,
+      "edgeCount": 9,
+      "fullFields": true,
+      "owned": [
+        "permissions",
+        "role_permissions",
+        "roles",
+        "team_members",
+        "teams",
+        "user_roles",
+        "user_sessions",
+        "users"
+      ]
+    },
+    {
+      "key": "submission",
+      "title": "MRAP V3 · Submission · full fields and direct FK parents",
+      "tableCount": 12,
+      "edgeCount": 35,
+      "fullFields": true,
+      "owned": [
+        "submission_ai_matches",
+        "submission_profile_snapshots",
+        "submission_status_history",
+        "submissions"
+      ]
+    },
+    {
+      "key": "system-administration",
+      "title": "MRAP V3 · System Administration · full fields and direct FK parents",
+      "tableCount": 5,
+      "edgeCount": 6,
+      "fullFields": true,
+      "owned": [
+        "system_config_categories",
+        "system_configurations",
+        "system_error_logs",
+        "system_feature_toggles"
+      ]
+    },
+    {
+      "key": "vendor",
+      "title": "MRAP V3 · Vendor · full fields and direct FK parents",
+      "tableCount": 12,
+      "edgeCount": 25,
+      "fullFields": true,
+      "owned": [
+        "vendor_ai_extractions",
+        "vendor_candidate_sources",
+        "vendor_contacts",
+        "vendor_requirement_shares",
+        "vendor_response_records",
+        "vendor_users",
+        "vendors"
+      ]
+    }
+  ]
+}

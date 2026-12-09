@@ -1,0 +1,22 @@
+{
+  "clientRecords": 112,
+  "legacyPostgresClientRecords": 110,
+  "nonlegacyClientRecords": [
+    {
+      "name": "Iexcel",
+      "code": "CLIENT-MAIL-1794395875513"
+    },
+    {
+      "name": "Deloitte",
+      "code": "CLIENT-MAIL-1794838371294"
+    }
+  ],
+  "excludedClientRecords": 14,
+  "excludedClientRecordsWithLegacyId": 14,
+  "storedEmailIngestionEvents": 1285,
+  "storedEmailEventsWithLegacyId": 1285,
+  "storedEmailEventClientNamesContainingAt": 0,
+  "uniqueSourceGraphMessages": 940,
+  "rawMailReplayStateAvailable": false,
+  "qualification": "Counts describe the preserved backup, not measured accuracy of the current fork."
+}

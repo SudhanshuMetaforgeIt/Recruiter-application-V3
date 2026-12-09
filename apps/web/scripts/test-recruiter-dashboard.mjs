@@ -49,11 +49,11 @@ await systemConfigTest(async ({ db, require }) => {
     const overview = await getRecruiterDashboard(db, actor, query);
     assert.deepEqual(overview.metrics, { assigned: 1, candidates: 2, review: 0, interviews: 1 });
     assert.equal(overview.rows.length, 1); assert.equal(overview.rows[0].title, 'My Platform role');
-    assert.equal(overview.candidates.length, 1); assert.equal(overview.schedule[0].name, 'Mine Candidate');
+    assert.equal(overview.candidates.length, 2); assert.equal(overview.schedule[0].name, 'Mine Candidate');
     assert.ok(overview.activity.every(a => a.action === 'MINE FIXTURE'));
     for (const [view, expected] of [['requirements', 2], ['candidates', 2], ['submissions', 1], ['interviews', 1], ['activity', 1]]) {
       const data = await getRecruiterDashboard(db, actor, { ...query, view });
-      assert.equal(data.total, expected, view); if (view !== 'candidates') assert.ok(!JSON.stringify(data).includes('Other Candidate')); else { assert.equal(data.rows.find(r => r.candidateId === String(profiles[0].id)).canUpload, true); assert.equal(data.rows.find(r => r.candidateId === String(profiles[1].id)).canUpload, true); } assert.ok(!JSON.stringify(data).includes('Other private role'));
+      assert.equal(data.total, expected, view); if (view !== 'candidates') assert.ok(!JSON.stringify(data.rows).includes('Other Candidate')); else { assert.equal(data.rows.find(r => r.candidateId === String(profiles[0].id)).canUpload, true); assert.equal(data.rows.find(r => r.candidateId === String(profiles[1].id)).canUpload, true); } assert.ok(!JSON.stringify(data).includes('Other private role'));
     }
     assert.equal((await getRecruiterDashboard(db, actor, { ...query, view: 'requirements', filter: 'active' })).total, 1);
     assert.equal((await getRecruiterDashboard(db, actor, { ...query, view: 'submissions', filter: 'review' })).total, 0);

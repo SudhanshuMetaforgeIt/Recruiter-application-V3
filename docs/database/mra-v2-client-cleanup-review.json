@@ -1,0 +1,532 @@
+{
+  "sourceRecords": 112,
+  "mappedRecords": 98,
+  "excludedRecords": 14,
+  "pendingRecords": 0,
+  "canonicalClients": {
+    "KPMG": 9,
+    "El-Shaddai Technologies": 1,
+    "ITC Infotech": 36,
+    "MetaForge (Internal)": 9,
+    "Levitate Consulting": 2,
+    "LTTS": 24,
+    "Deloitte": 8,
+    "Eximietas Design": 2,
+    "Accenture": 7
+  },
+  "pendingSourceNames": [],
+  "excludedSourceNames": [
+    "Default Client",
+    "AutoMail Test Client",
+    "codersbrain",
+    "parimiusharani7209@gmail.com",
+    "me@hemanttyagi.in",
+    "hiring@bigforecruit.com",
+    "Other",
+    "noreply@maestrolabs.com",
+    "Sterling Toll Pvt",
+    "A",
+    "ryan@mahaugha.com",
+    "em@em1.cloudflare.com",
+    "techjobs@9cv9.com",
+    "hyma@technipros.com"
+  ],
+  "ruleAliasesAbsentFromSource": [
+    "ITC Infotech",
+    "Simha Tr, Vijaya",
+    "Charlie"
+  ],
+  "mapping": [
+    {
+      "sourceName": "Saurav",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "John",
+      "canonicalClient": "El-Shaddai Technologies",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Rajeshwari",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "harish",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "levitateconsulting",
+      "canonicalClient": "Levitate Consulting",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "LTTS",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "KPMG",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Trayeetanu.Ganguly@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "rajmohan@levitateconsulting.tech",
+      "canonicalClient": "Levitate Consulting",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Laila.Rodrigues@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Recruitment.Team@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "ITC",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Divya.Grover@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "KARTHEEK.G@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Prakash.R@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "charlie@metaforgeit.com",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@metaforgeit.com",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "puneetsharma5@kpmg.com",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Shilpa.Shreelaja@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "rahima.s@metaforgeit.com",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Neeraj.S2@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Preetha.M@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Manikandan.G@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Chakravarthy.Tejasree@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "pavani.J@metaforgeit.com",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Deepashree.Bc_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Rajeshwari.Negi@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Divya",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Trayeetanu Ganguly",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "tejasree",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "harshadabhosle@kpmg.com",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Kiran.N_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Spoorthi.H@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "sakshi",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Sananda.Mukherjee@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Bhavya.Duggirala@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Molisha",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Kallol.Chakraborty@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Shobana.P@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Likhita.Bhattu@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Arctic.Naha@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "ARCTIC",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "shobana",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Vijaya",
+      "canonicalClient": "Deloitte",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Vineeth",
+      "canonicalClient": "Eximietas Design",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Jhinuk.Moitra@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "vineeth.v@eximietas.design",
+      "canonicalClient": "Eximietas Design",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "vinutaks@kpmg.com",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Pranati",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Priyanka.Kumari3@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "molishamehra@kpmg.com",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Metaforge (Internal)",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Mamatha.R@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Simha Tr, Vijaya <vsimhatr@deloitte.com>",
+      "canonicalClient": "Deloitte",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Vivekananda.KV@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "vsimhatr@deloitte.com",
+      "canonicalClient": "Deloitte",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Raghu K",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Pranati Paul",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "janani.m@idexcel.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Prashanth.Selvaraj@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Janani",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Sai.Keerthi_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Accenture",
+      "canonicalClient": "Accenture",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Chavda Prabha",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Vinayakumarp.Patil_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Pampa.Sengarai_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Nikitha",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Sudan.Bhovi@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Vaishnavi Gosai",
+      "canonicalClient": "Deloitte",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "kavitha",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Ashwini.Kudi@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Pranati.Paul_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Rinku.Nagpal@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Shruti.Patel@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "divya Bhavani",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Kallol Chakraborty <Kallol.Chakraborty@Ltts.com>",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "postmaster@LnttsGroup.onmicrosoft.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Rithika.G_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Bowya.Bowya_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "rachana.g@metaforgeit.com",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "vaishnavi.g@idexcel.com",
+      "canonicalClient": "Deloitte",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "anusha.k@iexcel.co.in",
+      "canonicalClient": "Accenture",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Anusha K",
+      "canonicalClient": "Accenture",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "hiring@iexcel.co.in",
+      "canonicalClient": "Accenture",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "lankesh",
+      "canonicalClient": "Deloitte",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Anusha",
+      "canonicalClient": "Accenture",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Rachana Golkonda",
+      "canonicalClient": "MetaForge (Internal)",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Lankesh Ramappa",
+      "canonicalClient": "Deloitte",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Poonam Pal",
+      "canonicalClient": "KPMG",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Caroline.Anisha_ext@Ltts.com",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Manisha.Mittal@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Mohamad.Nadeem@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "neeharika.s@iexcel.co.in",
+      "canonicalClient": "Accenture",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "kallol",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Tejasree.Chakravarthy@itcinfotech.com",
+      "canonicalClient": "ITC Infotech",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Kallol Chakraborty",
+      "canonicalClient": "LTTS",
+      "sourceDeleted": true
+    },
+    {
+      "sourceName": "Iexcel",
+      "canonicalClient": "Accenture",
+      "sourceDeleted": false
+    },
+    {
+      "sourceName": "Deloitte",
+      "canonicalClient": "Deloitte",
+      "sourceDeleted": false
+    }
+  ],
+  "databaseWrites": false
+}

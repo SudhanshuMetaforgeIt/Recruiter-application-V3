@@ -1,0 +1,56 @@
+erDiagram
+    direction LR
+    notificationDelivery["notification_deliveries"] {
+        bigint id PK "NOT NULL"
+        bigint notification_id FK "NOT NULL"
+        enum channel "NOT NULL"
+        enum status "NOT NULL"
+        int attempts_count "NOT NULL"
+        datetime_3_ next_retry_at "NULL"
+        datetime_3_ last_attempt_at "NULL"
+        text failed_reason "NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+    }
+    notificationDeliveryAttempt["notification_delivery_attempts"] {
+        bigint id PK "NOT NULL"
+        int attempt_number "NOT NULL"
+        enum status "NOT NULL"
+        varchar_50_ provider "NOT NULL"
+        text provider_response "NULL"
+        text error_message "NULL"
+        datetime_3_ attempted_at "NOT NULL"
+        bigint delivery_id FK "NOT NULL"
+    }
+    notification["notifications"] {
+        bigint id PK "NOT NULL"
+        bigint recipient_user_id FK "NOT NULL"
+        varchar_255_ title "NOT NULL"
+        text message "NOT NULL"
+        enum type "NOT NULL"
+        enum severity "NOT NULL"
+        varchar_100_ entity_type "NULL"
+        bigint entity_id "NULL"
+        varchar_500_ action_url "NULL"
+        tinyint_1_ is_read "NOT NULL"
+        datetime_3_ read_at "NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+    }
+    user["users"] {
+        bigint id PK "NOT NULL"
+        varchar_255_ email UK "NOT NULL"
+        varchar_255_ password_hash "NOT NULL"
+        varchar_100_ first_name "NOT NULL"
+        varchar_100_ last_name "NOT NULL"
+        varchar_50_ phone "NULL"
+        tinyint_1_ is_active "NOT NULL"
+        tinyint_1_ is_super_admin "NOT NULL"
+        datetime_3_ last_login_at "NULL"
+        datetime_3_ created_at "NOT NULL"
+        datetime_3_ updated_at "NOT NULL"
+        datetime_3_ deleted_at "NULL"
+    }
+    notification ||..o{ notificationDelivery : "notification_id"
+    notificationDelivery ||..o{ notificationDeliveryAttempt : "delivery_id"
+    user ||..o{ notification : "recipient_user_id"

@@ -3,6 +3,10 @@
 :root {
   --background: #ffffff;
   --foreground: #17243b;
+  --text-body: 1rem;
+  --text-ui: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-secondary: #46546b;
   color-scheme: light;
 }
 
@@ -18,5 +22,12 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  font-size: var(--text-body);
   line-height: 1.6;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
 }

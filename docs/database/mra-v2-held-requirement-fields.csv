@@ -1,0 +1,811 @@
+requirement_code,source_object_id,original_rejection,all_problem_fields,all_problems
+REQ-2026-04-29-001,6ae85538f251fcbab9288413,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-29-002,6ae85538f251fcbab9288414,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-29-003,6ae85538f251fcbab9288415,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-001,6ae85538f251fcbab9288419,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-002,6ae85538f251fcbab928841a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-003,6ae85538f251fcbab928841b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-004,6ae85538f251fcbab928841e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-005,6ae85538f251fcbab928841f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-006,6ae85538f251fcbab9288422,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-007,6ae85538f251fcbab9288423,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-008,6ae85538f251fcbab9288428,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-04-30-009,6ae85538f251fcbab9288429,STRING_TOO_LONG,location,location: Exceeds 200 characters
+REQ-2026-04-30-010,6ae85538f251fcbab928842a,STRING_TOO_LONG,location,location: Exceeds 200 characters
+REQ-2026-05-04-001,6ae85538f251fcbab928842b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-04-002,6ae85538f251fcbab928842c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-05-001,6ae85538f251fcbab9288430,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-05-05-002,6ae85538f251fcbab9288431,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-05-003,6ae85538f251fcbab9288433,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-05-005,6ae85538f251fcbab9288435,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-05-006,6ae85538f251fcbab9288437,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-05-007,6ae85538f251fcbab9288438,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-06-001,6ae85538f251fcbab9288439,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-06-002,6ae85538f251fcbab928843b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-06-003,6ae85538f251fcbab928843d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-06-004,6ae85538f251fcbab928843e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-06-005,6ae85538f251fcbab928843f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-06-006,6ae85538f251fcbab9288440,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-06-007,6ae85538f251fcbab9288443,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-06-008,6ae85538f251fcbab9288445,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-07-001,6ae85538f251fcbab9288452,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-07-002,6ae85538f251fcbab9288454,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-07-003,6ae85538f251fcbab928845a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-07-004,6ae85538f251fcbab928845b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-07-005,6ae85538f251fcbab928845c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-08-001,6ae85538f251fcbab928845d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-08-003,6ae85538f251fcbab9288461,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-08-004,6ae85538f251fcbab9288462,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-08-005,6ae85538f251fcbab9288465,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-08-006,6ae85538f251fcbab9288467,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-08-007,6ae85538f251fcbab9288469,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-08-008,6ae85538f251fcbab928846b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-08-009,6ae85538f251fcbab9288470,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-10-001,6ae85538f251fcbab9288474,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-11-001,6ae85538f251fcbab9288477,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-11-010,6ae85538f251fcbab9288478,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-11-009,6ae85538f251fcbab9288479,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-11-011,6ae85538f251fcbab928847a,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-11-002,6ae85538f251fcbab928847b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-11-008,6ae85538f251fcbab928847c,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-11-003,6ae85538f251fcbab928847d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-11-006,6ae85538f251fcbab9288480,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-12-001,6ae85538f251fcbab9288482,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-002,6ae85538f251fcbab9288484,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-003,6ae85538f251fcbab9288485,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-004,6ae85538f251fcbab9288486,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-005,6ae85538f251fcbab9288487,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-006,6ae85538f251fcbab9288489,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-007,6ae85538f251fcbab928848a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-008,6ae85538f251fcbab928848b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-010,6ae85538f251fcbab928848d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-011,6ae85538f251fcbab928848f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-012,6ae85538f251fcbab9288491,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-013,6ae85538f251fcbab9288493,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-12-014,6ae85538f251fcbab9288494,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-001,6ae85538f251fcbab9288499,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-003,6ae85538f251fcbab928849d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-004,6ae85538f251fcbab928849e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-005,6ae85538f251fcbab92884a1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-006,6ae85538f251fcbab92884a2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-007,6ae85538f251fcbab92884a3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-008,6ae85538f251fcbab92884a5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-009,6ae85538f251fcbab92884a7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-13-010,6ae85538f251fcbab92884a9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-14-001,6ae85538f251fcbab92884aa,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-14-002,6ae85538f251fcbab92884ab,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-14-003,6ae85538f251fcbab92884ad,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-14-004,6ae85538f251fcbab92884af,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-15-001,6ae85538f251fcbab92884b0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-15-002,6ae85538f251fcbab92884b1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-15-003,6ae85538f251fcbab92884b2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-15-004,6ae85538f251fcbab92884b3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-15-005,6ae85538f251fcbab92884b4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-18-001,6ae85538f251fcbab92884b6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-18-002,6ae85538f251fcbab92884b7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-18-003,6ae85538f251fcbab92884b8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-18-004,6ae85538f251fcbab92884b9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-18-005,6ae85538f251fcbab92884ba,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-19-019,6ae85538f251fcbab92884bc,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-19-018,6ae85538f251fcbab92884be,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-19-017,6ae85538f251fcbab92884bf,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-19-002,6ae85538f251fcbab92884c0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-19-003,6ae85538f251fcbab92884c2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-19-004,6ae85538f251fcbab92884c4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-19-005,6ae85538f251fcbab92884c5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-19-006,6ae85538f251fcbab92884c8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-19-007,6ae85538f251fcbab92884c9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-19-009,6ae85538f251fcbab92884cd,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-20-001,6ae85538f251fcbab92884d2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-20-003,6ae85538f251fcbab92884d5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-21-002,6ae85538f251fcbab92884da,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-21-001,6ae85538f251fcbab92884db,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-21-003,6ae85538f251fcbab92884dd,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-25-004,6ae85538f251fcbab92884e3,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-26-002,6ae85538f251fcbab92884e5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-26-004,6ae85538f251fcbab92884e7,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-27-009,6ae85538f251fcbab92884e9,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-27-001,6ae85538f251fcbab92884ea,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-27-007,6ae85538f251fcbab92884eb,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-27-004,6ae85538f251fcbab92884ec,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-27-005,6ae85538f251fcbab92884ed,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-27-008,6ae85538f251fcbab92884ef,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-27-006,6ae85538f251fcbab92884f0,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-28-001,6ae85538f251fcbab92884f1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-28-002,6ae85538f251fcbab92884f2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-29-005,6ae85538f251fcbab92884f6,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-29-006,6ae85538f251fcbab92884f9,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-29-007,6ae85538f251fcbab92884fa,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-05-30-001,6ae85538f251fcbab92884fb,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-30-002,6ae85538f251fcbab92884fd,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-05-30-003,6ae85538f251fcbab92884ff,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-02-001,6ae85538f251fcbab9288507,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-02-002,6ae85538f251fcbab9288508,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-02-004,6ae85538f251fcbab928850a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-02-006,6ae85538f251fcbab928850c,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-06-03-001,6ae85538f251fcbab9288516,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-05-002,6ae85538f251fcbab928851e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-08-002,6ae85538f251fcbab9288525,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-09-001,6ae85538f251fcbab9288528,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-09-002,6ae85538f251fcbab9288529,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-09-003,6ae85538f251fcbab928852a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-09-004,6ae85538f251fcbab928852b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-09-005,6ae85538f251fcbab928852c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-10-001,6ae85538f251fcbab928852f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-10-003,6ae85538f251fcbab9288530,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-10-004,6ae85538f251fcbab9288531,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-11-009,6ae85538f251fcbab9288532,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-11-010,6ae85538f251fcbab9288533,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-11-001,6ae85538f251fcbab9288536,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-11-002,6ae85538f251fcbab9288538,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-11-003,6ae85538f251fcbab9288539,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-06-11-008,6ae85538f251fcbab928853b,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-010,6ae85538f251fcbab9288543,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-011,6ae85538f251fcbab9288544,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-012,6ae85538f251fcbab9288545,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-005,6ae85538f251fcbab9288546,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-006,6ae85538f251fcbab9288547,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-007,6ae85538f251fcbab9288548,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-008,6ae85538f251fcbab9288549,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-004,6ae85538f251fcbab928854a,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-009,6ae85538f251fcbab928854b,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-001,6ae85538f251fcbab928854c,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-002,6ae85538f251fcbab928854d,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-13-003,6ae85538f251fcbab928854e,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-15-001,6ae85538f251fcbab9288551,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-15-006,6ae85538f251fcbab9288555,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-15-009,6ae85538f251fcbab9288556,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-15-008,6ae85538f251fcbab9288557,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-15-011,6ae85538f251fcbab9288559,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-16-007,6ae85538f251fcbab928855e,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-002,6ae85538f251fcbab928855f,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-003,6ae85538f251fcbab9288560,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-004,6ae85538f251fcbab9288561,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-005,6ae85538f251fcbab9288562,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-006,6ae85538f251fcbab9288563,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-008,6ae85538f251fcbab9288564,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-009,6ae85538f251fcbab9288565,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-001,6ae85538f251fcbab9288566,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-011,6ae85538f251fcbab9288567,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-012,6ae85538f251fcbab9288568,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-010,6ae85538f251fcbab9288569,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-015,6ae85538f251fcbab928856d,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-016,6ae85538f251fcbab928856e,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-017,6ae85538f251fcbab928856f,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-013,6ae85538f251fcbab9288570,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-014,6ae85538f251fcbab9288571,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-16-023,6ae85538f251fcbab9288576,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-17-008,6ae85538f251fcbab928857f,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-17-007,6ae85538f251fcbab9288580,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-17-014,6ae85538f251fcbab9288585,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-18-002,6ae85538f251fcbab928858b,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-18-004,6ae85538f251fcbab928858d,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-19-015,6ae85538f251fcbab9288594,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-19-016,6ae85538f251fcbab9288595,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-19-014,6ae85538f251fcbab9288596,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-19-013,6ae85538f251fcbab9288597,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-19-006,6ae85538f251fcbab92885a0,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-19-005,6ae85538f251fcbab92885a1,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-23-002,6ae85538f251fcbab92885ba,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-25-006,6ae85538f251fcbab92885ca,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-26-001,6ae85538f251fcbab92885ce,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-26-002,6ae85538f251fcbab92885cf,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-26-004,6ae85538f251fcbab92885d0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-06-29-018,6ae85538f251fcbab92885d5,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-06-30-003,6ae85538f251fcbab92885e8,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-01-002,6ae85538f251fcbab92885f4,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-01-001,6ae85538f251fcbab92885f5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-01-014,6ae85538f251fcbab92885ff,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-01-015,6ae85538f251fcbab9288600,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-01-016,6ae85538f251fcbab9288601,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-01-017,6ae85538f251fcbab9288602,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-01-018,6ae85538f251fcbab9288603,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-01-019,6ae85538f251fcbab9288604,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-01-020,6ae85538f251fcbab9288605,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-01-021,6ae85538f251fcbab9288606,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-02-024,6ae85538f251fcbab928861a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-02-028,6ae85538f251fcbab928861e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-02-029,6ae85538f251fcbab928861f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-03-002,6ae85538f251fcbab9288621,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-03-003,6ae85538f251fcbab9288622,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-03-004,6ae85538f251fcbab9288623,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-06-007,6ae85538f251fcbab9288624,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-06-002,6ae85538f251fcbab9288626,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-06-006,6ae85538f251fcbab928862a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-06-010,6ae85538f251fcbab928862d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-06-012,6ae85538f251fcbab928862f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-06-013,6ae85538f251fcbab9288630,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-07-001,6ae85538f251fcbab9288631,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-07-002,6ae85538f251fcbab9288632,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-07-011,6ae85538f251fcbab928863b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-07-014,6ae85538f251fcbab928863e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-08-001,6ae85538f251fcbab9288646,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-08-012,6ae85538f251fcbab9288651,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-08-013,6ae85538f251fcbab9288652,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-08-015,6ae85538f251fcbab9288653,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-08-023,6ae85538f251fcbab9288654,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-08-016,6ae85538f251fcbab9288655,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-08-022,6ae85538f251fcbab9288656,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-08-017,6ae85538f251fcbab9288657,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-08-021,6ae85538f251fcbab9288658,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-08-020,6ae85538f251fcbab9288659,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-08-018,6ae85538f251fcbab928865a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-08-019,6ae85538f251fcbab928865b,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-08-026,6ae85538f251fcbab928865e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-08-029,6ae85538f251fcbab9288660,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-09-009,6ae85538f251fcbab9288662,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-010,6ae85538f251fcbab9288663,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-001,6ae85538f251fcbab9288664,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-011,6ae85538f251fcbab9288665,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-007,6ae85538f251fcbab9288666,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-002,6ae85538f251fcbab9288667,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-005,6ae85538f251fcbab9288668,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-008,6ae85538f251fcbab9288669,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-003,6ae85538f251fcbab928866a,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-012,6ae85538f251fcbab928866b,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-013,6ae85538f251fcbab928866c,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-004,6ae85538f251fcbab928866d,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-09-006,6ae85538f251fcbab928866e,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-10-002,6ae85538f251fcbab9288672,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-10-004,6ae85538f251fcbab9288674,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-10-007,6ae85538f251fcbab928867b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-10-008,6ae85538f251fcbab9288680,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-13-012,6ae85538f251fcbab9288681,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-13-015,6ae85538f251fcbab9288682,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-13-013,6ae85538f251fcbab9288683,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-13-014,6ae85538f251fcbab9288684,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-13-001,6ae85538f251fcbab9288689,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-14-011,6ae85538f251fcbab9288691,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-005,6ae85538f251fcbab9288692,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-006,6ae85538f251fcbab9288693,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-012,6ae85538f251fcbab9288694,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-013,6ae85538f251fcbab9288695,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-008,6ae85538f251fcbab9288696,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-007,6ae85538f251fcbab9288697,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-010,6ae85538f251fcbab9288698,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-004,6ae85538f251fcbab9288699,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-003,6ae85538f251fcbab928869a,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-002,6ae85538f251fcbab928869b,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-001,6ae85538f251fcbab928869c,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-009,6ae85538f251fcbab928869d,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-014,6ae85538f251fcbab928869e,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-14-024,6ae85538f251fcbab92886a6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-15-001,6ae85538f251fcbab92886ac,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-15-002,6ae85538f251fcbab92886ad,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-013,6ae85538f251fcbab92886ba,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-011,6ae85538f251fcbab92886bb,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-012,6ae85538f251fcbab92886bc,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-014,6ae85538f251fcbab92886bd,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-017,6ae85538f251fcbab92886be,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-016,6ae85538f251fcbab92886bf,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-015,6ae85538f251fcbab92886c0,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-022,6ae85538f251fcbab92886c1,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-021,6ae85538f251fcbab92886c2,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-024,6ae85538f251fcbab92886c3,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-023,6ae85538f251fcbab92886c4,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-020,6ae85538f251fcbab92886c5,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-018,6ae85538f251fcbab92886c6,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-026,6ae85538f251fcbab92886c7,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-025,6ae85538f251fcbab92886c8,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-16-019,6ae85538f251fcbab92886c9,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-17-001,6ae85538f251fcbab92886cb,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-20-001,6ae85538f251fcbab92886cc,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-20-010,6ae85538f251fcbab92886d1,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-011,6ae85538f251fcbab92886d2,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-012,6ae85538f251fcbab92886d3,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-013,6ae85538f251fcbab92886d4,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-015,6ae85538f251fcbab92886d5,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-016,6ae85538f251fcbab92886d6,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-006,6ae85538f251fcbab92886d7,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-014,6ae85538f251fcbab92886d8,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-009,6ae85538f251fcbab92886d9,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-008,6ae85538f251fcbab92886da,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-20-007,6ae85538f251fcbab92886db,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-23-007,6ae85538f251fcbab9288703,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-23-010,6ae85538f251fcbab9288704,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-24-001,6ae85538f251fcbab928870e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-24-002,6ae85538f251fcbab928870f,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-27-001,6ae85538f251fcbab9288710,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-07-27-002,6ae85538f251fcbab9288711,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-07-27-005,6ae85538f251fcbab9288712,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-27-004,6ae85538f251fcbab9288713,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-27-007,6ae85538f251fcbab9288714,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-27-003,6ae85538f251fcbab9288715,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-27-006,6ae85538f251fcbab9288716,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-27-009,6ae85538f251fcbab9288717,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-27-008,6ae85538f251fcbab9288718,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-29-002,6ae85538f251fcbab9288723,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-07-30-005,6ae85538f251fcbab9288724,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-30-004,6ae85538f251fcbab9288725,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-30-003,6ae85538f251fcbab9288726,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-30-006,6ae85538f251fcbab9288728,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-30-007,6ae85538f251fcbab9288729,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-07-30-002,6ae85538f251fcbab928872a,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-03-001,6ae85538f251fcbab928874b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-03-044,6ae85538f251fcbab928874c,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-03-002,6ae85538f251fcbab928874d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-05-033,6ae85538f251fcbab9288771,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-05-032,6ae85538f251fcbab9288772,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-05-030,6ae85538f251fcbab9288773,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-05-031,6ae85538f251fcbab9288774,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-05-001,6ae85538f251fcbab928877d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-07-002,6ae85538f251fcbab928878f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-07-003,6ae85538f251fcbab9288790,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-08-001,6ae85538f251fcbab9288791,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-10-001,6ae85538f251fcbab928879b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-10-002,6ae85538f251fcbab928879c,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-08-10-015,6ae85538f251fcbab928879d,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-004,6ae85538f251fcbab928879e,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-005,6ae85538f251fcbab928879f,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-006,6ae85538f251fcbab92887a0,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-007,6ae85538f251fcbab92887a1,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-008,6ae85538f251fcbab92887a2,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-009,6ae85538f251fcbab92887a3,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-003,6ae85538f251fcbab92887a4,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-010,6ae85538f251fcbab92887a5,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-011,6ae85538f251fcbab92887a6,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-012,6ae85538f251fcbab92887a7,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-018,6ae85538f251fcbab92887a8,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-08-10-017,6ae85538f251fcbab92887a9,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-016,6ae85538f251fcbab92887aa,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-013,6ae85538f251fcbab92887ab,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-10-014,6ae85538f251fcbab92887ac,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-12-002,6ae85538f251fcbab92887c1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-12-005,6ae85538f251fcbab92887c2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-13-004,6ae85538f251fcbab92887c4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-18-004,6ae85538f251fcbab92887fb,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-18-005,6ae85538f251fcbab92887ff,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-18-009,6ae85538f251fcbab9288800,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-18-011,6ae85538f251fcbab9288802,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-21-001,6ae85538f251fcbab928881f,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-08-21-002,6ae85538f251fcbab9288820,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-24-021,6ae85538f251fcbab9288838,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-25-002,6ae85538f251fcbab9288839,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-25-001,6ae85538f251fcbab928883a,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-25-011,6ae85538f251fcbab9288843,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-27-023,6ae85538f251fcbab928885a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-27-028,6ae85538f251fcbab928885f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-27-029,6ae85538f251fcbab9288861,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-27-035,6ae85538f251fcbab9288866,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-28-004,6ae85538f251fcbab928886b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-28-005,6ae85538f251fcbab928886d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-28-009,6ae85538f251fcbab928886f,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-28-008,6ae85538f251fcbab9288870,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-28-010,6ae85538f251fcbab9288871,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-28-012,6ae85538f251fcbab9288874,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-28-020,6ae85538f251fcbab9288878,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-28-021,6ae85538f251fcbab928887b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-28-022,6ae85538f251fcbab928887c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-28-023,6ae85538f251fcbab928887d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-31-009,6ae85538f251fcbab9288887,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-31-011,6ae85538f251fcbab9288888,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-31-010,6ae85538f251fcbab9288889,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-31-013,6ae85538f251fcbab928888a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-31-012,6ae85538f251fcbab928888b,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-31-028,6ae85538f251fcbab928889c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-31-038,6ae85538f251fcbab928889e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-08-31-040,6ae85538f251fcbab92888a4,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-31-039,6ae85538f251fcbab92888a5,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-08-31-041,6ae85538f251fcbab92888a7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-01-002,6ae85538f251fcbab92888ac,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-01-005,6ae85538f251fcbab92888ae,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-01-006,6ae85538f251fcbab92888af,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-02-008,6ae85538f251fcbab92888b4,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-02-005,6ae85538f251fcbab92888b5,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-02-006,6ae85538f251fcbab92888b6,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-02-007,6ae85538f251fcbab92888b7,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-02-009,6ae85538f251fcbab92888b8,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-02-010,6ae85538f251fcbab92888b9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-02-011,6ae85538f251fcbab92888ba,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-03-003,6ae85538f251fcbab92888bf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-03-004,6ae85538f251fcbab92888c0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-03-006,6ae85538f251fcbab92888c1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-03-007,6ae85538f251fcbab92888c3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-03-009,6ae85538f251fcbab92888c4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-04-006,6ae85538f251fcbab92888d9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-04-009,6ae85538f251fcbab92888da,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-04-022,6ae85538f251fcbab92888e4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-04-025,6ae85538f251fcbab92888e7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-07-004,6ae85538f251fcbab92888ef,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-07-011,6ae85538f251fcbab92888f2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-08-009,6ae85538f251fcbab928891b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-08-015,6ae85538f251fcbab928891d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-08-025,6ae85538f251fcbab9288924,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-08-027,6ae85538f251fcbab9288926,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-08-028,6ae85538f251fcbab9288927,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-08-029,6ae85538f251fcbab9288928,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-09-007,6ae85538f251fcbab9288935,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-09-008,6ae85538f251fcbab9288936,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-09-013,6ae85538f251fcbab928893b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-09-017,6ae85538f251fcbab928893d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-09-020,6ae85538f251fcbab928893e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-10-001,6ae85538f251fcbab928894c,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-09-10-003,6ae85538f251fcbab928894e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-10-021,6ae85538f251fcbab928895a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-10-030,6ae85538f251fcbab928895d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-003,6ae85538f251fcbab9288967,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-004,6ae85538f251fcbab9288968,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-11-009,6ae85538f251fcbab9288969,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-11-008,6ae85538f251fcbab928896a,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-11-007,6ae85538f251fcbab928896b,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-11-006,6ae85538f251fcbab928896c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-010,6ae85538f251fcbab928896d,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-11-011,6ae85538f251fcbab928896e,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-09-11-014,6ae85538f251fcbab928896f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-017,6ae85538f251fcbab9288970,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-018,6ae85538f251fcbab9288971,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-019,6ae85538f251fcbab9288972,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-020,6ae85538f251fcbab9288973,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-021,6ae85538f251fcbab9288974,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-022,6ae85538f251fcbab9288975,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-023,6ae85538f251fcbab9288976,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-024,6ae85538f251fcbab9288977,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-025,6ae85538f251fcbab9288978,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-026,6ae85538f251fcbab9288979,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-027,6ae85538f251fcbab928897a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-028,6ae85538f251fcbab928897b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-029,6ae85538f251fcbab928897c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-030,6ae85538f251fcbab928897d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-031,6ae85538f251fcbab928897e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-032,6ae85538f251fcbab928897f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-033,6ae85538f251fcbab9288980,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-034,6ae85538f251fcbab9288981,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-035,6ae85538f251fcbab9288982,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-036,6ae85538f251fcbab9288983,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-037,6ae85538f251fcbab9288984,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-11-038,6ae85538f251fcbab9288985,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-003,6ae85538f251fcbab9288988,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-09-15-004,6ae85538f251fcbab9288989,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-005,6ae85538f251fcbab928898a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-006,6ae85538f251fcbab928898b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-007,6ae85538f251fcbab928898c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-008,6ae85538f251fcbab928898d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-009,6ae85538f251fcbab928898e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-010,6ae85538f251fcbab928898f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-011,6ae85538f251fcbab9288990,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-15-012,6ae85538f251fcbab9288991,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-16-003,6ae85538f251fcbab9288996,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-16-004,6ae85538f251fcbab9288997,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-16-007,6ae85538f251fcbab9288998,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-004,6ae85538f251fcbab928899c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-005,6ae85538f251fcbab928899d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-007,6ae85538f251fcbab928899f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-008,6ae85538f251fcbab92889a0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-009,6ae85538f251fcbab92889a1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-010,6ae85538f251fcbab92889a2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-011,6ae85538f251fcbab92889a3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-013,6ae85538f251fcbab92889a5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-17-014,6ae85538f251fcbab92889a6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-003,6ae85538f251fcbab92889ad,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-004,6ae85538f251fcbab92889ae,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-005,6ae85538f251fcbab92889af,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-006,6ae85538f251fcbab92889b0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-007,6ae85538f251fcbab92889b1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-010,6ae85538f251fcbab92889b4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-011,6ae85538f251fcbab92889b5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-012,6ae85538f251fcbab92889b6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-014,6ae85538f251fcbab92889b8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-015,6ae85538f251fcbab92889b9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-020,6ae85538f251fcbab92889ba,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-022,6ae85538f251fcbab92889bc,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-023,6ae85538f251fcbab92889bd,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-18-024,6ae85538f251fcbab92889be,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-001,6ae85538f251fcbab92889bf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-002,6ae85538f251fcbab92889c0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-003,6ae85538f251fcbab92889c1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-004,6ae85538f251fcbab92889c2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-005,6ae85538f251fcbab92889c3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-006,6ae85538f251fcbab92889c4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-007,6ae85538f251fcbab92889c5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-008,6ae85538f251fcbab92889c6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-009,6ae85538f251fcbab92889c7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-010,6ae85538f251fcbab92889c8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-011,6ae85538f251fcbab92889c9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-20-012,6ae85538f251fcbab92889ca,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-21-002,6ae85538f251fcbab92889cd,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-21-003,6ae85538f251fcbab92889ce,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-21-004,6ae85538f251fcbab92889cf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-21-005,6ae85538f251fcbab92889d0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-21-007,6ae85538f251fcbab92889d1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-21-008,6ae85538f251fcbab92889d2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-21-009,6ae85538f251fcbab92889d3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-21-010,6ae85538f251fcbab92889d4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-22-002,6ae85538f251fcbab92889d8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-22-004,6ae85538f251fcbab92889da,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-22-007,6ae85538f251fcbab92889db,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-22-008,6ae85538f251fcbab92889dc,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-22-009,6ae85538f251fcbab92889dd,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-22-011,6ae85538f251fcbab92889df,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-22-012,6ae85538f251fcbab92889e0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-22-013,6ae85538f251fcbab92889e1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-002,6ae85538f251fcbab92889e5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-003,6ae85538f251fcbab92889e6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-004,6ae85538f251fcbab92889e7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-005,6ae85538f251fcbab92889e8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-006,6ae85538f251fcbab92889e9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-007,6ae85538f251fcbab92889ea,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-008,6ae85538f251fcbab92889eb,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-009,6ae85538f251fcbab92889ec,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-010,6ae85538f251fcbab92889ed,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-011,6ae85538f251fcbab92889ee,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-012,6ae85538f251fcbab92889ef,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-013,6ae85538f251fcbab92889f0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-014,6ae85538f251fcbab92889f1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-015,6ae85538f251fcbab92889f2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-016,6ae85538f251fcbab92889f3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-017,6ae85538f251fcbab92889f4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-018,6ae85538f251fcbab92889f5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-019,6ae85538f251fcbab92889f6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-021,6ae85538f251fcbab92889f8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-022,6ae85538f251fcbab92889f9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-024,6ae85538f251fcbab92889fb,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-025,6ae85538f251fcbab92889fc,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-026,6ae85538f251fcbab92889fd,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-027,6ae85538f251fcbab92889fe,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-028,6ae85538f251fcbab92889ff,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-029,6ae85538f251fcbab9288a00,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-030,6ae85538f251fcbab9288a01,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-031,6ae85538f251fcbab9288a02,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-032,6ae85538f251fcbab9288a03,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-23-033,6ae85538f251fcbab9288a04,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-002,6ae85538f251fcbab9288a0c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-003,6ae85538f251fcbab9288a0d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-004,6ae85538f251fcbab9288a0e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-005,6ae85538f251fcbab9288a0f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-006,6ae85538f251fcbab9288a10,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-007,6ae85538f251fcbab9288a11,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-008,6ae85538f251fcbab9288a12,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-009,6ae85538f251fcbab9288a13,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-010,6ae85538f251fcbab9288a14,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-24-017,6ae85538f251fcbab9288a15,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-003,6ae85538f251fcbab9288a18,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-004,6ae85538f251fcbab9288a19,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-005,6ae85538f251fcbab9288a1a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-006,6ae85538f251fcbab9288a1b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-007,6ae85538f251fcbab9288a1c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-008,6ae85538f251fcbab9288a1d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-009,6ae85538f251fcbab9288a1e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-010,6ae85538f251fcbab9288a1f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-011,6ae85538f251fcbab9288a20,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-012,6ae85538f251fcbab9288a21,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-013,6ae85538f251fcbab9288a22,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-25-014,6ae85538f251fcbab9288a23,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-28-009,6ae85538f251fcbab9288a2c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-28-010,6ae85538f251fcbab9288a2d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-28-011,6ae85538f251fcbab9288a2e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-002,6ae85538f251fcbab9288a31,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-003,6ae85538f251fcbab9288a32,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-004,6ae85538f251fcbab9288a33,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-005,6ae85538f251fcbab9288a34,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-006,6ae85538f251fcbab9288a35,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-007,6ae85538f251fcbab9288a36,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-008,6ae85538f251fcbab9288a37,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-009,6ae85538f251fcbab9288a38,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-010,6ae85538f251fcbab9288a39,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-011,6ae85538f251fcbab9288a3a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-012,6ae85538f251fcbab9288a3b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-013,6ae85538f251fcbab9288a3c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-014,6ae85538f251fcbab9288a3d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-015,6ae85538f251fcbab9288a3e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-016,6ae85538f251fcbab9288a3f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-017,6ae85538f251fcbab9288a40,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-018,6ae85538f251fcbab9288a41,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-019,6ae85538f251fcbab9288a42,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-020,6ae85538f251fcbab9288a43,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-021,6ae85538f251fcbab9288a44,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-022,6ae85538f251fcbab9288a45,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-023,6ae85538f251fcbab9288a46,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-024,6ae85538f251fcbab9288a47,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-29-025,6ae85538f251fcbab9288a48,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-30-002,6ae85538f251fcbab9288a4a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-09-30-003,6ae85538f251fcbab9288a4b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-01-002,6ae85538f251fcbab9288a4d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-01-004,6ae85538f251fcbab9288a4f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-01-005,6ae85538f251fcbab9288a50,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-002,6ae85538f251fcbab9288a52,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-003,6ae85538f251fcbab9288a53,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-004,6ae85538f251fcbab9288a54,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-005,6ae85538f251fcbab9288a55,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-006,6ae85538f251fcbab9288a56,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-007,6ae85538f251fcbab9288a57,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-008,6ae85538f251fcbab9288a58,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-009,6ae85538f251fcbab9288a59,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-010,6ae85538f251fcbab9288a5a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-011,6ae85538f251fcbab9288a5b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-012,6ae85538f251fcbab9288a5c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-013,6ae85538f251fcbab9288a5d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-014,6ae85538f251fcbab9288a5e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-015,6ae85538f251fcbab9288a5f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-016,6ae85538f251fcbab9288a60,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-05-017,6ae85538f251fcbab9288a61,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-10-05-018,6ae85538f251fcbab9288a62,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-10-06-001,6ae85538f251fcbab9288a63,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-06-002,6ae85538f251fcbab9288a64,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-06-003,6ae85538f251fcbab9288a65,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-06-005,6ae85538f251fcbab9288a67,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-002,6ae85538f251fcbab9288a69,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-003,6ae85538f251fcbab9288a6a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-004,6ae85538f251fcbab9288a6b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-005,6ae85538f251fcbab9288a6c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-006,6ae85538f251fcbab9288a6d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-007,6ae85538f251fcbab9288a6e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-008,6ae85538f251fcbab9288a6f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-009,6ae85538f251fcbab9288a70,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-010,6ae85538f251fcbab9288a71,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-011,6ae85538f251fcbab9288a72,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-07-012,6ae85538f251fcbab9288a73,UNRESOLVED_CLIENTS,client_id,client_id: Linked to an excluded client entry
+REQ-2026-10-08-003,6ae85538f251fcbab9288a76,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-08-004,6ae85538f251fcbab9288a77,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-10-09-001,6ae85538f251fcbab9288a78,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-002,6ae85538f251fcbab9288a79,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-003,6ae85538f251fcbab9288a7a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-005,6ae85538f251fcbab9288a7c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-006,6ae85538f251fcbab9288a7d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-008,6ae85538f251fcbab9288a7f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-009,6ae85538f251fcbab9288a80,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-010,6ae85538f251fcbab9288a81,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-011,6ae85538f251fcbab9288a82,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-012,6ae85538f251fcbab9288a83,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-013,6ae85538f251fcbab9288a84,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-014,6ae85538f251fcbab9288a85,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-015,6ae85538f251fcbab9288a86,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-016,6ae85538f251fcbab9288a87,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-017,6ae85538f251fcbab9288a88,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-018,6ae85538f251fcbab9288a89,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-019,6ae85538f251fcbab9288a8a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-020,6ae85538f251fcbab9288a8b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-021,6ae85538f251fcbab9288a8c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-09-022,6ae85538f251fcbab9288a8d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-10-001,6ae85538f251fcbab9288a8e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-10-002,6ae85538f251fcbab9288a8f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-10-003,6ae85538f251fcbab9288a90,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-10-004,6ae85538f251fcbab9288a91,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-10-005,6ae85538f251fcbab9288a92,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-10-006,6ae85538f251fcbab9288a93,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-10-007,6ae85538f251fcbab9288a94,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-10-008,6ae85538f251fcbab9288a95,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-12-002,6ae85538f251fcbab9288a97,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-12-005,6ae85538f251fcbab9288a9a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-002,6ae85538f251fcbab9288a9e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-003,6ae85538f251fcbab9288a9f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-004,6ae85538f251fcbab9288aa0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-005,6ae85538f251fcbab9288aa1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-006,6ae85538f251fcbab9288aa2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-007,6ae85538f251fcbab9288aa3,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+REQ-2026-10-14-008,6ae85538f251fcbab9288aa4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-009,6ae85538f251fcbab9288aa5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-010,6ae85538f251fcbab9288aa6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-011,6ae85538f251fcbab9288aa7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-012,6ae85538f251fcbab9288aa8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-013,6ae85538f251fcbab9288aa9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-014,6ae85538f251fcbab9288aaa,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-015,6ae85538f251fcbab9288aab,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-017,6ae85538f251fcbab9288aad,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-018,6ae85538f251fcbab9288aae,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-019,6ae85538f251fcbab9288aaf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-020,6ae85538f251fcbab9288ab0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-021,6ae85538f251fcbab9288ab1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-14-022,6ae85538f251fcbab9288ab2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-15-002,6ae85538f251fcbab9288ab4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-15-004,6ae85538f251fcbab9288ab6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-15-005,6ae85538f251fcbab9288ab7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-15-006,6ae85538f251fcbab9288ab8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-15-007,6ae85538f251fcbab9288ab9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-15-008,6ae85538f251fcbab9288aba,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-15-009,6ae85538f251fcbab9288abb,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-15-010,6ae85538f251fcbab9288abc,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-16-002,6ae85538f251fcbab9288abe,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-16-003,6ae85538f251fcbab9288abf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-16-004,6ae85538f251fcbab9288ac0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-16-005,6ae85538f251fcbab9288ac1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-001,6ae85538f251fcbab9288ac2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-002,6ae85538f251fcbab9288ac3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-003,6ae85538f251fcbab9288ac4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-004,6ae85538f251fcbab9288ac5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-005,6ae85538f251fcbab9288ac6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-006,6ae85538f251fcbab9288ac7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-007,6ae85538f251fcbab9288ac8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-008,6ae85538f251fcbab9288ac9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-19-009,6ae85538f251fcbab9288aca,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-001,6ae85538f251fcbab9288acb,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-002,6ae85538f251fcbab9288acc,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-003,6ae85538f251fcbab9288acd,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-004,6ae85538f251fcbab9288ace,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-005,6ae85538f251fcbab9288acf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-006,6ae85538f251fcbab9288ad0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-007,6ae85538f251fcbab9288ad1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-008,6ae85538f251fcbab9288ad2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-009,6ae85538f251fcbab9288ad3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-010,6ae85538f251fcbab9288ad4,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-011,6ae85538f251fcbab9288ad5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-012,6ae85538f251fcbab9288ad6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-013,6ae85538f251fcbab9288ad7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-014,6ae85538f251fcbab9288ad8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-015,6ae85538f251fcbab9288ad9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-016,6ae85538f251fcbab9288ada,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-017,6ae85538f251fcbab9288adb,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-018,6ae85538f251fcbab9288adc,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-019,6ae85538f251fcbab9288add,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-020,6ae85538f251fcbab9288ade,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-021,6ae85538f251fcbab9288adf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-21-022,6ae85538f251fcbab9288ae0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-22-002,6ae85538f251fcbab9288ae2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+REQ-2026-10-22-003,6ae85538f251fcbab9288ae3,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-001,6af2d79940afa8db24475780,STRING_TOO_LONG,location,location: Exceeds 200 characters
+2026-11-10-009,6af2d79a40afa8db24475878,STRING_TOO_LONG,location,location: Exceeds 200 characters
+2026-11-10-014,6af2f8e440afa8db24475989,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-015,6af2f90440afa8db244759a8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-016,6af2f90740afa8db244759c7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-02-008,6af2f91b40afa8db24475ac0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-02-009,6af2f91d40afa8db24475adf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-02-010,6af2f92040afa8db24475afe,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-02-011,6af2f92240afa8db24475b1d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-02-012,6af2f92540afa8db24475b3c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-02-013,6af2f92740afa8db24475b5b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-02-014,6af2f92a40afa8db24475b7a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-02-015,6af2f92f40afa8db24475b99,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-03-006,6af2fbc440afa8db24475c98,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-019,6af2fc2c40afa8db24475cb9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-020,6af301cd40afa8db24475d0e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-021,6af3024740afa8db24475d30,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-002,6af3042540afa8db24475d79,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-003,6af3042b40afa8db24475d98,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-004,6af3042e40afa8db24475db7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-005,6af3043040afa8db24475dd6,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-006,6af3043440afa8db24475df5,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-007,6af3043840afa8db24475e14,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-008,6af3043a40afa8db24475e33,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-009,6af3044240afa8db24475e52,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-010,6af3044740afa8db24475e71,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-05-012,6af3044f40afa8db24475eaf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode; currency,work_mode: Missing or unsupported work mode; currency: Unsupported or ambiguous currency/unit
+2026-11-05-013,6af3045140afa8db24475ece,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-022,6af3085c40afa8db24475f7b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode; min_salary; max_salary,"work_mode: Missing or unsupported work mode; min_salary: Outside decimal(12,2) range; max_salary: Outside decimal(12,2) range"
+2026-11-10-023,6af308da40afa8db24475f9a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode; min_salary; max_salary,"work_mode: Missing or unsupported work mode; min_salary: Outside decimal(12,2) range; max_salary: Outside decimal(12,2) range"
+2026-11-10-024,6af3094d40afa8db24475fb9,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-025,6af30ab840afa8db24475fd8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-026,6af30b2c40afa8db24475ff7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-027,6af30c9840afa8db24476016,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-10-028,6af30dc740afa8db24476035,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-11-001,6af3eb29ce582d92cb93b040,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-11-002,6af3fb0fe172706522565665,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+2026-11-11-003,6af4017ee172706522565696,UNRESOLVED_CLIENTS,client_id; work_mode,client_id: Linked to an excluded client entry; work_mode: Missing or unsupported work mode
+2026-11-11-004,6af4284d680f9fb5065f8a74,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-12-002,6af54532fa3346cdbf552724,STRING_TOO_LONG,title,title: Exceeds 255 characters
+2026-11-12-004,6af57756fa3346cdbf5527e8,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-12-006,6af57845fa3346cdbf552831,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-12-007,6af578d2fa3346cdbf552853,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-12-009,6af5b2a0fa3346cdbf55299a,DECIMAL_OVERFLOW,min_salary; max_salary,"min_salary: Outside decimal(12,2) range; max_salary: Outside decimal(12,2) range"
+2026-11-16-001,6afa8cb62c941996eab3644b,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-16-003,6afa90532c941996eab364ad,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-16-004,6afa90cc2c941996eab364cf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-16-005,6afa975c2c941996eab36503,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-16-009,6afb0f632c941996eab36712,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-17-001,6afbc97c2c941996eab3673e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-17-002,6afbd43c2c941996eab36779,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-17-003,6afbd4b42c941996eab3679f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-17-006,6afbe5942c941996eab3683d,STRING_TOO_LONG,location,location: Exceeds 200 characters
+2026-11-18-001,6afd2e302c941996eab36a70,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-003,6afeb2cb2c941996eab36da7,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-004,6afec1542c941996eab36df2,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-005,6afec50c2c941996eab36e1d,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-006,6afef304eaba8a684f550ae0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-007,6afef313eaba8a684f550b03,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-008,6afef31deaba8a684f550b25,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-010,6afef343eaba8a684f550b6a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-011,6afef34deaba8a684f550b8c,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-012,6afef359eaba8a684f550baf,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-013,6afefcdceaba8a684f550c04,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-19-014,6afefd4deaba8a684f550c26,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-001,6b000264eaba8a684f550d75,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-002,6b0002dceaba8a684f550d9a,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-003,6b000354eaba8a684f550dc1,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-004,6b00062ceaba8a684f550df0,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-005,6b00063aeaba8a684f550e12,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-007,6b000791eaba8a684f550e5e,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-008,6b001efbeaba8a684f550eaa,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-009,6b0022c0eaba8a684f550eee,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-010,6b0023aceaba8a684f550f16,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-011,6b0026f9eaba8a684f550f3f,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-012,6b0027e9eaba8a684f550f66,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode
+2026-11-20-016,6b0029cbeaba8a684f550fee,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode; currency,work_mode: Missing or unsupported work mode; currency: Unsupported or ambiguous currency/unit
+2026-11-20-018,6b0086a5eaba8a684f551176,MISSING_OR_AMBIGUOUS_WORK_MODE,work_mode,work_mode: Missing or unsupported work mode

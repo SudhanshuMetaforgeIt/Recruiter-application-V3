@@ -1,0 +1,2846 @@
+{
+  "observedAt": "2026-11-23T05:30:58.972Z",
+  "identity": [
+    {
+      "databaseName": "mra_v3",
+      "version": "8.4.11"
+    }
+  ],
+  "beforeTables": [
+    "_prisma_migrations",
+    "activity_logs",
+    "audit_logs",
+    "candidate_ai_extractions",
+    "candidate_education",
+    "candidate_profiles",
+    "candidate_resume_versions",
+    "candidate_search_index",
+    "candidate_skills",
+    "candidate_work_experience",
+    "client_contacts",
+    "clients",
+    "communication_attachments",
+    "communication_attempts",
+    "communication_logs",
+    "communication_recipients",
+    "document_assets",
+    "interview_feedback",
+    "interview_rounds",
+    "interview_schedule_history",
+    "notification_deliveries",
+    "notification_delivery_attempts",
+    "notifications",
+    "offer_documents",
+    "offer_status_history",
+    "offers",
+    "performance_target_history",
+    "performance_targets",
+    "permissions",
+    "report_generation_jobs",
+    "requirement_ai_extractions",
+    "requirement_assignments",
+    "requirement_documents",
+    "requirement_skills",
+    "requirement_sources",
+    "requirement_status_history",
+    "requirements",
+    "role_permissions",
+    "roles",
+    "skills",
+    "submission_ai_matches",
+    "submission_profile_snapshots",
+    "submission_status_history",
+    "submissions",
+    "system_error_logs",
+    "team_members",
+    "teams",
+    "transaction_logs",
+    "user_roles",
+    "user_sessions",
+    "users",
+    "vendor_ai_extractions",
+    "vendor_candidate_sources",
+    "vendor_contacts",
+    "vendor_requirement_shares",
+    "vendor_response_records",
+    "vendor_users",
+    "vendors",
+    "workflow_executions"
+  ],
+  "beforeMigrations": [
+    {
+      "name": "20261119123000_initial_v3",
+      "checksum": "5803e8e8626181edec9b5c1df7e3d6a5221d16eb844c296cab73aeac51a50b12",
+      "finishedAt": "2026-11-19T12:14:03.175Z",
+      "rolledBackAt": null
+    },
+    {
+      "name": "20261119140000_vendor_management_v1",
+      "checksum": "8eef78c9d41bc4cef7decf5148ce9084408bb05fc4af92ae7d8a8c818c21d0db",
+      "finishedAt": "2026-11-19T13:16:41.455Z",
+      "rolledBackAt": null
+    }
+  ],
+  "columns": [
+    {
+      "tableName": "_prisma_migrations",
+      "columnName": "id"
+    },
+    {
+      "tableName": "_prisma_migrations",
+      "columnName": "checksum"
+    },
+    {
+      "tableName": "_prisma_migrations",
+      "columnName": "finished_at"
+    },
+    {
+      "tableName": "_prisma_migrations",
+      "columnName": "migration_name"
+    },
+    {
+      "tableName": "_prisma_migrations",
+      "columnName": "logs"
+    },
+    {
+      "tableName": "_prisma_migrations",
+      "columnName": "rolled_back_at"
+    },
+    {
+      "tableName": "_prisma_migrations",
+      "columnName": "started_at"
+    },
+    {
+      "tableName": "_prisma_migrations",
+      "columnName": "applied_steps_count"
+    },
+    {
+      "tableName": "activity_logs",
+      "columnName": "id"
+    },
+    {
+      "tableName": "activity_logs",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "activity_logs",
+      "columnName": "activity_type"
+    },
+    {
+      "tableName": "activity_logs",
+      "columnName": "description"
+    },
+    {
+      "tableName": "activity_logs",
+      "columnName": "metadata"
+    },
+    {
+      "tableName": "activity_logs",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "activity_logs",
+      "columnName": "correlation_id"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "id"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "actor_user_id"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "action"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "entity_name"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "entity_id"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "old_values"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "new_values"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "ip_address"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "user_agent"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "details"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "audit_logs",
+      "columnName": "correlation_id"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "id"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "resume_id"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "raw_extraction"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "parsed_data"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "confidence_score"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "review_status"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "reviewed_by_id"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "reviewed_at"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "review_notes"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "ai_execution_id"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "candidate_ai_extractions",
+      "columnName": "error_message"
+    },
+    {
+      "tableName": "candidate_education",
+      "columnName": "id"
+    },
+    {
+      "tableName": "candidate_education",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "candidate_education",
+      "columnName": "qualification"
+    },
+    {
+      "tableName": "candidate_education",
+      "columnName": "institution"
+    },
+    {
+      "tableName": "candidate_education",
+      "columnName": "start_date"
+    },
+    {
+      "tableName": "candidate_education",
+      "columnName": "end_date"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "id"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "candidate_code"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "first_name"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "last_name"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "email"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "phone"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "alternate_phone"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "current_location"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "preferred_location"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "total_experience_years"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "relevant_experience_years"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "current_company"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "current_designation"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "current_ctc"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "expected_ctc"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "currency"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "notice_period_days"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "primary_skill"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "status"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "source"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "summary"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "created_by_id"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "updated_by_id"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "candidate_profiles",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "id"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "version"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "file_name"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "storage_key"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "mime_type"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "file_size_bytes"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "file_hash"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "is_current"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "uploaded_by_id"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "candidate_resume_versions",
+      "columnName": "extracted_text"
+    },
+    {
+      "tableName": "candidate_search_index",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "candidate_search_index",
+      "columnName": "search_text"
+    },
+    {
+      "tableName": "candidate_search_index",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "candidate_skills",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "candidate_skills",
+      "columnName": "skill_id"
+    },
+    {
+      "tableName": "candidate_work_experience",
+      "columnName": "id"
+    },
+    {
+      "tableName": "candidate_work_experience",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "candidate_work_experience",
+      "columnName": "employer"
+    },
+    {
+      "tableName": "candidate_work_experience",
+      "columnName": "designation"
+    },
+    {
+      "tableName": "candidate_work_experience",
+      "columnName": "start_date"
+    },
+    {
+      "tableName": "candidate_work_experience",
+      "columnName": "end_date"
+    },
+    {
+      "tableName": "candidate_work_experience",
+      "columnName": "description"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "id"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "client_id"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "name"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "email"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "phone"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "designation"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "is_primary"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "client_contacts",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "id"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "name"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "code"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "industry"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "website"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "status"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "tier"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "created_by_id"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "clients",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "id"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "communication_id"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "file_name"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "storage_key"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "mime_type"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "file_size_bytes"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "file_hash"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "uploaded_by_id"
+    },
+    {
+      "tableName": "communication_attachments",
+      "columnName": "uploaded_at"
+    },
+    {
+      "tableName": "communication_attempts",
+      "columnName": "id"
+    },
+    {
+      "tableName": "communication_attempts",
+      "columnName": "communication_id"
+    },
+    {
+      "tableName": "communication_attempts",
+      "columnName": "attempt_number"
+    },
+    {
+      "tableName": "communication_attempts",
+      "columnName": "status"
+    },
+    {
+      "tableName": "communication_attempts",
+      "columnName": "provider_response_code"
+    },
+    {
+      "tableName": "communication_attempts",
+      "columnName": "provider_response_body"
+    },
+    {
+      "tableName": "communication_attempts",
+      "columnName": "error_message"
+    },
+    {
+      "tableName": "communication_attempts",
+      "columnName": "attempted_at"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "direction"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "channel"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "provider"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "message_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "conversation_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "subject"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "sender"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "body_text"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "body_html"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "has_attachments"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "status"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "sent_at"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "received_at"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "submission_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "client_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "offer_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "graph_mailbox_id"
+    },
+    {
+      "tableName": "communication_logs",
+      "columnName": "graph_message_dedup_key"
+    },
+    {
+      "tableName": "communication_recipients",
+      "columnName": "id"
+    },
+    {
+      "tableName": "communication_recipients",
+      "columnName": "communication_id"
+    },
+    {
+      "tableName": "communication_recipients",
+      "columnName": "type"
+    },
+    {
+      "tableName": "communication_recipients",
+      "columnName": "email"
+    },
+    {
+      "tableName": "communication_recipients",
+      "columnName": "display_name"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "id"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "original_file_name"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "storage_key"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "mime_type"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "file_size_bytes"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "file_hash"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "entity_type"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "entity_id"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "uploaded_by_id"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "uploaded_at"
+    },
+    {
+      "tableName": "document_assets",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "interview_feedback",
+      "columnName": "id"
+    },
+    {
+      "tableName": "interview_feedback",
+      "columnName": "round_id"
+    },
+    {
+      "tableName": "interview_feedback",
+      "columnName": "outcome"
+    },
+    {
+      "tableName": "interview_feedback",
+      "columnName": "notes"
+    },
+    {
+      "tableName": "interview_feedback",
+      "columnName": "score"
+    },
+    {
+      "tableName": "interview_feedback",
+      "columnName": "is_current"
+    },
+    {
+      "tableName": "interview_feedback",
+      "columnName": "recorded_by_id"
+    },
+    {
+      "tableName": "interview_feedback",
+      "columnName": "recorded_at"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "id"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "submission_id"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "round_number"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "round_type"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "status"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "is_active"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "scheduled_at"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "duration_minutes"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "meeting_link"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "interviewer_names"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "interviewer_emails"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "cancelled_reason"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "cancelled_at"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "cancelled_by_id"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "is_replacement"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "replaced_round_id"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "scheduled_by_id"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "interview_rounds",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "id"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "round_id"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "scheduled_at"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "duration_minutes"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "meeting_link"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "status"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "reason"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "changed_by_id"
+    },
+    {
+      "tableName": "interview_schedule_history",
+      "columnName": "changed_at"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "id"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "notification_id"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "channel"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "status"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "attempts_count"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "next_retry_at"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "last_attempt_at"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "failed_reason"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "notification_deliveries",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "notification_delivery_attempts",
+      "columnName": "id"
+    },
+    {
+      "tableName": "notification_delivery_attempts",
+      "columnName": "attempt_number"
+    },
+    {
+      "tableName": "notification_delivery_attempts",
+      "columnName": "status"
+    },
+    {
+      "tableName": "notification_delivery_attempts",
+      "columnName": "provider"
+    },
+    {
+      "tableName": "notification_delivery_attempts",
+      "columnName": "provider_response"
+    },
+    {
+      "tableName": "notification_delivery_attempts",
+      "columnName": "error_message"
+    },
+    {
+      "tableName": "notification_delivery_attempts",
+      "columnName": "attempted_at"
+    },
+    {
+      "tableName": "notification_delivery_attempts",
+      "columnName": "delivery_id"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "id"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "recipient_user_id"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "title"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "message"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "type"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "severity"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "entity_type"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "entity_id"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "action_url"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "is_read"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "read_at"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "notifications",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "id"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "offer_id"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "file_name"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "storage_key"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "mime_type"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "file_size_bytes"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "file_hash"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "uploaded_by_id"
+    },
+    {
+      "tableName": "offer_documents",
+      "columnName": "uploaded_at"
+    },
+    {
+      "tableName": "offer_status_history",
+      "columnName": "id"
+    },
+    {
+      "tableName": "offer_status_history",
+      "columnName": "offer_id"
+    },
+    {
+      "tableName": "offer_status_history",
+      "columnName": "from_status"
+    },
+    {
+      "tableName": "offer_status_history",
+      "columnName": "to_status"
+    },
+    {
+      "tableName": "offer_status_history",
+      "columnName": "event_date"
+    },
+    {
+      "tableName": "offer_status_history",
+      "columnName": "reason"
+    },
+    {
+      "tableName": "offer_status_history",
+      "columnName": "recorded_by_id"
+    },
+    {
+      "tableName": "offer_status_history",
+      "columnName": "metadata"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "id"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "submission_id"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "offer_code"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "is_current"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "version"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "replaced_offer_id"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "base_salary"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "variable_bonus"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "total_ctc"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "currency"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "offered_designation"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "offered_location"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "offer_date"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "validity_date"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "joining_date"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "actual_joining_date"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "offer_letter_storage_key"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "status"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "decline_reason"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "declined_at"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "accepted_at"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "notes"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "created_by_id"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "updated_by_id"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "offers",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "performance_target_history",
+      "columnName": "id"
+    },
+    {
+      "tableName": "performance_target_history",
+      "columnName": "target_id"
+    },
+    {
+      "tableName": "performance_target_history",
+      "columnName": "modified_by_id"
+    },
+    {
+      "tableName": "performance_target_history",
+      "columnName": "change_reason"
+    },
+    {
+      "tableName": "performance_target_history",
+      "columnName": "previous_values"
+    },
+    {
+      "tableName": "performance_target_history",
+      "columnName": "new_values"
+    },
+    {
+      "tableName": "performance_target_history",
+      "columnName": "changed_at"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "id"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "role_code"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "period_type"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "start_date"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "end_date"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "target_requirements_worked"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "target_candidates_sourced"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "target_submissions"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "target_interviews"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "target_joinings"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "target_revenue"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "assigned_by_id"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "scope"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "team_id"
+    },
+    {
+      "tableName": "performance_targets",
+      "columnName": "client_id"
+    },
+    {
+      "tableName": "permissions",
+      "columnName": "id"
+    },
+    {
+      "tableName": "permissions",
+      "columnName": "name"
+    },
+    {
+      "tableName": "permissions",
+      "columnName": "code"
+    },
+    {
+      "tableName": "permissions",
+      "columnName": "module"
+    },
+    {
+      "tableName": "permissions",
+      "columnName": "description"
+    },
+    {
+      "tableName": "permissions",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "permissions",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "id"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "report_type"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "parameters"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "status"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "file_storage_key"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "file_format"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "file_size_bytes"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "error_message"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "requested_by_id"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "started_at"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "completed_at"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "expires_at"
+    },
+    {
+      "tableName": "report_generation_jobs",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "id"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "raw_extraction"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "extracted_skills"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "extracted_experience"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "extracted_salary"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "extracted_details"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "is_auto_applied"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "applied_at"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "applied_by_id"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "ai_execution_id"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "source_id"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "document_id"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "error_message"
+    },
+    {
+      "tableName": "requirement_ai_extractions",
+      "columnName": "applied_values"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "id"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "assigned_by_id"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "assignment_type"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "status"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "assigned_at"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "unassigned_at"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "unassigned_by_id"
+    },
+    {
+      "tableName": "requirement_assignments",
+      "columnName": "notes"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "id"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "file_name"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "storage_key"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "mime_type"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "file_size_bytes"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "file_hash"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "uploaded_by_id"
+    },
+    {
+      "tableName": "requirement_documents",
+      "columnName": "uploaded_at"
+    },
+    {
+      "tableName": "requirement_skills",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "requirement_skills",
+      "columnName": "skill_id"
+    },
+    {
+      "tableName": "requirement_skills",
+      "columnName": "classification"
+    },
+    {
+      "tableName": "requirement_sources",
+      "columnName": "id"
+    },
+    {
+      "tableName": "requirement_sources",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "requirement_sources",
+      "columnName": "source_type"
+    },
+    {
+      "tableName": "requirement_sources",
+      "columnName": "source_reference"
+    },
+    {
+      "tableName": "requirement_sources",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "requirement_status_history",
+      "columnName": "id"
+    },
+    {
+      "tableName": "requirement_status_history",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "requirement_status_history",
+      "columnName": "from_status"
+    },
+    {
+      "tableName": "requirement_status_history",
+      "columnName": "to_status"
+    },
+    {
+      "tableName": "requirement_status_history",
+      "columnName": "changed_by_id"
+    },
+    {
+      "tableName": "requirement_status_history",
+      "columnName": "reason"
+    },
+    {
+      "tableName": "requirement_status_history",
+      "columnName": "changed_at"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "id"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "requirement_code"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "client_id"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "client_contact_id"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "title"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "department"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "job_description_raw"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "job_description_storage_key"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "number_of_positions"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "min_experience_years"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "max_experience_years"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "min_salary"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "max_salary"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "currency"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "qualification"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "work_mode"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "location"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "priority"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "status"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "target_closure_date"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "closed_at"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "created_by_id"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "lead_id"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "requirements",
+      "columnName": "filled_position_count"
+    },
+    {
+      "tableName": "role_permissions",
+      "columnName": "role_id"
+    },
+    {
+      "tableName": "role_permissions",
+      "columnName": "permission_id"
+    },
+    {
+      "tableName": "role_permissions",
+      "columnName": "assigned_at"
+    },
+    {
+      "tableName": "roles",
+      "columnName": "id"
+    },
+    {
+      "tableName": "roles",
+      "columnName": "name"
+    },
+    {
+      "tableName": "roles",
+      "columnName": "code"
+    },
+    {
+      "tableName": "roles",
+      "columnName": "description"
+    },
+    {
+      "tableName": "roles",
+      "columnName": "is_system"
+    },
+    {
+      "tableName": "roles",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "roles",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "skills",
+      "columnName": "id"
+    },
+    {
+      "tableName": "skills",
+      "columnName": "name"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "id"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "submission_id"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "resume_id"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "overall_score"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "skills_score"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "experience_score"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "domain_score"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "matching_details"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "ai_execution_id"
+    },
+    {
+      "tableName": "submission_ai_matches",
+      "columnName": "evaluated_at"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "id"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "submission_id"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "snapshot_version"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "resume_version"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "candidate_snapshot_data"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "sent_to_client_id"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "sent_at"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "sent_by_id"
+    },
+    {
+      "tableName": "submission_profile_snapshots",
+      "columnName": "resume_id"
+    },
+    {
+      "tableName": "submission_status_history",
+      "columnName": "id"
+    },
+    {
+      "tableName": "submission_status_history",
+      "columnName": "submission_id"
+    },
+    {
+      "tableName": "submission_status_history",
+      "columnName": "from_status"
+    },
+    {
+      "tableName": "submission_status_history",
+      "columnName": "to_status"
+    },
+    {
+      "tableName": "submission_status_history",
+      "columnName": "changed_by_id"
+    },
+    {
+      "tableName": "submission_status_history",
+      "columnName": "notes"
+    },
+    {
+      "tableName": "submission_status_history",
+      "columnName": "changed_at"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "id"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "recruiter_id"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "resume_id"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "status"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "proposed_bill_rate"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "proposed_pay_rate"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "currency"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "current_round"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "lead_review_notes"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "lead_reviewed_by_id"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "lead_reviewed_at"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "client_rejection_reason"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "client_rejected_at"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "client_feedback"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "submitted_to_client_at"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "submitted_to_client_by_id"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "assignment_id"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "resubmission_count"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "last_resubmitted_at"
+    },
+    {
+      "tableName": "submissions",
+      "columnName": "vendor_candidate_source_id"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "id"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "error_code"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "error_message"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "stack_trace"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "source"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "request_url"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "request_method"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "request_payload"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "ip_address"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "is_resolved"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "resolved_at"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "resolved_by_id"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "system_error_logs",
+      "columnName": "correlation_id"
+    },
+    {
+      "tableName": "team_members",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "team_members",
+      "columnName": "team_id"
+    },
+    {
+      "tableName": "team_members",
+      "columnName": "is_primary"
+    },
+    {
+      "tableName": "team_members",
+      "columnName": "joined_at"
+    },
+    {
+      "tableName": "team_members",
+      "columnName": "id"
+    },
+    {
+      "tableName": "team_members",
+      "columnName": "ended_at"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "id"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "name"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "code"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "description"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "lead_id"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "is_active"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "teams",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "id"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "transaction_type"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "reference_type"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "reference_id"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "actor_user_id"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "payload"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "status"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "transaction_logs",
+      "columnName": "correlation_id"
+    },
+    {
+      "tableName": "user_roles",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "user_roles",
+      "columnName": "role_id"
+    },
+    {
+      "tableName": "user_roles",
+      "columnName": "assigned_at"
+    },
+    {
+      "tableName": "user_roles",
+      "columnName": "assigned_by_id"
+    },
+    {
+      "tableName": "user_roles",
+      "columnName": "id"
+    },
+    {
+      "tableName": "user_roles",
+      "columnName": "ended_at"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "id"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "token_hash"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "ip_address"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "user_agent"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "is_valid"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "expires_at"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "last_activity_at"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "user_sessions",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "users",
+      "columnName": "id"
+    },
+    {
+      "tableName": "users",
+      "columnName": "email"
+    },
+    {
+      "tableName": "users",
+      "columnName": "password_hash"
+    },
+    {
+      "tableName": "users",
+      "columnName": "first_name"
+    },
+    {
+      "tableName": "users",
+      "columnName": "last_name"
+    },
+    {
+      "tableName": "users",
+      "columnName": "phone"
+    },
+    {
+      "tableName": "users",
+      "columnName": "is_active"
+    },
+    {
+      "tableName": "users",
+      "columnName": "is_super_admin"
+    },
+    {
+      "tableName": "users",
+      "columnName": "last_login_at"
+    },
+    {
+      "tableName": "users",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "users",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "users",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "id"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "vendor_response_record_id"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "extraction_version"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "extracted_data"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "processing_status"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "ai_model"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "prompt_version"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "processed_at"
+    },
+    {
+      "tableName": "vendor_ai_extractions",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "id"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "vendor_response_record_id"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "candidate_id"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "resume_version_id"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "candidate_name_extracted"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "candidate_email_extracted"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "candidate_phone_extracted"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "review_status"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "reviewed_by"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "reviewed_at"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "rejection_reason"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "review_notes"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "vendor_candidate_sources",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "id"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "vendor_id"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "contact_name"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "email"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "normalized_email"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "email_domain"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "phone"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "is_primary"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "is_active"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "allow_domain_matching"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "vendor_contacts",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "id"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "vendor_id"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "requirement_id"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "shared_by"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "shared_at"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "share_status"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "withdrawn_by"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "withdrawn_at"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "notes"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "vendor_requirement_shares",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "id"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "vendor_id"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "vendor_requirement_share_id"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "communication_log_id"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "matched_requirement_id"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "sender_email"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "email_subject"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "received_at"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "vendor_match_method"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "requirement_match_method"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "processing_status"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "failure_reason"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "vendor_response_records",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "vendor_users",
+      "columnName": "id"
+    },
+    {
+      "tableName": "vendor_users",
+      "columnName": "vendor_id"
+    },
+    {
+      "tableName": "vendor_users",
+      "columnName": "user_id"
+    },
+    {
+      "tableName": "vendor_users",
+      "columnName": "is_primary_contact"
+    },
+    {
+      "tableName": "vendor_users",
+      "columnName": "is_active"
+    },
+    {
+      "tableName": "vendor_users",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "vendor_users",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "vendors",
+      "columnName": "id"
+    },
+    {
+      "tableName": "vendors",
+      "columnName": "vendor_code"
+    },
+    {
+      "tableName": "vendors",
+      "columnName": "vendor_name"
+    },
+    {
+      "tableName": "vendors",
+      "columnName": "account_status"
+    },
+    {
+      "tableName": "vendors",
+      "columnName": "notes"
+    },
+    {
+      "tableName": "vendors",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "vendors",
+      "columnName": "updated_at"
+    },
+    {
+      "tableName": "vendors",
+      "columnName": "deleted_at"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "id"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "workflow_name"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "workflow_type"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "status"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "triggered_by_id"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "input_payload"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "output_payload"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "error_message"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "started_at"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "completed_at"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "duration_ms"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "created_at"
+    },
+    {
+      "tableName": "workflow_executions",
+      "columnName": "correlation_id"
+    }
+  ],
+  "legacyData": {
+    "activity_logs": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "audit_logs": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_ai_extractions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_education": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_profiles": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_resume_versions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_search_index": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_skills": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_work_experience": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "client_contacts": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "clients": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "communication_attachments": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "communication_attempts": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "communication_logs": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "communication_recipients": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "document_assets": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "interview_feedback": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "interview_rounds": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "interview_schedule_history": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "notification_deliveries": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "notification_delivery_attempts": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "notifications": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "offer_documents": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "offer_status_history": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "offers": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "performance_target_history": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "performance_targets": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "permissions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "report_generation_jobs": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "requirement_ai_extractions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "requirement_assignments": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "requirement_documents": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "requirement_skills": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "requirement_sources": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "requirement_status_history": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "requirements": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "role_permissions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "roles": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "skills": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "submission_ai_matches": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "submission_profile_snapshots": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "submission_status_history": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "submissions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "system_error_logs": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "team_members": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "teams": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "transaction_logs": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "user_roles": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "user_sessions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "users": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor_ai_extractions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor_candidate_sources": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor_contacts": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor_requirement_shares": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor_response_records": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendor_users": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "vendors": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "workflow_executions": {
+      "rows": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "backupSha256": "1248ace4d60bcddd813186ef55cd8164b3a6aab3a79f5ff3c710701a77458d59",
+  "migrationChecksum": "9909d98518ccd9e53ae6487ee7c92a4b873431abce3a107d317b4aa83ef4e7e0"
+}

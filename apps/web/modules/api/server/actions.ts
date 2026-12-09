@@ -2,7 +2,7 @@ import { Prisma, type PrismaClient } from '@prisma/client';
 import { z } from 'zod';
 import { ConfigError } from '../../system-config/server/catalog';
 import { requirementStatuses } from '../../requirements/status';
-import { allow, audit, body, candidateScope, code, isManager, json, parseId, requirementFor, submissionFor, type Actor } from './common';
+import { allow, audit, body, candidateReadScope, code, isManager, json, parseId, requirementFor, submissionFor, type Actor } from './common';
 import { preserveSuperAdmin } from './crud';
 import { dateTime, id, money, optionalText, text } from './resources';
 
@@ -109,12 +109,13 @@ action('DELETE', '/requirements/{id}/assignments/{assignmentId}', 'Requirements'
   if (requirement.status === 'ASSIGNED' && !await tx.requirementAssignment.count({ where: { requirementId: ids.id, status: 'ACTIVE' } })) { await tx.requirement.update({ where: { id: ids.id }, data: { status: 'OPEN' } }); await statusAudit(tx, actor, ids.id, 'ASSIGNED', 'OPEN', 'Last active assignment ended'); }
   await audit(tx, actor, 'RECRUITER_UNASSIGNED', 'REQUIREMENT', ids.id); return row;
 }));
-action('POST', '/submissions', 'Submissions', 'Create a draft using a candidate-owned resume version', internal, z.object({ requirementId: id, candidateId: id, resumeId: id, recruiterId: id.optional() }).strict(), async ({ db, actor }, input) => db.$transaction(async tx => {
+const draftInput = z.object({ requirementId: id, candidateId: id, resumeId: id, recruiterId: id.optional() }).strict();
+async function createSubmissionDraft(tx: Prisma.TransactionClient, actor: Actor, input: z.infer<typeof draftInput>) {
   const requirementId = parseId(input.requirementId), candidateId = parseId(input.candidateId), resumeId = parseId(input.resumeId);
   await tx.$queryRaw`SELECT id FROM requirements WHERE id = ${requirementId} FOR UPDATE`;
   const requirement = await requirementFor(tx, actor, requirementId);
   if (['CLOSED', 'ON_HOLD'].includes(requirement.status)) throw new ConfigError('REQUIREMENT_NOT_ACTIVE', 409);
-  if (!await tx.candidate.findFirst({ where: { AND: [{ id: candidateId, status: { notIn: ['BLACKLISTED', 'DO_NOT_CONTACT'] } }, candidateScope(actor)] } })) throw new ConfigError('CANDIDATE_NOT_AVAILABLE', 422);
+  if (!await tx.candidate.findFirst({ where: { AND: [{ id: candidateId, status: { notIn: ['BLACKLISTED', 'DO_NOT_CONTACT', 'INACTIVE', 'PLACED'] } }, candidateReadScope(actor)] } })) throw new ConfigError('CANDIDATE_NOT_AVAILABLE', 422);
   if (!await tx.candidateResume.findFirst({ where: { id: resumeId, candidateId } })) throw new ConfigError('RESUME_CANDIDATE_MISMATCH', 422);
   const recruiterId = input.recruiterId && isManager(actor) ? parseId(input.recruiterId) : actor.id;
   const assignment = await tx.requirementAssignment.findFirst({ where: { requirementId, userId: recruiterId, status: 'ACTIVE' } });
@@ -122,7 +123,32 @@ action('POST', '/submissions', 'Submissions', 'Create a draft using a candidate-
   const row = await tx.submission.create({ data: { requirementId, candidateId, resumeId, recruiterId, assignmentId: assignment.id } });
   if(['OPEN','ASSIGNED','REOPENED'].includes(requirement.status)){await tx.requirement.update({where:{id:requirementId},data:{status:'SOURCING'}});await statusAudit(tx,actor,requirementId,requirement.status,'SOURCING','Candidate sourcing started');}
   await tx.submissionStatusHistory.create({ data: { submissionId: row.id, toStatus: 'DRAFT', changedById: actor.id } }); await audit(tx, actor, 'SUBMISSION_CREATED', 'SUBMISSION', row.id); return row;
-}), 201);
+}
+action('POST', '/submissions', 'Submissions', 'Create a draft using a candidate-owned resume version', internal, draftInput, async ({ db, actor }, input) => db.$transaction(tx => createSubmissionDraft(tx, actor, input)), 201);
+
+action('POST', '/submissions/bulk', 'Submissions', 'Create multiple candidate drafts for one requirement atomically', internal,
+  z.object({ requirementId: id, sendToLead: z.boolean().default(false), notes: z.string().trim().max(5000).default(''), candidates: z.array(z.object({ candidateId: id, resumeId: id }).strict()).min(1).max(50).refine(rows => new Set(rows.map(r => r.candidateId)).size === rows.length, 'Choose each candidate only once') }).strict().refine(input => !input.sendToLead || input.notes.length > 0, 'Add notes before sending profiles to your lead'),
+  async ({ db, actor }, input) => db.$transaction(async tx => {
+    const requirementId = parseId(input.requirementId);
+    await tx.$queryRaw`SELECT id FROM requirements WHERE id = ${requirementId} FOR UPDATE`;
+    const requirement = await requirementFor(tx, actor, requirementId);
+    if (['CLOSED', 'ON_HOLD'].includes(requirement.status)) throw new ConfigError('REQUIREMENT_NOT_ACTIVE', 409);
+    if (!await tx.requirementAssignment.findFirst({ where: { requirementId, userId: actor.id, status: 'ACTIVE' } })) throw new ConfigError('ACTIVE_ASSIGNMENT_REQUIRED', 409);
+    const created = [], skippedCandidateIds = [];
+    for (const candidate of input.candidates) {
+      const existing = await tx.submission.findUnique({ where: { uq_submission_requirement_candidate: { requirementId, candidateId: parseId(candidate.candidateId) } }, select: { id: true } });
+      if (existing) { skippedCandidateIds.push(candidate.candidateId); continue; }
+      const draft = await createSubmissionDraft(tx, actor, { requirementId: input.requirementId, ...candidate });
+      if (input.sendToLead) {
+        await tx.submission.update({ where: { id: draft.id }, data: { status: 'SUBMITTED_TO_LEAD' } });
+        await tx.submissionStatusHistory.create({ data: { submissionId: draft.id, fromStatus: 'DRAFT', toStatus: 'SUBMITTED_TO_LEAD', changedById: actor.id, notes: input.notes } });
+        await audit(tx, actor, 'SUBMISSION_STATUS_CHANGED', 'SUBMISSION', draft.id, { fromStatus: 'DRAFT', toStatus: 'SUBMITTED_TO_LEAD' });
+      }
+      created.push({ id: draft.id });
+    }
+    return { createdCount: created.length, skippedCandidateIds, submissions: created, status: input.sendToLead ? 'SUBMITTED_TO_LEAD' : 'DRAFT' };
+  }, { timeout: 30000 }), 201);
+
 action('POST', '/submissions/{id}/status', 'Submissions', 'Submit, review, or deliver a candidate profile', internal, z.object({ expectedStatus: text(50), status: z.enum(['SUBMITTED_TO_LEAD', 'APPROVED', 'LEAD_REJECTED', 'SUBMITTED_TO_CLIENT', 'CLIENT_REJECTED', 'CLOSED_NOT_PLACED']), reason: text(5000) }).strict(), async ({ db, actor, ids }, input) => db.$transaction(async tx => {
   await tx.$queryRaw`SELECT id FROM submissions WHERE id = ${ids.id} FOR UPDATE`;
   const row = await submissionFor(tx, actor, ids.id);
