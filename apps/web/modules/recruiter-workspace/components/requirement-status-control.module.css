@@ -1,3 +1,23 @@
-.control{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:120px}.select{cursor:pointer;min-height:36px;max-width:160px;padding:6px 26px 6px 10px!important;font:inherit;font-size:var(--text-ui)!important;text-align:left}.select:disabled{opacity:1!important;cursor:default}.select option{color:#17243b;background:#fff}.message{font-size:var(--text-ui);color:#176449}.error{font-size:var(--text-ui);color:#ad2942;white-space:normal;max-width:230px;line-height:1.6}
-
-.select{appearance:auto;-webkit-appearance:menulist;display:block;pointer-events:auto}.access{font-size:var(--text-ui);color:var(--text-secondary);line-height:1.5;max-width:170px}.select option:disabled{color:#64748b}
+/* Requirement Status Pill Control — matched to compare frontend]/frontend RequirementsTable */
+.control { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; min-width: 124px; }
+.select {
+  appearance: auto;
+  -webkit-appearance: menulist;
+  display: block;
+  pointer-events: auto;
+  cursor: pointer;
+  min-height: 34px;
+  max-width: 165px;
+  padding: 5px 10px !important;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 11.5px !important;
+  font-weight: 700;
+  text-align: left;
+}
+.select:disabled { opacity: 1 !important; cursor: default; }
+.select option { color: #111827; background: #FFFFFF; font-weight: 600; }
+.select option:disabled { color: #94A3B8; }
+.message { font-size: 11.5px; font-weight: 700; color: #059669; }
+.error { font-size: 11.5px; font-weight: 600; color: #BE123C; white-space: normal; max-width: 220px; line-height: 1.5; }
+.access { font-size: 11px; color: #6B7280; line-height: 1.45; max-width: 170px; }
