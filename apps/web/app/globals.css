@@ -1,33 +1,228 @@
 @import "tailwindcss";
 
+@theme {
+  --color-background: #F5F7FA;
+  --color-foreground: #111827;
+  --color-primary: #1B4FD8;
+  --color-primary-foreground: #FFFFFF;
+  --color-border: #E4E8EF;
+  --font-sans: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #17243b;
+  /* Base v2 brand tokens (compare frontend]/frontend/src/theme/index.ts) */
+  --background: #F5F7FA;
+  --foreground: #111827;
+  --surface: #FFFFFF;
+  --border: #E4E8EF;
+  --border-light: #F0F2F5;
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  --text-muted: #9CA3AF;
+
+  --brand-primary: #1B4FD8;
+  --brand-primary-hover: #1640B8;
+  --brand-primary-light: #EBF1FF;
+  --brand-primary-muted: #93B4F5;
+
+  --brand-success: #059669;
+  --brand-success-light: #ECFDF5;
+  --brand-warning: #D97706;
+  --brand-warning-light: #FFFBEB;
+  --brand-danger: #DC2626;
+  --brand-danger-light: #FEF2F2;
+
+  /* In-app accent & dark sidebar tokens */
+  --app-accent: #6B3BF6;
+  --app-accent-hover: #5833E0;
+  --app-accent-light: #F4EFFE;
+  --app-indigo: #5B51D8;
+  --app-pagination-active: #5B4DFB;
+  --app-action-blue: #2563EB;
+  --app-action-blue-hover: #1D4ED8;
+  --app-sidebar-gradient: linear-gradient(180deg, #0A1424 0%, #0B172A 50%, #0D1B30 100%);
+  --app-nav-active-gradient: linear-gradient(90deg, #6B3BF6 0%, #5833E0 100%);
+
+  /* Auth & landing dark hero tokens */
+  --auth-panel-bg: #0B1021;
+  --auth-panel-gradient: linear-gradient(145deg, #0B1021 0%, #0F172A 50%, #131D38 100%);
+  --auth-panel-border: #1E293B;
+  --auth-bg-page: #F8FAFC;
+  --auth-card-border: #E2E8F0;
+  --auth-input-border: #CBD5E1;
+
+  /* Pastel KPI card tokens */
+  --kpi-purple-bg: #F4EFFE;
+  --kpi-purple-border: #E9D8FD;
+  --kpi-purple-icon: #8B5CF6;
+  --kpi-purple-text: #4C1D95;
+
+  --kpi-mint-bg: #E6F8F0;
+  --kpi-mint-border: #A7F3D0;
+  --kpi-mint-icon: #00BA7C;
+  --kpi-mint-text: #047857;
+
+  --kpi-rose-bg: #FDE8EC;
+  --kpi-rose-border: #FECDD3;
+  --kpi-rose-icon: #FF3B68;
+  --kpi-rose-text: #BE123C;
+
+  --kpi-blue-bg: #EBF3FF;
+  --kpi-blue-border: #BFDBFE;
+  --kpi-blue-icon: #2F80ED;
+  --kpi-blue-text: #1D4ED8;
+
+  --kpi-amber-bg: #FFF8E7;
+  --kpi-amber-border: #FDE68A;
+  --kpi-amber-icon: #F2994A;
+  --kpi-amber-text: #B45309;
+
+  --kpi-indigo-bg: #EEF2FF;
+  --kpi-indigo-border: #C7D2FE;
+  --kpi-indigo-icon: #5B51D8;
+  --kpi-indigo-text: #4338CA;
+
+  /* Role accent tokens */
+  --role-superadmin: #5B21B6;
+  --role-admin: #1B4FD8;
+  --role-lead: #0E7490;
+  --role-recruiter: #047857;
+  --role-devteam: #7C3AED;
+  --role-client: #D97706;
+
+  /* Compatibility aliases for existing v3 CSS modules */
+  --font-geist-sans: var(--font-inter);
   --text-body: 1rem;
   --text-ui: 0.875rem;
   --text-caption: 0.75rem;
-  --text-secondary: #46546b;
+
   color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-
+html,
 body {
-  background: var(--background);
+  font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
   font-size: var(--text-body);
   line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
+button,
 input,
+optgroup,
 select,
 textarea {
   font-family: inherit;
+}
+
+/* Status badges */
+.badge-success {
+  background: var(--brand-success-light);
+  color: var(--brand-success);
+}
+
+.badge-warning {
+  background: var(--brand-warning-light);
+  color: var(--brand-warning);
+}
+
+.badge-danger {
+  background: var(--brand-danger-light);
+  color: var(--brand-danger);
+}
+
+/* Full-width app content */
+.app-main-content {
+  width: 100%;
+  max-width: none;
+}
+
+/* Dark sidebar scrollbar */
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* Global thin scrollbars — WebKit + Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #D1D5DB transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #D1D5DB transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Disable native browser password reveal eye icons (Edge/IE/Chrome) */
+input::-ms-reveal,
+input::-ms-clear {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
 }

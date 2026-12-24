@@ -11,9 +11,9 @@ const date = (s: string | null) => s ? new Intl.DateTimeFormat('en-IN', { day: '
 export function duration(minutes: number | null) { if (minutes === null) return 'Not recorded'; if (minutes < 60) return `${minutes}m`; if (minutes < 1440) return `${Math.floor(minutes / 60)}h ${minutes % 60}m`; return `${Math.floor(minutes / 1440)}d ${Math.floor(minutes % 1440 / 60)}h`; }
 const tabs = [{ id: 'submissions', label: 'Total submissions', icon: Send }, { id: 'interviews', label: 'Interview tracking', icon: CalendarDays }, { id: 'analytics', label: 'Reports & analytics', icon: BarChart3 }] as const;
 const statuses = ['DRAFT', 'SUBMITTED_TO_LEAD', 'APPROVED', 'LEAD_REJECTED', 'SUBMITTED_TO_CLIENT', 'CLIENT_REJECTED', 'INTERVIEW_L1', 'INTERVIEW_L2', 'INTERVIEW_FINAL', 'SELECTED', 'JOINED', 'CLOSED_NOT_PLACED', 'LEGACY_SUBMITTED', 'LEGACY_REJECTED', 'LEGACY_OFFERED'];
-type Props = { revision: number; initialFilter: string; onNew: () => void; onSend: (row: RecruiterRow) => void; onProfile: (id: string, name: string) => void };
-export function RecruiterReports({ revision, initialFilter, onNew, onSend, onProfile }: Props) {
-  const [query, setQuery] = useState({ tab: 'submissions', search: '', clientId: '', requirementId: '', recruiterId: '', from: '', to: '', status: initialFilter === 'review' ? 'SUBMITTED_TO_LEAD' : initialFilter === 'drafts' ? 'DRAFT' : 'all', round: 'all', page: 1, limit: 20 });
+type Props = { revision: number; initialFilter: string; initialTab?: 'submissions' | 'interviews' | 'analytics'; onNew: () => void; onSend: (row: RecruiterRow) => void; onProfile: (id: string, name: string) => void };
+export function RecruiterReports({ revision, initialFilter, initialTab = 'submissions', onNew, onSend, onProfile }: Props) {
+  const [query, setQuery] = useState({ tab: initialTab, search: '', clientId: '', requirementId: '', recruiterId: '', from: '', to: '', status: initialFilter === 'review' ? 'SUBMITTED_TO_LEAD' : initialFilter === 'drafts' ? 'DRAFT' : 'all', round: 'all', page: 1, limit: 20 });
   const [data, setData] = useState<ReportData | null>(null);
   const [error, setError] = useState(''); const [exporting, setExporting] = useState(false);
   const [refresh, setRefresh] = useState(0); const [loaded, setLoaded] = useState('');

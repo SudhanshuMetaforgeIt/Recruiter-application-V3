@@ -1,19 +1,23 @@
-"use client";
+'use client';
 
-import Image from "next/image";
-import Link from "next/link";
-import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
-import { gsap } from "gsap";
-import { ArrowLeft, ArrowRight, ArrowUpRight, BriefcaseBusiness, Check, Eye, EyeOff, Fingerprint, LockKeyhole, Mail, Network, ShieldCheck, Sparkles, Users, X } from "lucide-react";
-import styles from "./sign-in-page.module.css";
-import { authRequest } from "./api";
+import Link from 'next/link';
+import { useRef, useState, useSyncExternalStore, type FormEvent } from 'react';
+import { ArrowRight, Eye, EyeOff, Loader2, Lock, Mail, ShieldCheck, Users, X } from 'lucide-react';
+import { authRequest } from './api';
+import { AuthCard, AuthIconTile, AuthShell } from './auth-shell';
 
 const subscribeHydration = () => () => {};
 const hydrated = () => true;
 const serverHydrated = () => false;
 
+const INPUT_BASE =
+  'w-full h-12 sm:h-13 pl-11 pr-4 text-sm font-medium text-slate-900 bg-slate-50/70 border rounded-xl placeholder:text-slate-400 outline-none transition-all';
+const INPUT_OK =
+  'border-slate-300 focus:bg-white focus:border-blue-600 focus:ring-4 focus:ring-blue-600/10';
+const INPUT_ERR =
+  'border-rose-400 bg-rose-50/50 focus:border-rose-500 focus:ring-4 focus:ring-rose-500/10';
+
 export function SignInPage() {
-  const root = useRef<HTMLDivElement>(null);
   const helpDialog = useRef<HTMLDialogElement>(null);
   const emailInput = useRef<HTMLInputElement>(null);
   const passwordInput = useRef<HTMLInputElement>(null);
@@ -21,89 +25,253 @@ export function SignInPage() {
   const ready = useSyncExternalStore(subscribeHydration, hydrated, serverHydrated);
   const [busy, setBusy] = useState(false);
   const [errors, setErrors] = useState<{ email?: string; password?: string }>({});
-  const [notice, setNotice] = useState("");
-
-  useEffect(() => {
-    const media = gsap.matchMedia();
-    media.add("(prefers-reduced-motion: no-preference)", () => {
-      const context = gsap.context(() => {
-        gsap.from("[data-enter]", { y: 20, opacity: 0, duration: .8, stagger: .08, ease: "power3.out", clearProps: "all" });
-        gsap.utils.toArray<HTMLElement>("[data-float]").forEach((element, index) => gsap.to(element, { y: index % 2 ? 7 : -7, duration: 3 + index * .4, repeat: -1, yoyo: true, ease: "sine.inOut" }));
-        gsap.to("[data-flow]", { strokeDashoffset: -100, duration: 9, repeat: -1, ease: "none" });
-      }, root);
-      return () => context.revert();
-    });
-    return () => media.revert();
-  }, []);
+  const [notice, setNotice] = useState('');
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (busy || !ready) return;
-    const email = emailInput.current?.value.trim() ?? "";
-    const password = passwordInput.current?.value ?? "";
+    const email = emailInput.current?.value.trim() ?? '';
+    const password = passwordInput.current?.value ?? '';
     const nextErrors = {
-      ...(!email ? { email: "Enter your work email." } : !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? { email: "Enter a valid email address." } : {}),
-      ...(!password ? { password: "Enter your password." } : {}),
+      ...(!email
+        ? { email: 'Enter your work email.' }
+        : !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+          ? { email: 'Enter a valid email address.' }
+          : {}),
+      ...(!password ? { password: 'Enter your password.' } : {}),
     };
     setErrors(nextErrors);
-    setNotice("");
-    if (nextErrors.email) { emailInput.current?.focus(); return; }
-    if (nextErrors.password) { passwordInput.current?.focus(); return; }
+    setNotice('');
+    if (nextErrors.email) {
+      emailInput.current?.focus();
+      return;
+    }
+    if (nextErrors.password) {
+      passwordInput.current?.focus();
+      return;
+    }
     setBusy(true);
     try {
-      const result = await authRequest("login", { email, password });
-      window.location.replace(result.redirectTo ?? "/workspace");
+      const result = await authRequest('login', { email, password });
+      window.location.replace(result.redirectTo ?? '/workspace');
     } catch (failure) {
-      setNotice(failure instanceof Error ? failure.message : "Sign-in could not be completed. Please try again.");
-      if (passwordInput.current) passwordInput.current.value = "";
+      setNotice(
+        failure instanceof Error
+          ? failure.message
+          : 'Sign-in could not be completed. Please try again.'
+      );
+      if (passwordInput.current) passwordInput.current.value = '';
       setShowPassword(false);
       setBusy(false);
     }
   }
 
-  function openHelp() {
-    helpDialog.current?.showModal();
-  }
-
-  return <div ref={root} className={styles.page}>
-    <a className={styles.skipLink} href="#sign-in-form">Skip to sign-in form</a>
-    <aside className={styles.story} aria-label="MetaForge recruitment intelligence">
-      <Link href="/" className={styles.brand} aria-label="MetaForge home"><Image src="/metaforge-logo.png" alt="MetaForge" width={176} height={40} priority /><span>RECRUITER INTELLIGENCE</span></Link>
-      <div className={styles.storyContent}>
-        <span className={styles.eyebrow} data-enter><Sparkles size={14} /> YOUR PEOPLE. YOUR POSSIBILITIES.</span>
-        <h1 data-enter>Great people.<br />Smarter connections.<br /><span>Welcome back.</span></h1>
-        <p data-enter>Your next great hire starts here. Bring your people, pipelines, and intelligence back into focus.</p>
-        <div className={styles.visual} aria-hidden="true" data-enter>
-          <svg viewBox="0 0 480 280" fill="none"><ellipse cx="240" cy="140" rx="174" ry="106" stroke="#d8cce9" strokeDasharray="3 7" /><ellipse cx="240" cy="140" rx="116" ry="71" stroke="#e0d6ec" /><path data-flow d="M66 86 Q240 45 240 140 T417 203 M99 214 Q120 140 240 140 T395 69" stroke="#b4a0d2" strokeDasharray="5 7" /></svg>
-          <div className={styles.engine}><Network size={39} strokeWidth={1.3} /><Image src="/metaforge-white-logo.png" alt="" width={82} height={28} /><span>CONNECTED BY INTELLIGENCE</span></div>
-          <div className={`${styles.node} ${styles.people}`} data-float><span className={styles.nodeIcon}><Users size={17} /></span><div>Your people<small>One shared workspace</small></div><Check size={13} /></div>
-          <div className={`${styles.node} ${styles.pipeline}`} data-float><span className={styles.nodeIcon}><BriefcaseBusiness size={17} /></span><div>Your pipeline<small>Every step connected</small></div><span className={styles.liveDot} /></div>
-          <div className={styles.intelligence} data-float><Sparkles size={14} /> A little less busywork. A lot more possibility.</div>
+  return (
+    <AuthShell
+      wide
+      backHref="/"
+      backLabel="Back to home"
+      eyebrow="Secure Workspace Access"
+      headline={
+        <>
+          Sign in to your
+          <br />
+          <span className="bg-gradient-to-r from-blue-400 via-indigo-300 to-purple-400 bg-clip-text text-transparent">
+            recruitment command centre.
+          </span>
+        </>
+      }
+      description="One sign-in for requirements, candidates, submissions, interviews and recruiter performance — scoped to your role the moment you land."
+      bullets={[
+        'Role-based access for Super Admin, Admin, Team Lead, Recruiter, and Dev Team',
+        'Protected opaque session cookies scoped to your organization',
+        'Every action captured in the platform audit trail',
+      ]}
+    >
+      <AuthCard>
+        <div className="flex items-center justify-between mb-5">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-blue-50 text-blue-700 text-[11px] font-bold font-mono tracking-wide border border-blue-200/70">
+            <ShieldCheck className="w-3.5 h-3.5" />
+            MRAP Console
+          </div>
+          <span className="text-[11px] font-mono text-slate-400">Password Auth</span>
         </div>
-        <div className={styles.storyFootnote}><ShieldCheck size={17} /><span>Human centered. Enterprise governed.</span></div>
-      </div>
-      <div className={styles.storyBottom}><span>RECRUITMENT, WITH PURPOSE.</span><span>MRAP / V3</span></div>
-    </aside>
 
-    <main className={styles.main}>
-      <div className={styles.topBar}><Link href="/"><ArrowLeft size={14} /> Back to the platform</Link><span>WORKSPACE ACCESS</span></div>
-      <div className={styles.formWrap}>
-        <div className={styles.formHeading} data-enter><span className={styles.welcomeIcon}><Fingerprint size={27} strokeWidth={1.4} /></span><span className={styles.eyebrow}>YOUR WORKSPACE IS WAITING</span><h2>Good to see you again.</h2><p>Sign in to your MetaForge workspace.</p></div>
-        <form id="sign-in-form" onSubmit={submit} noValidate className={styles.form} data-enter>
-          <div className={styles.field}><label htmlFor="email">Work email</label><div className={`${styles.inputWrap} ${errors.email ? styles.invalid : ""}`}><Mail size={17} /><input ref={emailInput} id="email" type="email" autoComplete="username" autoCapitalize="none" spellCheck={false} placeholder="you@company.com" required maxLength={254} aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "email-error" : undefined} onInput={() => { setErrors(previous => ({ ...previous, email: undefined })); setNotice(""); }} /></div>{errors.email && <p id="email-error" className={styles.error}>{errors.email}</p>}</div>
-          <div className={styles.field}><div className={styles.labelRow}><label htmlFor="password">Password</label><Link href="/forgot-password">Forgot password?</Link></div><div className={`${styles.inputWrap} ${errors.password ? styles.invalid : ""}`}><LockKeyhole size={17} /><input ref={passwordInput} id="password" type={showPassword ? "text" : "password"} autoComplete="current-password" placeholder="Enter your password" required aria-invalid={Boolean(errors.password)} aria-describedby={errors.password ? "password-error" : undefined} onInput={() => { setErrors(previous => ({ ...previous, password: undefined })); setNotice(""); }} /><button className={styles.eyeButton} type="button" aria-label={showPassword ? "Hide password" : "Show password"} aria-pressed={showPassword} onClick={() => setShowPassword(!showPassword)}>{showPassword ? <EyeOff size={18} /> : <Eye size={18} />}</button></div>{errors.password && <p id="password-error" className={styles.error}>{errors.password}</p>}</div>
-          <div className={styles.sessionNote}><ShieldCheck size={14} /> Access is managed by your organization.</div>
-          <button type="submit" disabled={!ready || busy} className={styles.submit}>{busy ? "Signing in…" : "Sign in to your workspace"} <ArrowRight size={17} /></button>
-          <div role="status" aria-live="polite">{notice && <p className={styles.notice}>{notice}</p>}</div>
+        <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight mb-1.5">
+          Sign In
+        </h2>
+        <p className="text-xs sm:text-sm text-slate-500 mb-6 leading-relaxed">
+          Enter your work email and password. Access is granted based on your assigned role.
+        </p>
+
+        <form id="sign-in-form" onSubmit={submit} noValidate className="space-y-4">
+          <div className="space-y-1.5">
+            <label
+              htmlFor="email"
+              className="block text-xs font-mono font-bold uppercase tracking-wider text-slate-700"
+            >
+              Work Email Address
+            </label>
+            <div className="relative">
+              <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                ref={emailInput}
+                id="email"
+                type="email"
+                autoComplete="username"
+                autoCapitalize="none"
+                spellCheck={false}
+                placeholder="you@company.com"
+                required
+                maxLength={254}
+                disabled={busy}
+                aria-invalid={Boolean(errors.email)}
+                aria-describedby={errors.email ? 'email-error' : undefined}
+                onInput={() => {
+                  setErrors(prev => ({ ...prev, email: undefined }));
+                  setNotice('');
+                }}
+                className={`${INPUT_BASE} ${errors.email ? INPUT_ERR : INPUT_OK}`}
+              />
+            </div>
+            {errors.email && (
+              <p id="email-error" className="text-xs font-mono text-rose-500">
+                {errors.email}
+              </p>
+            )}
+          </div>
+
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between gap-2">
+              <label
+                htmlFor="password"
+                className="block text-xs font-mono font-bold uppercase tracking-wider text-slate-700"
+              >
+                Account Password
+              </label>
+              <Link
+                href="/forgot-password"
+                className="text-xs text-blue-600 font-semibold hover:underline"
+              >
+                Forgot password?
+              </Link>
+            </div>
+            <div className="relative">
+              <Lock className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                ref={passwordInput}
+                id="password"
+                type={showPassword ? 'text' : 'password'}
+                autoComplete="current-password"
+                placeholder="Enter your password"
+                required
+                disabled={busy}
+                aria-invalid={Boolean(errors.password)}
+                aria-describedby={errors.password ? 'password-error' : undefined}
+                onInput={() => {
+                  setErrors(prev => ({ ...prev, password: undefined }));
+                  setNotice('');
+                }}
+                className={`${INPUT_BASE} pr-12 ${errors.password ? INPUT_ERR : INPUT_OK}`}
+              />
+              <button
+                type="button"
+                aria-label={showPassword ? 'Hide password' : 'Show password'}
+                aria-pressed={showPassword}
+                onClick={() => setShowPassword(v => !v)}
+                className="absolute right-3 top-1/2 -translate-y-1/2 p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
+              >
+                {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+              </button>
+            </div>
+            {errors.password && (
+              <p id="password-error" className="text-xs font-mono text-rose-500">
+                {errors.password}
+              </p>
+            )}
+          </div>
+
+          <div role="status" aria-live="polite">
+            {notice && (
+              <div className="p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-medium flex items-start gap-2.5">
+                <span className="w-2 h-2 rounded-full bg-rose-500 mt-1 shrink-0" />
+                <span>{notice}</span>
+              </div>
+            )}
+          </div>
+
+          <div className="flex items-center gap-2 text-[11px] font-mono text-slate-500 pt-0.5">
+            <ShieldCheck className="w-3.5 h-3.5 text-blue-600 shrink-0" />
+            <span>Access is managed by your organization.</span>
+          </div>
+
+          <button
+            type="submit"
+            disabled={!ready || busy}
+            className="w-full h-12 sm:h-13 bg-blue-600 hover:bg-blue-700 disabled:opacity-60 disabled:cursor-wait active:scale-[0.99] text-white text-sm font-semibold rounded-xl shadow-lg shadow-blue-600/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
+          >
+            {busy ? (
+              <>
+                <Loader2 className="w-4 h-4 animate-spin" />
+                <span>Authenticating &amp; loading workspace…</span>
+              </>
+            ) : (
+              <>
+                <span>Sign In</span>
+                <ArrowRight className="w-4 h-4" />
+              </>
+            )}
+          </button>
         </form>
-        <div className={styles.accessPrompt} data-enter><span>New to your team’s workspace?</span><button onClick={() => openHelp()}>Request access <ArrowUpRight size={14} /></button></div>
-        <div className={styles.previewNote}><span /> YOUR WORKSPACE. PROTECTED.<p>Sign in with your organization’s account.</p></div>
-      </div>
-      <footer className={styles.footer}><span>© 2026 MetaForge</span><span><ShieldCheck size={13} /> Recruiter Intelligence Platform</span></footer>
-    </main>
 
-    <dialog ref={helpDialog} className={styles.dialog} aria-labelledby="help-title" onClick={event => { if (event.target === event.currentTarget) helpDialog.current?.close(); }}><div className={styles.dialogInner}><button className={styles.closeDialog} aria-label="Close dialog" onClick={() => helpDialog.current?.close()}><X size={20} /></button><span className={styles.welcomeIcon}><Users /></span><h2 id="help-title">Your team is the starting point.</h2><p>Ask your team lead or administrator to provision your account and assign your workspace role.</p><button className={styles.submit} onClick={() => helpDialog.current?.close()}>Back to sign in <ArrowRight size={16} /></button></div></dialog>
-  </div>;
+        <div className="mt-6 pt-4 border-t border-slate-200/80">
+          <p className="text-center text-xs text-slate-500">
+            Don&apos;t have workspace access?{' '}
+            <button
+              type="button"
+              onClick={() => helpDialog.current?.showModal()}
+              className="text-blue-600 font-semibold hover:underline cursor-pointer"
+            >
+              Request an account →
+            </button>
+          </p>
+        </div>
+      </AuthCard>
+
+      <dialog
+        ref={helpDialog}
+        aria-labelledby="help-title"
+        onClick={event => {
+          if (event.target === event.currentTarget) helpDialog.current?.close();
+        }}
+        className="m-auto p-0 bg-transparent backdrop:bg-slate-900/60 backdrop:backdrop-blur-xs max-w-md w-[calc(100%-2rem)]"
+      >
+        <div className="relative bg-white border border-slate-200/90 rounded-3xl p-7 sm:p-8 shadow-2xl">
+          <button
+            type="button"
+            aria-label="Close dialog"
+            onClick={() => helpDialog.current?.close()}
+            className="absolute right-4 top-4 p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
+          >
+            <X className="w-4 h-4" />
+          </button>
+          <AuthIconTile icon={Users} tone="blue" />
+          <h2 id="help-title" className="text-xl font-bold text-slate-900 tracking-tight mb-2">
+            Your team is the starting point.
+          </h2>
+          <p className="text-sm text-slate-500 leading-relaxed mb-6">
+            Ask your team lead or organization administrator to provision your account and assign your workspace role.
+          </p>
+          <button
+            type="button"
+            onClick={() => helpDialog.current?.close()}
+            className="w-full h-11 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold rounded-xl shadow-md shadow-blue-600/20 flex items-center justify-center gap-2 transition-colors cursor-pointer"
+          >
+            <span>Back to Sign In</span>
+            <ArrowRight className="w-4 h-4" />
+          </button>
+        </div>
+      </dialog>
+    </AuthShell>
+  );
 }
-
-
