@@ -9,6 +9,23 @@
 .email { font-size: 12.5px; color: #475569; overflow-wrap: anywhere; }
 .mine { display: inline-block; color: #047857; background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 9999px; font-size: 10.5px; font-weight: 700; padding: 1px 8px; margin-top: 5px; }
 .assignee { display: inline-block; font-size: 12px; font-weight: 700; color: #6B3BF6; background: #F4EFFE; border: 1px solid #E9D8FD; border-radius: 9999px; padding: 2px 9px; margin: 2px 4px 2px 0; }
+.headActions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.idRow { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.newBadge { display: inline-flex; align-items: center; padding: 2px 6px; border-radius: 5px; background: #00A86B; color: #FFFFFF; font-size: 9.5px; font-weight: 800; letter-spacing: 0.4px; line-height: 1; }
+.assigneeWrap { display: flex; flex-direction: column; gap: 6px; }
+.assigneeTile { display: inline-flex; align-items: center; gap: 8px; }
+.assigneeAvatar, .assigneeAvatarEmpty { font-style: normal; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px; font-size: 10.5px; font-weight: 800; flex-shrink: 0; }
+.assigneeAvatar { background: #F4EFFE; color: #6B3BF6; border: 1px solid #E9D8FD; }
+.assigneeAvatarEmpty { background: #F1F5F9; color: #64748B; border: 1px solid #E2E8F0; }
+.assigneeTile > span { display: flex; flex-direction: column; line-height: 1.25; }
+.assigneeTile strong { font-size: 12px; font-weight: 700; color: #111827; }
+.assigneeTile small { font-size: 10px; color: #94A3B8; font-weight: 500; }
+.unassignedText { color: #64748B !important; font-style: italic; font-weight: 600 !important; }
+.arrivedCell { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
+.arrivedCell > span { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; color: #1E293B; }
+.arrivedCell > span svg { color: #6B3BF6; flex-shrink: 0; }
+.openPill { font-style: normal; display: inline-flex; align-items: center; gap: 4px; font-size: 10px; font-weight: 800; color: #5B51D8; background: #EEF2FF; border: 1px solid #C7D2FE; padding: 2px 7px; border-radius: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.openPill b { color: #64748B; font-family: inherit; font-weight: 700; }
 .clear { border: 1px solid #FECDD3; background: #FEF2F2; color: #BE123C; border-radius: 10px; padding: 6px 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
 .clear:hover { background: #FEE2E2; }
 

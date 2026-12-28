@@ -123,6 +123,30 @@ def current_employment(lines):
     return None, None
 
 
+def headline_role(lines, text, current_designation=None):
+    # 1. Look near the top of the resume (first 12 non-empty lines) for a clean role headline
+    heading_values = {v.casefold() for v in HEADINGS.values()}
+    for line in lines[:12]:
+        if line.casefold() in heading_values or '@' in line or 'linkedin' in line.lower():
+            continue
+        # Strip trailing "— 4 years' experience", "| 5 yrs", etc.
+        cleaned = re.split(r'\s*(?:[|•]|(?:\s[-–—]\s))\s*(?:over\s+)?\d', line, maxsplit=1)[0].strip(' -–—|,.:')
+        cleaned = re.sub(r'\s+with\s+\d.*$', '', cleaned, flags=re.I).strip(' -–—|,.:')
+        cleaned = re.sub(r'^(?:(?:a|an|the|results[- ]driven|experienced|dedicated|skilled|passionate|dynamic|detail[- ]oriented|seasoned|highly|motivated|accomplished|certified|proactive)\s+)+', '', cleaned, flags=re.I).strip()
+        if cleaned and ROLE.search(cleaned) and 1 <= len(cleaned.split()) <= 8 and not re.search(r'\d{4}', cleaned):
+            return cleaned[:200]
+    # 2. Opening phrase of summary ("Results-driven QA Automation Engineer with 4 years...")
+    summary_match = re.search(r'(?i)\b(?:summary|profile\s+summary)\s*\n([^\n]+)', text)
+    if summary_match:
+        first_line = summary_match[1]
+        m = re.search(r'(?i)\b([A-Za-z][A-Za-z0-9+.#/& -]{2,70}?\b(?:engineer|developer|consultant|manager|analyst|architect|specialist|designer|lead|administrator|scientist|technician))\b(?:\s+with\b|\s*[-–—|,.])', first_line)
+        if m:
+            role_txt = re.sub(r'^(?:(?:a|an|the|results[- ]driven|experienced|dedicated|skilled|passionate|dynamic|detail[- ]oriented|seasoned|highly|motivated|accomplished|certified|proactive)\s+)+', '', m[1].strip(), flags=re.I)
+            if role_txt and len(role_txt.split()) <= 8:
+                return role_txt[:200]
+    return current_designation
+
+
 def qualification(lines):
     ranks = [
         (5, r'(?:Ph\.?\s*D\.?|Doctor(?:ate)?)'),
@@ -209,6 +233,7 @@ def extract_local(text):
     company, role = current_employment(lines)
     data['currentCompany'] = labelled(text, [r'current\s+(?:company|employer|organization)'], 200) or company
     data['currentDesignation'] = labelled(text, [r'current\s+(?:designation|role|job\s+title)'], 200) or role
+    data['headlineRole'] = headline_role(lines, text, data['currentDesignation'])
     data['highestQualification'] = labelled(text, [r'highest\s+(?:qualification|education)'], 255) or qualification(lines)
     data['skills'], data['technologies'] = skills_and_tools(text, lines)
     for field, labels, limit in [

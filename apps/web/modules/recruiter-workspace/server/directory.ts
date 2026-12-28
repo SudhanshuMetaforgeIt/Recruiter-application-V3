@@ -18,9 +18,138 @@ export async function getRequirementDirectory(db: PrismaClient, actor: Actor, qu
  return { query, rows: records.map(r => row(r, actor)), total, pages: Math.ceil(total/query.limit), clients: clients.map(c=>({id:String(c.id),name:c.name,status:c.status})), canCreate: actor.roles.some(role=>['ADMIN','SUPER_ADMIN','LEAD','TEAM_LEAD','RECRUITER'].includes(role)) };
 }
 export async function getDirectoryRequirement(db: PrismaClient, actor: Actor, rawId: string) {
- allow(actor, roles); const r = await db.requirement.findFirst({ where: { AND: [base,{ id:parseId(rawId) }] }, select: { ...select, jobDescriptionRaw:true, statusHistory: { orderBy: [{changedAt:'desc'},{id:'desc'}], take:100, select: { id:true,fromStatus:true,toStatus:true,reason:true,changedAt:true,changedById:true,changedBy:{select:{firstName:true,lastName:true,email:true}} } }, department:true, qualification:true, targetClosureDate:true, lead: {select:{firstName:true,lastName:true}}, createdBy:{select:{firstName:true,lastName:true}} } });
- if(!r) throw new ConfigError('REQUIREMENT_NOT_FOUND',404);
- return { ...row(r,actor), history:r.statusHistory.map(h=>({id:String(h.id),from:h.fromStatus,to:h.toStatus,reason:h.reason,date:h.changedAt.toISOString(),actorId:String(h.changedById),actor:`${h.changedBy.firstName} ${h.changedBy.lastName}`,email:h.changedBy.email})), canAssignSelf:actor.roles.includes('RECRUITER')&&!r.assignments.some(a=>a.userId===actor.id)&&!['CLOSED','ON_HOLD'].includes(r.status),description:r.jobDescriptionRaw,department:r.department,qualification:r.qualification,target:r.targetClosureDate?.toISOString()??null,lead:r.lead?`${r.lead.firstName} ${r.lead.lastName}`:null,owner:`${r.createdBy.firstName} ${r.createdBy.lastName}` };
+ allow(actor, roles);
+ const requirementId = parseId(rawId);
+ const r = await db.requirement.findFirst({
+  where: { AND: [base, { id: requirementId }] },
+  select: {
+   ...select,
+   jobDescriptionRaw: true,
+   minExperienceYears: true,
+   maxExperienceYears: true,
+   department: true,
+   qualification: true,
+   targetClosureDate: true,
+   skills: { select: { classification: true, skill: { select: { name: true } } } },
+   statusHistory: { orderBy: [{ changedAt: 'desc' }, { id: 'desc' }], take: 100, select: { id: true, fromStatus: true, toStatus: true, reason: true, changedAt: true, changedById: true, changedBy: { select: { firstName: true, lastName: true, email: true } } } },
+   lead: { select: { firstName: true, lastName: true } },
+   createdBy: { select: { firstName: true, lastName: true } },
+  },
+ });
+ if (!r) throw new ConfigError('REQUIREMENT_NOT_FOUND', 404);
+ const subScope: Prisma.SubmissionWhereInput = { requirementId, deletedAt: null, candidate: { deletedAt: null } };
+ const [groups, seenHist, subRows, roundRows, offerRows] = await Promise.all([
+  db.submission.groupBy({ by: ['status'], where: subScope, _count: { _all: true } }),
+  db.submissionStatusHistory.findMany({ where: { submission: subScope }, distinct: ['toStatus'], select: { toStatus: true } }),
+  db.submission.findMany({
+   where: subScope,
+   take: 50,
+   orderBy: [{ createdAt: 'desc' }, { id: 'desc' }],
+   select: {
+    id: true, status: true, historicalReadOnly: true, legacyStage: true, createdAt: true, leadReviewNotes: true, clientRejectionReason: true,
+    candidate: { select: { candidateCode: true, firstName: true, lastName: true, totalExperienceYears: true, currentCompany: true, noticePeriodDays: true } },
+    recruiter: { select: { firstName: true, lastName: true } },
+    interviews: { where: { deletedAt: null }, orderBy: { roundNumber: 'desc' }, select: { roundType: true, status: true } },
+   },
+  }),
+  db.interviewRound.findMany({
+   where: { deletedAt: null, submission: subScope },
+   take: 50,
+   orderBy: [{ scheduledAt: 'desc' }, { id: 'desc' }],
+   select: {
+    id: true, legacySourceId: true, roundType: true, roundNumber: true, status: true, scheduledAt: true, durationMinutes: true, meetingLink: true,
+    feedback: { where: { isCurrent: true }, take: 1, orderBy: { recordedAt: 'desc' }, select: { outcome: true, notes: true } },
+    submission: { select: { candidate: { select: { firstName: true, lastName: true } } } },
+   },
+  }),
+  db.offer.findMany({
+   where: { deletedAt: null, isCurrent: true, submission: subScope },
+   take: 50,
+   orderBy: [{ offerDate: 'desc' }, { id: 'desc' }],
+   select: {
+    id: true, offerCode: true, status: true, offeredDesignation: true, offerDate: true, joiningDate: true, actualJoiningDate: true,
+    submission: { select: { candidate: { select: { firstName: true, lastName: true } } } },
+   },
+  }),
+ ]);
+ const countBy = (states: string[]) => groups.filter(g => states.includes(g.status)).reduce((sum, g) => sum + g._count._all, 0);
+ const totalCandidates = groups.reduce((sum, g) => sum + g._count._all, 0);
+ const seen = new Set([...groups.map(g => String(g.status)), ...seenHist.map(h => String(h.toStatus))]);
+ const isAssigned = r.assignments.length > 0;
+ const reachedLead = [...seen].some(s => ['LEGACY_SUBMITTED', 'LEGACY_OFFERED', 'SUBMITTED_TO_LEAD', 'LEAD_REJECTED', 'APPROVED', 'SUBMITTED_TO_CLIENT', 'CLIENT_REJECTED', 'INTERVIEW_L1', 'INTERVIEW_L2', 'INTERVIEW_FINAL', 'SELECTED', 'JOINED'].includes(s));
+ const reachedClient = [...seen].some(s => ['SUBMITTED_TO_CLIENT', 'CLIENT_REJECTED', 'INTERVIEW_L1', 'INTERVIEW_L2', 'INTERVIEW_FINAL', 'SELECTED', 'JOINED'].includes(s));
+ const milestones = [
+  { label: 'Assigned', done: isAssigned },
+  { label: 'Sourcing', done: totalCandidates > 0 },
+  { label: 'Submitted to Lead', done: reachedLead },
+  { label: 'Submitted to Client', done: reachedClient },
+  { label: 'Interview Scheduled', done: roundRows.length > 0 },
+ ];
+ const baseRow = row(r, actor);
+ const canWork = actor.roles.some(role => ['SUPER_ADMIN', 'ADMIN', 'TEAM_LEAD', 'LEAD'].includes(role)) || baseRow.assignedToMe;
+ const openDays = Math.max(0, Math.floor((Date.now() - r.createdAt.getTime()) / 86400000));
+ const fullName = (p: { firstName: string; lastName: string }) => `${p.firstName} ${p.lastName}`.trim();
+ return {
+  ...baseRow,
+  canWork,
+  canAssignSelf: actor.roles.includes('RECRUITER') && !r.assignments.some(a => a.userId === actor.id) && !['CLOSED', 'ON_HOLD'].includes(r.status),
+  description: r.jobDescriptionRaw,
+  department: r.department,
+  qualification: r.qualification,
+  minExperience: r.minExperienceYears?.toString() ?? null,
+  maxExperience: r.maxExperienceYears?.toString() ?? null,
+  target: r.targetClosureDate?.toISOString() ?? null,
+  lead: r.lead ? fullName(r.lead) : null,
+  owner: fullName(r.createdBy),
+  skills: r.skills.map(s => ({ name: s.skill.name, classification: s.classification })),
+  metrics: {
+   candidates: totalCandidates,
+   submitted: countBy(['LEGACY_SUBMITTED', 'LEGACY_OFFERED', 'SUBMITTED_TO_LEAD', 'APPROVED', 'SUBMITTED_TO_CLIENT', 'INTERVIEW_L1', 'INTERVIEW_L2', 'INTERVIEW_FINAL', 'SELECTED', 'JOINED']),
+   interviewing: roundRows.length,
+   selected: countBy(['SELECTED', 'JOINED']),
+   rejected: countBy(['LEGACY_REJECTED', 'LEAD_REJECTED', 'CLIENT_REJECTED', 'CLOSED_NOT_PLACED']),
+   offers: offerRows.length,
+   openDays,
+  },
+  milestones,
+  history: r.statusHistory.map(h => ({ id: String(h.id), from: h.fromStatus, to: h.toStatus, reason: h.reason, date: h.changedAt.toISOString(), actorId: String(h.changedById), actor: fullName(h.changedBy), email: h.changedBy.email })),
+  pipeline: subRows.map(s => ({
+   id: String(s.id),
+   code: s.candidate.candidateCode,
+   name: fullName(s.candidate),
+   experience: s.candidate.totalExperienceYears?.toString() ?? null,
+   company: s.candidate.currentCompany,
+   notice: s.candidate.noticePeriodDays,
+   recruiter: fullName(s.recruiter),
+   status: s.status,
+   legacy: s.historicalReadOnly,
+   date: s.createdAt.toISOString(),
+   note: s.clientRejectionReason || s.leadReviewNotes || null,
+   rounds: ['L1', 'L2', 'FINAL'].map(t => s.interviews.find(i => i.roundType === t)?.status ?? null),
+  })),
+  interviews: roundRows.map(i => ({
+   id: String(i.id),
+   legacy: Boolean(i.legacySourceId),
+   candidate: fullName(i.submission.candidate),
+   round: `${i.roundType} · Round ${i.roundNumber}`,
+   date: i.scheduledAt.toISOString(),
+   duration: i.durationMinutes,
+   status: i.status,
+   outcome: i.feedback[0]?.outcome ?? null,
+   notes: i.feedback[0]?.notes ?? null,
+   meetingLink: i.meetingLink,
+  })),
+  offers: offerRows.map(o => ({
+   id: String(o.id),
+   code: o.offerCode,
+   candidate: fullName(o.submission.candidate),
+   designation: o.offeredDesignation,
+   status: o.status,
+   date: o.offerDate.toISOString(),
+   joining: o.joiningDate.toISOString(),
+   joined: o.actualJoiningDate?.toISOString() ?? null,
+  })),
+ };
 }
 export type DirectoryData = Awaited<ReturnType<typeof getRequirementDirectory>>;
 export type DirectoryDetail = Awaited<ReturnType<typeof getDirectoryRequirement>>;

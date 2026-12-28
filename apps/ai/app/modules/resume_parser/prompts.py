@@ -10,7 +10,12 @@ explicit linkedin.com profile address that omits its scheme. A bare label or
 unresolvable handle is not a URL; return null rather than inventing a profile link.
 Preserve full given and family names and initials; do not invent a surname for a single name.
 Use current dated employment for current company/designation; a profile headline may
-describe a broader profession. Highest qualification means the highest completed degree.
+describe a broader profession. Also set headlineRole to the candidate's primary target
+role/title stated at the top of the resume beneath the name or in the opening sentence
+of the summary (e.g. "QA Automation Engineer — 4 years' experience" -> "QA Automation Engineer",
+"Results-driven Senior Data Engineer with 6 years..." -> "Senior Data Engineer");
+strip years of experience, pipes, dashes and adjectives. If no headline/summary role is
+stated, use currentDesignation. Highest qualification means the highest completed degree.
 Qualifications must come from academic education. Exclude certificates, training,
 institutions, graduation dates, marks and locations from highestQualification.
 Skills include domain and interpersonal skills. Technologies include software, tools,

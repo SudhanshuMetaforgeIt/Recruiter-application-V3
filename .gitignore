@@ -39,6 +39,8 @@ storage/uploads/
 /mongo data backup MRA_V2/
 /mongo data backup MRA_V2-20261123T093839Z-1-002/
 /mongo data backup MRA_V2-20261123T093839Z-1-002.zip
+/db backup/
+/compare frontend]/
 
 .auth_test_*/
 
