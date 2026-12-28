@@ -12,6 +12,7 @@ class ResumeExtraction(Extraction):
     alternatePhone: str | None = Field(default=None, max_length=50)
     skills: list[Skill] = Field(default_factory=list, max_length=200)
     technologies: list[Skill] = Field(default_factory=list, max_length=200)
+    headlineRole: str | None = Field(default=None, max_length=200)
     relevantExperienceYears: float | None = Field(default=None, ge=0, le=99)
     currentCtc: float | None = Field(default=None, ge=0, le=9999999999.99)
     expectedCtc: float | None = Field(default=None, ge=0, le=9999999999.99)

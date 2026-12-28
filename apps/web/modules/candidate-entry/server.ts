@@ -2,13 +2,22 @@ import { refreshCandidateSearchIndex } from '../recruiter-workspace/server/candi
 import { Prisma, type PrismaClient } from '@prisma/client';
 import { z } from 'zod';
 import { ConfigError } from '../system-config/server/catalog';
-import { allow, audit, code, json, parseId, type Actor } from '../api/server/common';
+import { allow, audit, json, parseId, type Actor } from '../api/server/common';
 import { download, readMultipart, validateUpload, storeUpload, removeUpload, readStoredUpload } from '../api/server/files';
 import { aiRequest } from '../api/server/integrations';
 import { candidateDraftSchema, candidateProfileSchema, validateExperience } from './schema';
+import { findDuplicateCandidate, formatDuplicateMessage, type DuplicateCandidateMatch } from './duplicate';
+import { nextCandidateCode } from './code';
+
+class DuplicateCandidateError extends Error {
+  constructor(public matches: DuplicateCandidateMatch[]) {
+    super(formatDuplicateMessage(matches));
+  }
+}
 
 export const candidateEntryPaths = [
   { method: 'POST', path: '/candidate-entry', summary: 'Create a complete candidate and optional resume in one transaction' },
+  { method: 'GET', path: '/candidate-entry/check-duplicate', summary: 'Check if a candidate already exists by email, phone, or resume SHA-256 hash' },
   { method: 'POST', path: '/candidate-entry/parse', summary: 'Extract fields from a resume for human review; does not create a candidate' },
   { method: 'GET', path: '/candidate-entry/drafts', summary: 'List your saved candidate drafts (page size 30)' },
   { method: 'POST', path: '/candidate-entry/drafts', summary: 'Save an incomplete candidate draft and optional resume' },
@@ -20,6 +29,15 @@ const metaSchema = z.object({ draftId: z.string().optional(), expectedUpdatedAt:
 export async function candidateEntry(db: PrismaClient, request: Request, actor: Actor, segments: string[]) {
   if (segments[0] !== 'candidate-entry') return null;
   allow(actor, roles);
+  if (request.method === 'GET' && segments.length === 2 && segments[1] === 'check-duplicate') {
+    const sp = new URL(request.url).searchParams;
+    const result = await findDuplicateCandidate(db, {
+      email: sp.get('email'),
+      phone: sp.get('phone'),
+      fileHash: sp.get('fileHash'),
+    });
+    return json({ data: result });
+  }
   if (request.method === 'GET' && segments[1] === 'drafts') {
     if (segments.length === 2) {
       const page = z.coerce.number().int().min(1).max(10000).parse(new URL(request.url).searchParams.get('page') ?? 1);
@@ -46,8 +64,16 @@ export async function candidateEntry(db: PrismaClient, request: Request, actor: 
   if (segments[1] === 'parse') {
     const bytes = upload?.buffer ?? (previous?.resumeStorageKey ? await readStoredUpload(previous.resumeStorageKey) : null);
     if (!bytes) throw new ConfigError('FILE_REQUIRED', 400);
+    const fileHash = upload?.fileHash ?? previous?.resumeHash ?? null;
     const document = new FormData(); document.set('file', new File([new Uint8Array(bytes)], upload?.fileName ?? previous!.resumeFileName!, { type: upload?.mimeType ?? previous!.resumeMimeType! }));
-    return json({ data: await aiRequest('resumes/parse-file', document) });
+    const parsed = await aiRequest('resumes/parse-file', document) as { data?: Record<string, unknown> } & Record<string, unknown>;
+    const extracted = parsed?.data ?? {};
+    const duplicateCheck = await findDuplicateCandidate(db, {
+      fileHash,
+      email: typeof extracted.email === 'string' ? extracted.email : null,
+      phone: typeof extracted.phone === 'string' ? extracted.phone : null,
+    });
+    return json({ data: { ...parsed, fileHash, duplicateCheck } });
   }
   let raw: unknown; try { raw = JSON.parse(String(form.get('profile'))); } catch { throw new ConfigError('INVALID_PROFILE_JSON', 400); }
   const savingDraft = segments[1] === 'drafts'; const profile = (savingDraft ? candidateDraftSchema : candidateProfileSchema).parse(raw);
@@ -70,7 +96,10 @@ export async function candidateEntry(db: PrismaClient, request: Request, actor: 
         return { id: row.id, updatedAt: row.updatedAt, resumeFileName: row.resumeFileName, savedDraft: true };
       }
       const validated = candidateProfileSchema.parse(profile);
-      const row = await tx.candidate.create({ data: { ...validated, profileDate: validated.profileDate ? new Date(validated.profileDate) : undefined, primarySkill: validated.primarySkill || validated.skillsText?.split(',')[0]?.trim().slice(0, 150), candidateCode: code('CAND'), createdById: actor.id }, select: { id: true, candidateCode: true, firstName: true, lastName: true } });
+      const dupCheck = await findDuplicateCandidate(tx, { email: validated.email, phone: validated.phone, fileHash: resume?.hash ?? null });
+      if (dupCheck.duplicate) throw new DuplicateCandidateError(dupCheck.matches);
+      const candidateCode = await nextCandidateCode(tx);
+      const row = await tx.candidate.create({ data: { ...validated, profileDate: validated.profileDate ? new Date(validated.profileDate) : undefined, primarySkill: validated.primarySkill || validated.skillsText?.split(',')[0]?.trim().slice(0, 150), candidateCode, createdById: actor.id }, select: { id: true, candidateCode: true, firstName: true, lastName: true } });
       await refreshCandidateSearchIndex(tx,row.id);
       if (resume) await tx.candidateResume.create({ data: { candidateId: row.id, version: 1, storageKey: resume.key, fileName: resume.name, mimeType: resume.mime, fileSizeBytes: resume.size, fileHash: resume.hash, uploadedById: actor.id } });
       if (draftId) await tx.candidateEntryDraft.delete({ where: { id: draftId } });
@@ -78,5 +107,11 @@ export async function candidateEntry(db: PrismaClient, request: Request, actor: 
     });
     if (previous?.resumeStorageKey && previous.resumeStorageKey !== resume?.key) await removeUpload(previous.resumeStorageKey);
     return json({ data: result }, savingDraft && previous ? 200 : 201);
-  } catch (error) { if (upload) await removeUpload(upload.storageKey); throw error; }
+  } catch (error) {
+    if (upload) await removeUpload(upload.storageKey);
+    if (error instanceof DuplicateCandidateError) {
+      return json({ error: { code: 'DUPLICATE_CANDIDATE', message: error.message, matches: error.matches } }, 409);
+    }
+    throw error;
+  }
 }

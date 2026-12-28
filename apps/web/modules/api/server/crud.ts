@@ -1,4 +1,6 @@
 import { refreshCandidateSearchIndex } from '../../recruiter-workspace/server/candidate-search';
+import { findDuplicateCandidate, formatDuplicateMessage } from '../../candidate-entry/duplicate';
+import { nextCandidateCode } from '../../candidate-entry/code';
 import { Prisma, type PrismaClient } from '@prisma/client';
 import { resources, type Resource } from './resources';
 import { ConfigError } from '../../system-config/server/catalog';
@@ -80,7 +82,7 @@ export async function crud(db: PrismaClient, request: Request, actor: Actor, seg
   if (name === 'requirements' && isLead(actor) && !isManager(actor)) data.leadId = actor.id;
   if (request.method === 'POST') {
     if (resource.creator) data[resource.creator] = actor.id;
-    if (name === 'candidates') data.candidateCode = code('CAND');
+    if (name === 'candidates') data.candidateCode = '';
     if (name === 'requirements') data.requirementCode = code('REQ');
     if (name === 'vendors') data.vendorCode = code('VEN');
   } else if (resource.updater) data[resource.updater] = actor.id;
@@ -107,6 +109,14 @@ export async function crud(db: PrismaClient, request: Request, actor: Actor, seg
       const total = data.totalExperienceYears === undefined ? current?.totalExperienceYears : data.totalExperienceYears;
       const relevant = data.relevantExperienceYears === undefined ? current?.relevantExperienceYears : data.relevantExperienceYears;
       if (relevant != null && total != null && Number(relevant) > Number(total)) throw new ConfigError('RELEVANT_EXPERIENCE_EXCEEDS_TOTAL', 400);
+      if (request.method === 'POST') {
+        const dup = await findDuplicateCandidate(tx, {
+          email: typeof data.email === 'string' ? data.email : null,
+          phone: typeof data.phone === 'string' ? data.phone : null,
+        });
+        if (dup.duplicate) return { __duplicate: dup.matches };
+        data.candidateCode = await nextCandidateCode(tx);
+      }
     }
     const row = request.method === 'POST' ? await model(tx, resource).create({ data, select: resource.select }) : await model(tx, resource).update({ where: { id: recordId, ...(current?.updatedAt ? { updatedAt: current.updatedAt } : {}) }, data: request.method === 'DELETE' ? { deletedAt: new Date(), ...(name === 'users' ? { isActive: false } : {}) } : data, select: resource.select });
     if(name==='candidates')await refreshCandidateSearchIndex(tx,row.id);
@@ -115,5 +125,9 @@ export async function crud(db: PrismaClient, request: Request, actor: Actor, seg
     await audit(tx, actor, `${name.toUpperCase().replaceAll('-', '_')}_${request.method === 'POST' ? 'CREATED' : request.method === 'DELETE' ? 'ARCHIVED' : 'UPDATED'}`, resource.model.toUpperCase(), row.id);
     return row;
   }, { isolationLevel: Prisma.TransactionIsolationLevel.Serializable });
+  if (result && typeof result === 'object' && '__duplicate' in result) {
+    const matches = (result as { __duplicate: Parameters<typeof formatDuplicateMessage>[0] }).__duplicate;
+    return json({ error: { code: 'DUPLICATE_CANDIDATE', message: formatDuplicateMessage(matches), matches } }, 409);
+  }
   return json({ data: result }, request.method === 'POST' ? 201 : 200);
 }
